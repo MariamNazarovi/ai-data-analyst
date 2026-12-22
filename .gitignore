@@ -25,7 +25,8 @@ dist/
 npm-debug.log*
 
 # ---- Runtime data: uploads, sandboxes, reports and logs never belong in the repository ----
-storage/
+/storage/
+/src/AIDataAnalyst.API/storage/
 logs/
 *.sqlite
 *.db
