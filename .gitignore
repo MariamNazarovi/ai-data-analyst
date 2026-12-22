@@ -1,0 +1,38 @@
+# ---- .NET ----
+bin/
+obj/
+*.user
+*.suo
+*.rsuser
+TestResults/
+coverage/
+*.coverage
+*.trx
+
+# ---- IDEs ----
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Node ----
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# ---- Runtime data: uploads, sandboxes, reports and logs never belong in the repository ----
+storage/
+logs/
+*.sqlite
+*.db
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+secrets.json

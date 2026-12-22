@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AIDataAnalyst.Domain</RootNamespace>
+    <AssemblyName>AIDataAnalyst.Domain</AssemblyName>
+  </PropertyGroup>
+
+</Project>

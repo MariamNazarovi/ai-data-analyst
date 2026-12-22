@@ -1,0 +1,1513 @@
+OrderId,Date,Customer,Category,Product,Region,Quantity,UnitPrice,Revenue,Discount,Profit
+ORD-00001,2023-06-06,Fabrikam Trading,Sports,Fitness Tracker,Central,3,129.57,388.72,0.00,144.51
+ORD-00002,2023-08-22,Hooli Industries,Apparel,Waterproof Jacket,West,4,152.09,547.52,0.10,275.70
+ORD-00003,2023-03-25,Cyberdyne Supplies,Furniture,Ergonomic Chair,South,1,456.76,388.25,0.15,118.27
+ORD-00004,2023-01-16,Contoso Logistics,Apparel,Running Shoes,South,5,118.70,593.51,0.00,269.52
+ORD-00005,2023-07-22,Northwind Systems,Office Supplies,Ballpoint Pens (50),East,1,12.42,11.80,0.05,4.99
+ORD-00006,2024-01-09,Contoso Logistics,Electronics,USB-C Docking Station,South,4,185.53,705.03,0.05,193.18
+ORD-00007,2024-01-30,Hooli Logistics,Sports,Dumbbell Set,Central,2,91.79,174.41,0.05,49.18
+ORD-00008,2024-05-11,Fabrikam Systems,Office Supplies,Whiteboard Markers,West,5,16.05,80.23,0.00,33.29
+ORD-00009,2023-08-11,Northwind Logistics,Electronics,4K Monitor,East,3,325.05,975.14,0.00,241.13
+ORD-00010,2024-11-16,Dunder Partners,Office Supplies,Sticky Notes Bulk,Central,2,21.34,42.69,0.00,17.54
+ORD-00011,2023-08-08,Soylent Industries,Apparel,Merino Wool Jumper,West,3,80.46,229.30,0.05,128.30
+ORD-00012,2024-08-19,Wayne Systems,Apparel,Running Shoes,East,1,117.01,105.31,0.10,46.22
+ORD-00013,2024-11-29,Hooli Trading,Electronics,USB-C Docking Station,West,3,194.31,582.93,0.00,183.85
+ORD-00014,2024-08-29,Soylent Supplies,Sports,Dumbbell Set,Central,6,88.47,530.79,0.00,144.21
+ORD-00015,2023-12-17,,Apparel,Running Shoes,South,4,115.41,461.63,0.00,170.70
+ORD-00016,2024-08-17,Prestige Group,Apparel,Waterproof Jacket,Central,2,144.48,288.96,0.00,129.75
+ORD-00017,2023-01-11,Prestige Supplies,Apparel,Merino Wool Jumper,North,4,83.14,332.55,0.00,195.70
+ORD-00018,2023-09-14,Stark Logistics,Office Supplies,Ballpoint Pens (50),Central,6,12.85,77.12,0.00,30.35
+ORD-00019,2024-01-11,Prestige Trading,Electronics,Wireless Headphones,West,2,94.53,160.70,0.15,52.52
+ORD-00020,2024-08-30,Cyberdyne Logistics,Office Supplies,Ballpoint Pens (50),West,4,12.75,48.47,0.05,17.65
+ORD-00021,2023-10-03,Initech Partners,Office Supplies,Sticky Notes Bulk,Central,1,22.08,22.08,0.00,10.05
+ORD-00022,2023-05-17,Dunder Group,Office Supplies,Sticky Notes Bulk,West,2,20.58,39.10,0.05,17.78
+ORD-00023,2024-10-19,Globex Supplies,Office Supplies,Printer Paper (500),Central,5,8.74,41.54,0.05,7.22
+ORD-00024,2024-06-11,Umbrella Supplies,Office Supplies,Whiteboard Markers,East,1,15.79,14.21,0.10,5.19
+ORD-00025,2023-04-25,Soylent Logistics,Electronics,Laptop Stand,East,1,45.82,45.82,0.00,21.43
+ORD-00026,2023-05-18,Dunder Trading,Apparel,Running Shoes,Central,2,119.66,191.45,0.20,76.82
+ORD-00027,2023-05-18,Dunder Partners,Electronics,Laptop Stand,West,3,42.99,128.96,0.00,51.51
+ORD-00028,2024-06-07,Wayne Group,Furniture,Filing Cabinet,North,3,225.71,575.56,0.15,205.33
+ORD-00029,2024-11-22,Hooli Partners,Furniture,Filing Cabinet,West,1,241.87,229.78,0.05,69.43
+ORD-00030,2024-03-16,Northwind Group,Electronics,Mechanical Keyboard,central,2,122.24,244.47,0.00,81.78
+ORD-00031,2024-07-05,Stark Holdings,Furniture,Bookshelf,North,3,175.99,527.98,0.00,160.17
+ORD-00032,2024-08-20,Initech Supplies,Apparel,Running Shoes,South,1,120.92,120.92,0.00,50.86
+ORD-00033,2024-08-06,Massive Group,Electronics,Laptop Stand,Central,2,47.10,80.07,0.15,41.87
+ORD-00034,2024-10-01,Vandelay Industries,Furniture,Standing Desk,North,4,621.70,2362.44,0.05,737.82
+ORD-00035,2023-10-25,Hooli Logistics,Sports,Cycling Helmet,"North ",3,63.41,171.22,0.10,61.45
+ORD-00036,2024-08-10,Contoso Holdings,Electronics,4K Monitor,North,5,335.80,1595.06,0.05,329.54
+ORD-00037,2023-06-17,Wayne Holdings,Sports,Cycling Helmet,South,2,63.60,120.85,0.05,44.99
+ORD-00038,2024-12-06,Initech Trading,Furniture,Standing Desk,East,1,602.80,602.80,0.00,135.96
+ORD-00039,2024-08-18,Stark Holdings,Apparel,Merino Wool Jumper,Central,1,77.97,77.97,0.00,48.30
+ORD-00040,2024-05-24,Sterling Holdings,Office Supplies,Ballpoint Pens (50),North,1,12.91,12.91,0.00,5.52
+ORD-00041,2023-02-08,Tyrell Group,Office Supplies,Ballpoint Pens (50),WEST,2,12.47,22.45,0.10,8.65
+ORD-00042,2024-08-01,Sterling Logistics,Office Supplies,Sticky Notes Bulk,Central,2,22.64,45.28,0.00,18.42
+ORD-00043,2024-06-20,Umbrella Industries,Sports,Dumbbell Set,North,3,84.93,254.80,0.00,59.57
+ORD-00044,2024-01-16,Soylent Group,Office Supplies,Whiteboard Markers,West,3,16.24,43.86,0.10,18.98
+ORD-00045,2023-12-18,Massive Logistics,Office Supplies,Whiteboard Markers,East,1,15.66,15.66,0.00,6.17
+ORD-00046,2024-08-04,Globex Supplies,Furniture,Bookshelf,Central,3,188.32,564.97,0.00,186.64
+ORD-00047,2023-04-28,Umbrella Trading,Electronics,4K Monitor,South,1,314.79,267.57,0.15,61.37
+ORD-00048,2023-06-17,Dunder Partners,Sports,Yoga Mat,North,2,35.53,71.06,0.00,32.30
+ORD-00049,2023-08-12,Umbrella Trading,Apparel,Merino Wool Jumper,South,2,81.58,154.99,0.05,82.33
+ORD-00050,2024-04-26,Acme Systems,Sports,Yoga Mat,West,2,35.78,57.25,NA,34.34
+ORD-00051,2023-05-09,Prestige Partners,Furniture,Filing Cabinet,Central,3,232.88,628.79,0.10,184.88
+ORD-00052,2024-05-25,Acme Logistics,Furniture,Standing Desk,North,5,593.97,2672.88,0.10,691.65
+ORD-00053,2024-03-28,Initech Partners,Office Supplies,Whiteboard Markers,Central,2,15.74,31.49,0.00,13.19
+ORD-00054,2024-08-30,Initech Systems,Electronics,4K Monitor,Central,1,321.32,257.06,0.20,53.09
+ORD-00055,2023-04-28,Wayne Logistics,Electronics,Mechanical Keyboard,North,1,117.14,117.14,0.00,43.86
+ORD-00056,2023-10-15,Initech Logistics,Office Supplies,Printer Paper (500),North,1,9.17,9.17,0.00,1.51
+ORD-00057,2023-01-26,Acme Logistics,Electronics,Laptop Stand,West,2,44.54,71.27,0.20,28.16
+ORD-00058,2023-07-18,Dunder Systems,Electronics,USB-C Docking Station,North,3,187.68,563.05,0.00,155.39
+ORD-00059,2023-11-06,Sterling Partners,Office Supplies,Printer Paper (500),Central,1,8.94,8.04,0.10,1.55
+ORD-00060,2023-09-19,Dunder Systems,Furniture,Bookshelf,South,4,176.85,707.42,0.00,219.44
+ORD-00061,2023-02-02,Cyberdyne Trading,Furniture,Filing Cabinet,West,3,223.99,671.97,0.00,230.90
+ORD-00062,2023-03-17,Prestige Partners,Furniture,Filing Cabinet,West,3,228.52,685.55,0.00,242.70
+ORD-00063,2024-05-20,Umbrella Systems,Electronics,Wireless Headphones,North,1,92.59,92.59,0.00,27.25
+ORD-00064,2023-12-12,Acme Industries,Sports,Fitness Tracker,North,4,134.21,536.85,0.00,156.33
+ORD-00065,2023-09-30,Umbrella Logistics,Electronics,USB-C Docking Station,Central,1,186.57,186.57,0.00,55.93
+ORD-00066,2024-02-17,Sterling Holdings,Sports,Yoga Mat,South,1,34.48,34.48,0.00,19.25
+ORD-00067,2024-06-14,Wayne Holdings,Sports,Yoga Mat,South,4,34.60,138.40,0.00,69.78
+ORD-00068,2024-03-02,Prestige Supplies,Office Supplies,Sticky Notes Bulk,Central,2,21.77,43.54,0.00,20.41
+ORD-00069,2024-06-26,Initech Industries,Apparel,Waterproof Jacket,Central,1,150.66,150.66,0.00,62.59
+ORD-00070,2023-08-28,Soylent Logistics,Furniture,Bookshelf,East,3,180.13,540.40,0.00,200.84
+ORD-00071,2024-06-11,Vandelay Logistics,Furniture,Ergonomic Chair,East,2,439.30,878.61,0.00,271.31
+ORD-00072,2024-04-23,,Sports,Dumbbell Set,North,2,88.63,168.40,0.05,45.54
+ORD-00073,2024-08-17,Fabrikam Logistics,Apparel,Merino Wool Jumper,North,4,81.08,275.69,0.15,141.96
+ORD-00074,2024-06-01,Wayne Group,Office Supplies,Ballpoint Pens (50),West,3,11.98,32.34,0.10,14.03
+ORD-00075,2023-03-18,Tyrell Partners,Furniture,Ergonomic Chair,West,4,452.43,1628.74,0.10,514.35
+ORD-00076,2024-07-09,Initech Logistics,Electronics,Mechanical Keyboard,North,2,116.14,232.28,NA,
+ORD-00077,2023-09-04,Sterling Trading,Apparel,Merino Wool Jumper,west,2,78.12,156.25,0.00,86.90
+ORD-00078,2024-09-22,Contoso Logistics,Office Supplies,Whiteboard Markers,East,1,15.53,15.53,0.00,6.44
+ORD-00079,2024-01-10,Northwind Partners,Apparel,Running Shoes,Central,1,118.82,118.82,0.00,41.44
+ORD-00080,2023-07-13,Contoso Holdings,Apparel,Running Shoes,Central,2,121.44,242.87,0.00,118.55
+ORD-00081,2024-07-24,Wayne Holdings,Electronics,Laptop Stand,South,2,45.49,81.89,0.10,40.49
+ORD-00082,2024-07-07,Tyrell Group,Furniture,Standing Desk,West,2,604.76,967.61,0.20,222.94
+ORD-00083,2024-05-22,Northwind Logistics,Electronics,4K Monitor,South,4,333.41,1333.65,0.00,253.82
+ORD-00084,2024-11-05,Northwind Holdings,Electronics,Mechanical Keyboard,West,1,117.62,117.62,0.00,45.25
+ORD-00085,2023-09-18,Cyberdyne Industries,Sports,Dumbbell Set,Central,1,88.94,88.94,0.00,29.64
+ORD-00086,2023-04-17,Hooli Holdings,Furniture,Standing Desk,South,5,582.44,2912.19,0.00,666.94
+ORD-00087,2023-12-28,Northwind Supplies,Apparel,Running Shoes,North,2,114.83,229.65,0.00,91.94
+ORD-00088,2024-10-18,Cyberdyne Partners,Apparel,Merino Wool Jumper,East,3,81.63,244.90,0.00,132.70
+ORD-00089,2023-11-17,Vandelay Group,Furniture,Bookshelf,West,1,183.37,155.86,0.15,59.80
+ORD-00090,2024-12-02,Hooli Logistics,Apparel,Running Shoes,West,1,120.21,108.19,0.10,45.27
+ORD-00091,2024-03-09,Fabrikam Group,Office Supplies,Printer Paper (500),West,4,9.19,36.77,0.00,6.91
+ORD-00092,2023-02-03,,Furniture,Bookshelf,West,9,178.67,1608.07,0.00,549.21
+ORD-00093,2024-11-18,Soylent Industries,Apparel,Waterproof Jacket,East,3,144.89,369.47,0.15,194.46
+ORD-00094,2023-06-11,Hooli Systems,Office Supplies,Whiteboard Markers,North,4,15.43,61.71,0.00,27.84
+ORD-00095,2024-04-04,Contoso Partners,Apparel,Waterproof Jacket,Central,3,149.24,380.55,0.15,180.74
+ORD-00096,2024-10-22,Vandelay Partners,Office Supplies,Printer Paper (500),East,2,8.82,17.64,0.00,3.19
+ORD-00097,2023-10-01,Soylent Partners,Apparel,Running Shoes,West,5,119.92,599.58,0.00,263.02
+ORD-00098,2023-03-13,Initech Partners,Office Supplies,Printer Paper (500),North,2,9.08,17.26,0.05,2.85
+ORD-00099,2023-04-28,Globex Holdings,Electronics,Laptop Stand,West,3,43.78,131.33,0.00,62.64
+ORD-00100,2023-09-29,Cyberdyne Trading,Sports,Yoga Mat,East,2,34.76,59.09,0.15,28.68
+ORD-00101,2023-02-28,Umbrella Partners,Apparel,Waterproof Jacket,East,1,148.47,133.62,0.10,60.64
+ORD-00102,2024-02-27,Northwind Industries,Office Supplies,Printer Paper (500),central,2,9.11,18.23,0.00,3.34
+ORD-00103,2023-09-26,Contoso Supplies,Electronics,USB-C Docking Station,Central,2,195.08,390.17,0.00,112.14
+ORD-00104,2023-07-22,Contoso Systems,Electronics,USB-C Docking Station,North,3,189.52,568.55,0.00,171.68
+ORD-00105,2024-05-06,Hooli Systems,Office Supplies,Printer Paper (500),North,2,9.28,17.63,0.05,3.25
+ORD-00106,2024-09-26,Prestige Partners,Sports,Dumbbell Set,South,3,89.89,256.17,0.05,
+ORD-00107,2023-08-09,Cyberdyne Systems,Apparel,Waterproof Jacket,North,2,144.48,231.18,0.20,120.37
+ORD-00108,2024-12-04,Fabrikam Systems,Apparel,Running Shoes,East,5,117.22,556.81,0.05,243.90
+ORD-00109,2023-06-10,Contoso Logistics,Furniture,Standing Desk,West,2,601.56,1142.97,0.05,301.59
+ORD-00110,2024-01-22,Tyrell Systems,Electronics,4K Monitor,South,2,335.31,670.62,0.00,153.39
+ORD-00111,2024-10-14,Prestige Group,Electronics,4K Monitor,West,3,326.72,980.15,0.00,238.10
+ORD-00112,2024-08-14,Umbrella Systems,Sports,Yoga Mat,Central,1,36.34,34.52,0.05,18.78
+ORD-00113,2023-07-29,Fabrikam Logistics,Furniture,Ergonomic Chair,Central,4,458.63,1651.08,0.10,568.00
+ORD-00114,2023-08-16,Initech Group,Office Supplies,Whiteboard Markers,East,3,16.27,48.80,0.00,19.65
+ORD-00115,2023-02-10,Contoso Supplies,Office Supplies,Sticky Notes Bulk,South,1,21.95,21.95,0.00,9.09
+ORD-00116,2024-02-07,Soylent Systems,Sports,Dumbbell Set,East,3,92.68,264.13,0.05,79.49
+ORD-00117,2023-09-14,Hooli Partners,Electronics,Wireless Headphones,South,5,90.22,428.55,0.05,147.01
+ORD-00118,2024-02-03,Prestige Systems,Office Supplies,Ballpoint Pens (50),Central,2,12.25,24.51,0.00,9.46
+ORD-00119,2023-03-20,Initech Logistics,Electronics,Laptop Stand,Central,3,41.71,106.35,0.15,53.08
+ORD-00120,2023-05-21,Fabrikam Supplies,Office Supplies,Sticky Notes Bulk,West,3,22.34,67.03,0.00,34.32
+ORD-00121,2024-09-22,Stark Industries,Sports,Cycling Helmet,South,2,65.13,130.27,0.00,37.36
+ORD-00122,2024-03-10,Stark Holdings,Sports,Yoga Mat,Central,1,34.07,30.67,0.10,15.55
+ORD-00123,2023-11-22,Wayne Group,Furniture,Bookshelf,East,5,181.90,909.52,0.00,276.75
+ORD-00124,2023-08-10,Tyrell Partners,Furniture,Bookshelf,Central,5,185.39,926.95,0.00,346.92
+ORD-00125,2023-09-03,Wayne Logistics,Sports,Yoga Mat,East,6,33.96,173.18,0.15,103.27
+ORD-00126,2024-10-18,Soylent Holdings,Furniture,Bookshelf,South,2,180.27,360.55,0.00,123.59
+ORD-00127,2024-10-09,Massive Group,Office Supplies,Sticky Notes Bulk,South,3,21.76,58.74,0.10,25.91
+ORD-00128,2023-01-09,Prestige Partners,Apparel,Merino Wool Jumper,North,2,76.73,153.46,0.00,66.96
+ORD-00129,2023-06-25,Massive Trading,Furniture,Bookshelf,Central,4,183.90,735.61,0.00,277.85
+ORD-00130,2023-05-03,Cyberdyne Logistics,Apparel,Running Shoes,West,1,119.57,119.57,0.00,46.00
+ORD-00131,2024-03-04,Wayne Holdings,Sports,Dumbbell Set,West,1,89.08,89.08,0.00,23.16
+ORD-00132,2024-12-17,Globex Partners,Furniture,Filing Cabinet,East,2,230.79,392.35,0.15,119.56
+ORD-00133,2023-07-26,,Electronics,Wireless Headphones,Central,1,91.77,91.77,0.00,27.06
+ORD-00134,2023-03-12,Hooli Group,Electronics,Laptop Stand,Central,2,42.94,81.58,0.05,36.08
+ORD-00135,2023-03-06,Umbrella Industries,Office Supplies,Whiteboard Markers,Central,4,16.02,64.10,0.00,20.01
+ORD-00136,2024-11-05,Tyrell Logistics,Office Supplies,Whiteboard Markers,West,4,15.81,60.08,0.05,23.79
+ORD-00137,2023-07-07,Hooli Supplies,Office Supplies,Printer Paper (500),North,1,9.02,8.57,0.05,1.64
+ORD-00138,2024-08-25,Tyrell Group,Office Supplies,Sticky Notes Bulk,Central,3,21.93,65.80,0.00,31.02
+ORD-00139,2024-12-29,Initech Partners,Electronics,Mechanical Keyboard,North,1,115.14,115.14,0.00,38.08
+ORD-00140,2024-02-11,Initech Systems,Furniture,Bookshelf,North,1,172.11,172.11,0.00,66.53
+ORD-00141,2024-12-16,,Electronics,Laptop Stand,South,1,45.82,43.53,0.05,
+ORD-00142,2023-09-05,Dunder Partners,Electronics,4K Monitor,North,51,320.19,14696.66,0.10,2648.55
+ORD-00143,2023-03-09,Initech Holdings,Electronics,Wireless Headphones,Central,5,88.95,355.82,0.20,135.31
+ORD-00144,2023-06-22,Acme Logistics,Electronics,4K Monitor,Central,1,342.22,342.22,0.00,71.71
+ORD-00145,2024-03-13,Tyrell Trading,Furniture,Bookshelf,South,1,181.52,172.44,0.05,67.49
+ORD-00146,2024-06-29,Soylent Logistics,Office Supplies,Printer Paper (500),East,3,8.67,24.72,0.05,4.31
+ORD-00147,2024-07-31,Umbrella Supplies,Electronics,USB-C Docking Station,East,3,189.08,567.24,0.00,165.49
+ORD-00148,2024-12-06,Sterling Partners,Sports,Fitness Tracker,North,4,125.77,452.76,0.10,136.07
+ORD-00149,2023-01-26,Fabrikam Logistics,Office Supplies,Whiteboard Markers,East,1,16.06,16.06,0.00,6.52
+ORD-00150,2024-04-29,Sterling Logistics,Electronics,USB-C Docking Station,North,3,179.55,538.66,0.00,165.04
+ORD-00151,2024-07-28,Soylent Systems,Office Supplies,Ballpoint Pens (50),West,4,12.97,44.10,0.15,22.06
+ORD-00152,2023-10-12,Stark Systems,Office Supplies,Printer Paper (500),Central,2,9.33,18.66,NA,2.91
+ORD-00153,2023-10-17,Fabrikam Holdings,Office Supplies,Ballpoint Pens (50),North,3,12.56,37.69,0.00,14.88
+ORD-00154,2024-04-19,Vandelay Holdings,Apparel,Running Shoes,North,1,118.02,118.02,0.00,49.45
+ORD-00155,2024-01-25,Prestige Supplies,Furniture,Ergonomic Chair,East,2,444.22,888.43,NA,302.14
+ORD-00156,2024-07-04,Dunder Partners,Office Supplies,Sticky Notes Bulk,Central,1,21.89,21.89,0.00,
+ORD-00157,2023-07-29,Prestige Holdings,Electronics,USB-C Docking Station,West,4,192.02,768.08,0.00,218.94
+ORD-00158,2024-09-28,Soylent Systems,Electronics,Laptop Stand,West,6,42.91,257.46,0.00,101.54
+ORD-00159,2023-04-15,Sterling Systems,Apparel,Running Shoes,Central,1,114.75,97.54,0.15,41.78
+ORD-00160,2024-01-21,Massive Industries,Electronics,4K Monitor,north,4,320.34,1153.24,NA,240.29
+ORD-00161,2023-09-19,Acme Holdings,Apparel,Running Shoes,North,2,119.41,202.99,0.15,92.57
+ORD-00162,2023-02-26,Initech Systems,Office Supplies,Printer Paper (500),South,3,8.96,25.55,0.05,4.63
+ORD-00163,2023-09-05,Vandelay Industries,Apparel,Merino Wool Jumper,North,1,78.06,74.15,0.05,36.74
+ORD-00164,2023-07-24,Umbrella Systems,Electronics,USB-C Docking Station,East,1,183.24,183.24,NA,55.06
+ORD-00165,2023-05-08,Dunder Group,Furniture,Ergonomic Chair,North,3,433.34,1235.01,0.05,
+ORD-00166,2024-03-08,Wayne Holdings,Sports,Yoga Mat,South,2,34.36,68.72,0.00,39.47
+ORD-00167,2023-07-22,Vandelay Group,Furniture,Standing Desk,South,1,599.89,569.89,0.05,149.06
+ORD-00168,2024-05-29,Tyrell Logistics,Sports,Cycling Helmet,East,1,61.95,58.86,0.05,22.99
+ORD-00169,2024-12-27,Hooli Holdings,Electronics,Mechanical Keyboard,West,1,123.53,117.35,0.05,44.08
+ORD-00170,2023-08-03,Soylent Partners,Office Supplies,Sticky Notes Bulk,East,1,22.90,22.90,0.00,10.32
+ORD-00171,2024-07-19,Soylent Systems,Apparel,Running Shoes,West,3,120.74,344.10,0.05,132.73
+ORD-00172,2023-01-03,Acme Trading,Electronics,USB-C Docking Station,East,4,185.60,705.27,0.05,192.80
+ORD-00173,2024-02-11,Contoso Systems,Office Supplies,Ballpoint Pens (50),West,2,12.38,24.77,0.00,10.99
+ORD-00174,2023-01-12,Dunder Systems,Office Supplies,Whiteboard Markers,East,1,15.20,14.44,0.05,5.44
+ORD-00175,2023-10-12,Globex Group,Electronics,Mechanical Keyboard,South,1,115.78,115.78,0.00,48.23
+ORD-00176,2024-10-15,Soylent Supplies,Apparel,Running Shoes,North,1,118.63,94.90,0.20,39.41
+ORD-00177,2023-06-21,Umbrella Supplies,Sports,Fitness Tracker,North,2,130.61,261.23,0.00,80.81
+ORD-00178,2024-03-18,Massive Group,Apparel,Merino Wool Jumper,Central,3,78.66,235.99,0.00,105.23
+ORD-00179,2024-02-28,Prestige Industries,Office Supplies,Sticky Notes Bulk,South,5,21.70,103.10,0.05,44.26
+ORD-00180,2024-01-04,Prestige Group,Apparel,Running Shoes,South,4,120.55,482.18,0.00,191.11
+ORD-00181,2023-06-24,Sterling Trading,Apparel,Running Shoes,North,1,122.37,122.37,0.00,49.58
+ORD-00182,2023-07-26,Tyrell Logistics,Furniture,Filing Cabinet,East,1,228.63,228.63,0.00,76.75
+ORD-00183,2024-09-18,Vandelay Partners,Electronics,USB-C Docking Station,East,3,184.49,525.80,0.05,
+ORD-00184,2023-08-01,Globex Supplies,Office Supplies,Sticky Notes Bulk,West,2,22.14,39.84,0.10,19.09
+ORD-00185,2024-11-22,Cyberdyne Industries,Sports,Fitness Tracker,West,1,125.70,125.70,0.00,37.19
+ORD-00186,2023-10-19,Dunder Supplies,Apparel,Merino Wool Jumper,EAST,1,77.65,62.12,0.20,25.95
+ORD-00187,2024-04-20,Umbrella Supplies,Electronics,Mechanical Keyboard,East,4,118.76,475.04,0.00,189.53
+ORD-00188,2023-08-27,Cyberdyne Holdings,Electronics,USB-C Docking Station,North,4,186.03,744.12,0.00,208.01
+ORD-00189,2023-05-27,Umbrella Group,Sports,Fitness Tracker,Central,1,128.29,128.29,0.00,40.61
+ORD-00190,2023-09-14,Acme Systems,Office Supplies,Ballpoint Pens (50),North,3,12.24,36.72,0.00,17.95
+ORD-00191,2023-07-12,Acme Group,Electronics,Mechanical Keyboard,East,2,117.96,235.92,0.00,84.63
+ORD-00192,2023-09-27,Soylent Partners,Sports,Yoga Mat,East,3,34.16,102.48,0.00,54.68
+ORD-00193,2023-02-18,Contoso Supplies,Sports,Dumbbell Set,South,4,89.61,358.45,0.00,114.08
+ORD-00194,2023-07-16,Cyberdyne Trading,Office Supplies,Sticky Notes Bulk,WEST,4,22.60,90.40,0.00,41.53
+ORD-00195,2024-07-23,Stark Logistics,Sports,Yoga Mat,East,2,36.43,69.22,0.05,29.09
+ORD-00196,2023-11-27,Umbrella Partners,Furniture,Standing Desk,South,2,592.90,1185.80,0.00,305.93
+ORD-00197,2023-08-28,Umbrella Trading,Furniture,Standing Desk,Central,3,616.47,1849.41,0.00,533.61
+ORD-00198,2023-12-31,,Furniture,Standing Desk,West,2,623.91,1123.04,0.10,256.59
+ORD-00199,2023-05-30,Northwind Supplies,Furniture,Filing Cabinet,South,3,234.41,632.91,0.10,228.27
+ORD-00200,2023-06-27,Acme Industries,Electronics,Laptop Stand,East,1,44.59,42.36,0.05,16.09
+ORD-00201,2023-09-10,Hooli Supplies,Electronics,Laptop Stand,South,3,46.60,139.79,NA,68.76
+ORD-00202,2024-02-28,Initech Systems,Office Supplies,Whiteboard Markers,West,3,15.63,46.90,0.00,18.56
+ORD-00203,2024-08-31,Contoso Logistics,Furniture,Filing Cabinet,East,3,233.66,595.82,0.15,
+ORD-00204,2023-02-12,Northwind Supplies,Furniture,Filing Cabinet,South,3,228.56,685.69,0.00,234.01
+ORD-00205,2023-08-09,Initech Systems,Office Supplies,Printer Paper (500),Central,1,9.41,9.41,0.00,1.85
+ORD-00206,2024-12-03,Stark Industries,Furniture,Bookshelf,South,2,182.41,346.59,0.05,122.95
+ORD-00207,2024-02-11,Prestige Logistics,Furniture,Bookshelf,North,2,172.45,344.91,0.00,113.06
+ORD-00208,2024-03-26,Prestige Logistics,Electronics,Mechanical Keyboard,West,2,121.93,243.86,0.00,78.87
+ORD-00209,2023-10-14,Stark Holdings,Furniture,Bookshelf,West,1,184.05,184.05,0.00,65.88
+ORD-00210,2024-05-20,Umbrella Holdings,Electronics,4K Monitor,Central,1,324.19,307.98,0.05,74.97
+ORD-00211,2024-03-04,Tyrell Supplies,Furniture,Ergonomic Chair,East,3,455.99,1231.18,0.10,441.32
+ORD-00212,2023-01-08,Wayne Logistics,Furniture,Ergonomic Chair,West,2,441.59,883.19,0.00,261.63
+ORD-00213,2024-11-16,Umbrella Supplies,Apparel,Running Shoes,South,2,120.97,241.95,0.00,100.47
+ORD-00214,2023-03-30,Fabrikam Industries,Office Supplies,Whiteboard Markers,West,5,16.04,76.20,0.05,35.10
+ORD-00215,2024-07-31,Massive Partners,Electronics,USB-C Docking Station,North,2,184.06,349.71,0.05,108.00
+ORD-00216,2024-03-20,Fabrikam Logistics,Office Supplies,Ballpoint Pens (50),North,1,12.06,10.86,0.10,4.97
+ORD-00217,2023-11-28,Fabrikam Trading,Furniture,Ergonomic Chair,Central,3,431.60,1165.32,0.10,382.25
+ORD-00218,2023-05-30,Vandelay Holdings,Apparel,Running Shoes,West,2,117.34,199.47,0.15,81.93
+ORD-00219,2023-03-14,Stark Systems,Electronics,Mechanical Keyboard,South,3,120.34,324.91,0.10,119.38
+ORD-00220,2023-03-18,Tyrell Partners,Apparel,Merino Wool Jumper,West,1,80.24,80.24,0.00,44.12
+ORD-00221,2023-04-06,Prestige Holdings,Apparel,Waterproof Jacket,west,1,152.88,152.88,0.00,73.93
+ORD-00222,2024-10-23,Cyberdyne Logistics,Electronics,Mechanical Keyboard,North,3,126.13,378.40,NA,156.91
+ORD-00223,2024-07-21,Acme Partners,Sports,Dumbbell Set,South,2,89.61,179.22,0.00,58.11
+ORD-00224,2024-08-23,Fabrikam Partners,Furniture,Standing Desk,North,2,612.61,1102.70,0.10,298.83
+ORD-00225,2024-01-17,Cyberdyne Holdings,Electronics,4K Monitor,North,1,332.59,315.96,0.05,66.56
+ORD-00226,2024-01-22,Massive Systems,Apparel,Waterproof Jacket,Central,1,147.56,147.56,0.00,70.36
+ORD-00227,2024-10-02,Stark Trading,Sports,Dumbbell Set,East,1,91.25,86.68,0.05,27.65
+ORD-00228,2023-11-30,Hooli Trading,Electronics,Laptop Stand,Central,4,45.15,153.51,0.15,77.37
+ORD-00229,2024-12-07,Acme Trading,Electronics,USB-C Docking Station,West,4,190.80,763.20,0.00,193.84
+ORD-00230,2023-12-31,Sterling Supplies,Sports,Fitness Tracker,South,1,129.89,110.41,0.15,39.46
+ORD-00231,2024-03-18,Cyberdyne Trading,Electronics,Laptop Stand,South,2,43.97,87.94,0.00,39.38
+ORD-00232,2024-07-09,Acme Holdings,Furniture,Standing Desk,West,6,582.61,3495.65,0.00,858.76
+ORD-00233,2024-03-26,Stark Group,Apparel,Merino Wool Jumper,central,4,81.66,310.32,0.05,
+ORD-00234,2024-09-02,Vandelay Trading,Sports,Dumbbell Set,NORTH,5,87.44,437.21,0.00,142.89
+ORD-00235,2024-03-07,Hooli Logistics,Electronics,Mechanical Keyboard,East,5,121.56,607.79,0.00,240.30
+ORD-00236,2024-04-17,Wayne Supplies,Electronics,Laptop Stand,West,5,45.47,227.37,0.00,97.90
+ORD-00237,2024-06-09,Hooli Logistics,Sports,Yoga Mat,West,5,34.71,173.55,0.00,99.04
+ORD-00238,2023-11-14,Fabrikam Group,Furniture,Filing Cabinet,East,3,233.69,666.02,0.05,176.73
+ORD-00239,2023-01-22,Prestige Trading,Furniture,Ergonomic Chair,South,3,463.91,1391.74,0.00,369.42
+ORD-00240,2024-03-22,Hooli Group,Apparel,Merino Wool Jumper,Central,1,77.46,77.46,0.00,44.76
+ORD-00241,2023-04-06,Vandelay Trading,Sports,Dumbbell Set,West,3,88.27,264.82,0.00,
+ORD-00242,2023-07-08,Dunder Trading,Sports,Cycling Helmet,South,4,63.35,253.39,0.00,92.17
+ORD-00243,2023-08-29,Acme Logistics,Furniture,Standing Desk,West,4,585.46,2107.67,NA,542.13
+ORD-00244,2023-03-05,Dunder Industries,Office Supplies,Whiteboard Markers,North,5,15.93,79.64,0.00,33.62
+ORD-00245,2023-01-16,Acme Holdings,Sports,Fitness Tracker,West,2,124.22,211.18,0.15,71.19
+ORD-00246,2023-02-17,Acme Supplies,Furniture,Ergonomic Chair,East,1,451.42,451.42,0.00,141.85
+ORD-00247,2023-02-19,Globex Industries,Furniture,Standing Desk,Central,4,597.15,2269.19,0.05,677.89
+ORD-00248,2024-10-14,Umbrella Logistics,Apparel,Running Shoes,South,5,122.18,610.92,0.00,232.28
+ORD-00249,2023-10-24,Vandelay Partners,Sports,Dumbbell Set,South,2,88.49,150.43,0.15,44.74
+ORD-00250,2024-04-03,Acme Trading,Sports,Dumbbell Set,North,3,86.44,233.38,0.10,78.55
+ORD-00251,2024-05-30,Massive Industries,Sports,Yoga Mat,North,2,34.70,69.39,0.00,35.16
+ORD-00252,2023-10-28,Prestige Holdings,Office Supplies,Whiteboard Markers,Central,1,15.43,12.34,0.20,4.28
+ORD-00253,2024-01-07,Massive Group,Office Supplies,Sticky Notes Bulk,South,2,21.85,43.69,0.00,17.52
+ORD-00254,2023-03-20,Prestige Partners,Furniture,Bookshelf,South,2,173.69,347.38,0.00,122.94
+ORD-00255,2024-03-01,Soylent Group,Sports,Yoga Mat,East,6,33.90,203.42,0.00,130.68
+ORD-00256,2023-05-19,Fabrikam Industries,Sports,Dumbbell Set,West,5,88.62,443.11,0.00,
+ORD-00257,2024-08-16,Acme Group,Furniture,Ergonomic Chair,North,3,458.55,1375.66,0.00,384.66
+ORD-00258,2024-01-29,Wayne Supplies,Furniture,Filing Cabinet,West,4,222.26,889.04,0.00,307.61
+ORD-00259,2023-11-15,Prestige Industries,Office Supplies,Sticky Notes Bulk,West,1,21.89,19.70,0.10,8.19
+ORD-00260,2023-07-03,Globex Partners,Office Supplies,Whiteboard Markers,South,1,16.09,12.87,0.20,5.17
+ORD-00261,2024-04-29,Hooli Logistics,Furniture,Bookshelf,East,3,182.68,520.64,0.05,168.02
+ORD-00262,2024-01-21,Massive Logistics,Furniture,Bookshelf,Central,3,179.15,510.59,0.05,185.92
+ORD-00263,2024-08-08,Dunder Group,Furniture,Standing Desk,East,1,585.29,468.23,0.20,
+ORD-00264,2024-08-16,Contoso Logistics,Furniture,Filing Cabinet,North,2,224.96,449.91,0.00,119.31
+ORD-00265,2024-01-20,Vandelay Group,Sports,Fitness Tracker,Central,1,124.47,118.25,0.05,34.63
+ORD-00266,2024-10-28,Wayne Trading,Furniture,Filing Cabinet,South,2,239.08,454.25,0.05,
+ORD-00267,2023-06-05,Vandelay Partners,Sports,Dumbbell Set,South,1,90.29,90.29,0.00,23.84
+ORD-00268,2024-07-28,Soylent Systems,Sports,Cycling Helmet,South,3,62.13,177.06,0.05,56.12
+ORD-00269,2024-10-23,Globex Systems,Electronics,USB-C Docking Station,North,4,185.88,743.53,0.00,
+ORD-00270,2023-02-28,Wayne Group,Apparel,Waterproof Jacket,North,3,148.42,422.99,0.05,208.98
+ORD-00271,2023-11-03,Contoso Group,Electronics,Wireless Headphones,South,2,89.26,178.52,0.00,58.48
+ORD-00272,2023-08-28,Dunder Systems,Electronics,USB-C Docking Station,East,1,184.04,184.04,0.00,52.68
+ORD-00273,2023-11-24,Sterling Supplies,Electronics,Laptop Stand,North,1,45.34,45.34,0.00,18.63
+ORD-00274,2024-07-14,Umbrella Holdings,Electronics,Mechanical Keyboard,West,3,118.47,355.42,0.00,138.16
+ORD-00275,2024-06-07,Sterling Industries,Office Supplies,Printer Paper (500),East,3,9.19,26.20,0.05,4.92
+ORD-00276,2023-01-05,Tyrell Systems,Apparel,Merino Wool Jumper,Central,3,79.14,237.43,0.00,121.16
+ORD-00277,2024-08-17,Sterling Partners,Electronics,Laptop Stand,North,3,45.82,137.46,0.00,62.51
+ORD-00278,2023-12-22,Tyrell Holdings,Sports,Cycling Helmet,West,3,65.87,197.62,0.00,74.43
+ORD-00279,2023-04-25,Fabrikam Trading,Office Supplies,Printer Paper (500),West,3,8.51,25.53,0.00,4.46
+ORD-00280,2024-04-23,Massive Systems,Furniture,Standing Desk,South,2,621.19,1180.27,0.05,266.74
+ORD-00281,2024-11-25,Wayne Industries,Office Supplies,Sticky Notes Bulk,Central,3,22.23,66.69,0.00,
+ORD-00282,2024-11-03,Acme Supplies,Apparel,Waterproof Jacket,North,2,148.06,296.11,0.00,161.03
+ORD-00283,2024-02-07,Vandelay Holdings,Sports,Yoga Mat,West,3,35.61,106.82,0.00,61.16
+ORD-00284,2023-12-25,Acme Partners,Electronics,USB-C Docking Station,West,4,177.84,604.66,0.15,
+ORD-00285,2023-12-05,Wayne Group,Furniture,Ergonomic Chair,East,3,438.08,1314.24,0.00,372.31
+ORD-00286,2023-01-11,Cyberdyne Logistics,Office Supplies,Sticky Notes Bulk,East,1,22.66,19.26,0.15,8.72
+ORD-00287,2024-12-21,Northwind Holdings,Sports,Dumbbell Set,North,4,89.63,358.51,0.00,117.36
+ORD-00288,2023-10-08,Cyberdyne Industries,Sports,Yoga Mat,North,2,34.59,69.19,0.00,44.52
+ORD-00289,2023-06-30,Vandelay Supplies,Sports,Cycling Helmet,North,3,63.90,172.53,0.10,70.24
+ORD-00290,2024-01-15,Soylent Systems,Electronics,Wireless Headphones,Central,3,93.43,266.28,0.05,78.39
+ORD-00291,2024-02-23,Hooli Holdings,Office Supplies,Whiteboard Markers,East,1,15.56,15.56,0.00,6.85
+ORD-00292,2024-03-31,Northwind Holdings,Electronics,4K Monitor,Central,5,334.87,1590.63,0.05,332.31
+ORD-00293,2023-01-30,Soylent Industries,Office Supplies,Ballpoint Pens (50),South,1,12.40,11.16,0.10,5.09
+ORD-00294,2024-11-20,Fabrikam Holdings,Furniture,Bookshelf,East,3,179.79,539.37,0.00,217.61
+ORD-00295,2024-03-21,Wayne Systems,Electronics,Wireless Headphones,east,4,89.91,359.62,0.00,
+ORD-00296,2024-08-22,Initech Holdings,Office Supplies,Whiteboard Markers,South,5,16.05,80.26,0.00,29.06
+ORD-00297,2023-05-01,Fabrikam Group,Electronics,Laptop Stand,South,2,44.95,89.90,0.00,38.61
+ORD-00298,2024-12-04,Fabrikam Industries,Apparel,Merino Wool Jumper,South,3,77.42,197.42,0.15,87.82
+ORD-00299,2023-08-11,Stark Partners,Office Supplies,Printer Paper (500),South,4,8.74,34.95,0.00,5.80
+ORD-00300,2023-08-13,Contoso Supplies,Electronics,USB-C Docking Station,East,2,185.76,352.95,0.05,110.79
+ORD-00301,2024-06-05,Cyberdyne Partners,Office Supplies,Whiteboard Markers,North,2,16.23,32.46,0.00,14.08
+ORD-00302,2023-02-15,Vandelay Holdings,Electronics,Laptop Stand,South,1,44.38,44.38,0.00,20.43
+ORD-00303,2023-04-26,Acme Trading,Furniture,Filing Cabinet,Central,1,229.81,183.85,NA,65.59
+ORD-00304,2023-05-26,Tyrell Supplies,Office Supplies,Ballpoint Pens (50),East,4,12.25,41.65,0.15,17.01
+ORD-00305,2024-06-09,Dunder Group,Sports,Yoga Mat,North,4,36.62,146.47,0.00,90.01
+ORD-00306,2024-12-29,Hooli Group,Apparel,Running Shoes,East,4,119.76,479.05,0.00,196.17
+ORD-00307,2024-11-16,Umbrella Systems,Sports,Yoga Mat,West,2,34.75,66.02,0.05,36.58
+ORD-00308,2023-06-07,Acme Holdings,Electronics,4K Monitor,East,4,331.25,1192.48,0.10,246.86
+ORD-00309,2023-11-26,Acme Supplies,Sports,Cycling Helmet,North,2,62.76,125.51,0.00,55.88
+ORD-00310,2023-07-23,Umbrella Industries,Electronics,Wireless Headphones,South,4,86.94,347.74,0.00,123.17
+ORD-00311,2024-06-11,Cyberdyne Logistics,Office Supplies,Whiteboard Markers,West,6,16.15,92.06,0.05,33.97
+ORD-00312,2023-02-02,Fabrikam Systems,Electronics,Wireless Headphones,South,4,86.61,346.43,0.00,123.18
+ORD-00313,2023-12-31,Prestige Trading,Electronics,Laptop Stand,"Central ",4,45.39,181.57,0.00,79.22
+ORD-00314,2024-04-06,Initech Partners,Apparel,Running Shoes,West,1,120.77,120.77,0.00,46.44
+ORD-00315,2024-08-28,Northwind Group,Apparel,Waterproof Jacket,East,1,154.70,154.70,0.00,63.90
+ORD-00316,2023-02-03,Prestige Holdings,Electronics,Laptop Stand,Central,3,45.08,135.23,0.00,63.93
+ORD-00317,2024-06-09,Prestige Industries,Office Supplies,Printer Paper (500),Central,1,8.73,7.85,0.10,1.25
+ORD-00318,2023-10-03,Sterling Trading,Furniture,Filing Cabinet,West,1,227.85,227.85,0.00,82.43
+ORD-00319,2024-07-09,Stark Industries,Sports,Dumbbell Set,South,3,88.79,253.04,0.05,72.52
+ORD-00320,2023-01-17,Tyrell Holdings,Furniture,Ergonomic Chair,South,1,464.49,394.81,0.15,144.18
+ORD-00321,2023-04-18,Dunder Trading,Sports,Fitness Tracker,South,1,128.47,128.47,0.00,37.43
+ORD-00322,2023-11-21,Massive Logistics,Apparel,Running Shoes,North,1,119.96,119.96,0.00,48.72
+ORD-00323,2023-06-03,Umbrella Logistics,Apparel,Running Shoes,West,4,121.23,484.91,0.00,198.69
+ORD-00324,2023-09-16,Soylent Holdings,Electronics,Wireless Headphones,South,2,89.05,178.10,0.00,49.69
+ORD-00325,2023-07-30,Globex Trading,Office Supplies,Printer Paper (500),South,3,8.84,26.53,0.00,4.99
+ORD-00326,2023-05-10,,Sports,Yoga Mat,West,3,34.46,103.37,0.00,69.81
+ORD-00327,2024-05-03,Wayne Trading,Furniture,Ergonomic Chair,East,3,459.28,1240.06,0.10,348.57
+ORD-00328,2023-05-29,Northwind Systems,Electronics,4K Monitor,South,2,328.23,656.45,0.00,130.32
+ORD-00329,2023-05-20,Massive Industries,Apparel,Merino Wool Jumper,East,1,76.46,64.99,0.15,36.68
+ORD-00330,2023-10-16,Tyrell Partners,Furniture,Bookshelf,Central,36,180.37,5843.99,0.10,1949.30
+ORD-00331,2023-07-25,Soylent Partners,Office Supplies,Ballpoint Pens (50),South,3,12.84,38.51,0.00,14.10
+ORD-00332,2024-07-19,Contoso Systems,Office Supplies,Whiteboard Markers,South,1,15.50,15.50,0.00,6.91
+ORD-00333,2023-06-27,Fabrikam Systems,Apparel,Merino Wool Jumper,East,1,81.07,81.07,NA,38.57
+ORD-00334,2024-02-19,Contoso Partners,Sports,Fitness Tracker,North,1,128.61,128.61,0.00,40.86
+ORD-00335,2024-06-16,Cyberdyne Logistics,Apparel,Merino Wool Jumper,North,2,76.58,153.17,NA,88.25
+ORD-00336,2024-07-30,Sterling Supplies,Electronics,4K Monitor,South,1,325.52,325.52,0.00,62.56
+ORD-00337,2024-05-03,Initech Systems,Office Supplies,Printer Paper (500),North,4,8.73,34.91,0.00,6.51
+ORD-00338,2024-08-15,Acme Industries,Electronics,Laptop Stand,East,2,45.75,82.36,0.10,37.92
+ORD-00339,2023-09-27,Initech Trading,Office Supplies,Whiteboard Markers,South,2,15.75,31.49,0.00,12.38
+ORD-00340,2024-10-31,Globex Group,Electronics,USB-C Docking Station,North,4,191.68,766.71,NA,211.72
+ORD-00341,2023-01-23,Fabrikam Holdings,Electronics,Laptop Stand,West,2,44.74,85.01,0.05,35.01
+ORD-00342,2023-11-09,Cyberdyne Holdings,Sports,Cycling Helmet,North,54,65.90,3558.49,0.00,1394.81
+ORD-00343,2024-10-13,Dunder Holdings,Sports,Dumbbell Set,Central,4,90.23,324.84,0.10,96.27
+ORD-00344,2023-12-02,Dunder Partners,Apparel,Running Shoes,South,4,113.29,453.17,0.00,196.26
+ORD-00345,2024-04-16,Globex Systems,Office Supplies,Ballpoint Pens (50),North,3,12.61,34.05,0.10,12.45
+ORD-00346,2023-06-15,Vandelay Industries,Sports,Yoga Mat,Central,2,35.14,70.28,0.00,44.11
+ORD-00347,2024-08-01,Wayne Logistics,Furniture,Ergonomic Chair,East,5,434.31,1845.81,0.15,620.20
+ORD-00348,2023-09-25,Vandelay Trading,Sports,Fitness Tracker,Central,1,129.43,129.43,0.00,44.57
+ORD-00349,2023-02-25,Prestige Partners,Electronics,Laptop Stand,East,1,45.19,45.19,0.00,22.17
+ORD-00350,2024-05-20,Contoso Trading,Office Supplies,Sticky Notes Bulk,Central,1,22.25,22.25,NA,9.93
+ORD-00351,2023-03-18,Hooli Logistics,Apparel,Merino Wool Jumper,West,1,79.01,79.01,0.00,38.57
+ORD-00352,2024-09-18,Sterling Systems,Electronics,USB-C Docking Station,Central,3,192.58,577.73,0.00,
+ORD-00353,2024-08-07,Sterling Industries,Furniture,Bookshelf,Central,1,179.00,179.00,0.00,68.82
+ORD-00354,2024-12-21,Prestige Trading,Apparel,Running Shoes,WEST,3,119.31,357.93,0.00,166.34
+ORD-00355,2023-10-15,Dunder Partners,Sports,Yoga Mat,Central,3,34.34,103.02,0.00,58.15
+ORD-00356,2024-10-04,Vandelay Systems,Sports,Cycling Helmet,South,1,67.21,67.21,0.00,22.29
+ORD-00357,2024-04-02,Initech Supplies,Office Supplies,Ballpoint Pens (50),East,4,12.64,48.02,0.05,24.26
+ORD-00358,2024-01-29,Northwind Industries,Apparel,Merino Wool Jumper,West,3,77.23,231.69,NA,140.53
+ORD-00359,2023-11-28,Tyrell Group,Electronics,4K Monitor,West,4,315.38,1135.36,0.10,252.54
+ORD-00360,2023-08-13,Dunder Industries,Furniture,Filing Cabinet,West,4,228.15,912.60,0.00,320.66
+ORD-00361,2024-07-24,Sterling Holdings,Apparel,Waterproof Jacket,CENTRAL,3,148.27,444.81,0.00,207.85
+ORD-00362,2024-01-19,Globex Supplies,Electronics,Laptop Stand,East,1,43.85,35.08,0.20,15.04
+ORD-00363,2024-05-17,Prestige Holdings,Furniture,Standing Desk,South,3,604.77,1814.31,0.00,473.73
+ORD-00364,2024-08-03,Vandelay Partners,Apparel,Running Shoes,North,3,118.23,336.96,0.05,137.32
+ORD-00365,2024-09-23,Stark Logistics,Furniture,Bookshelf,Central,3,175.23,525.69,0.00,197.44
+ORD-00366,2023-06-09,Fabrikam Logistics,Apparel,Merino Wool Jumper,South,1,81.30,81.30,0.00,43.34
+ORD-00367,2023-10-06,,Office Supplies,Whiteboard Markers,Central,3,15.69,47.06,0.00,17.07
+ORD-00368,2023-04-26,Wayne Trading,Electronics,USB-C Docking Station,West,2,189.44,378.88,0.00,106.43
+ORD-00369,2023-08-16,Acme Trading,Electronics,Mechanical Keyboard,East,1,116.16,116.16,0.00,49.23
+ORD-00370,2023-06-27,Sterling Systems,Sports,Cycling Helmet,EAST,4,66.08,264.31,0.00,94.90
+ORD-00371,2024-11-02,Hooli Supplies,Furniture,Standing Desk,East,2,573.69,1090.00,0.05,244.13
+ORD-00372,2023-12-23,Fabrikam Logistics,Apparel,Merino Wool Jumper,south,1,77.13,69.42,0.10,37.01
+ORD-00373,2024-01-25,Stark Group,Electronics,Wireless Headphones,East,1,88.43,70.74,0.20,23.67
+ORD-00374,2023-03-03,Cyberdyne Trading,Apparel,Running Shoes,South,3,121.89,365.68,0.00,144.51
+ORD-00375,2023-08-07,Soylent Partners,Office Supplies,Whiteboard Markers,South,5,16.21,77.01,0.05,28.34
+ORD-00376,2024-12-06,Tyrell Industries,Office Supplies,Printer Paper (500),South,1,9.52,9.52,0.00,1.65
+ORD-00377,2023-08-30,Prestige Logistics,Electronics,Laptop Stand,Central,4,45.13,162.48,0.10,76.16
+ORD-00378,2024-11-23,Prestige Group,Sports,Fitness Tracker,Central,3,125.90,377.70,0.00,141.76
+ORD-00379,2024-05-27,Stark Logistics,Office Supplies,Sticky Notes Bulk,West,1,22.23,22.23,0.00,11.00
+ORD-00380,2023-12-11,Fabrikam Supplies,Electronics,4K Monitor,North,6,337.43,1619.67,0.20,330.55
+ORD-00381,2024-12-27,Hooli Systems,Furniture,Bookshelf,East,3,174.42,470.93,0.10,151.93
+ORD-00382,2024-11-09,Globex Trading,Apparel,Running Shoes,South,3,121.61,364.83,0.00,142.32
+ORD-00383,2023-09-15,Stark Group,Furniture,Filing Cabinet,south,4,220.87,883.48,0.00,302.82
+ORD-00384,2024-10-28,Fabrikam Group,Sports,Cycling Helmet,Central,4,63.02,239.48,0.05,86.64
+ORD-00385,2023-04-14,Contoso Systems,Office Supplies,Sticky Notes Bulk,North,2,21.66,38.99,0.10,16.99
+ORD-00386,2024-02-27,Acme Logistics,Sports,Cycling Helmet,South,4,65.44,248.67,0.05,89.18
+ORD-00387,2024-07-23,Dunder Systems,Electronics,USB-C Docking Station,Central,2,201.29,402.59,0.00,114.76
+ORD-00388,2023-11-16,Globex Systems,Sports,Yoga Mat,South,5,35.02,175.09,0.00,79.26
+ORD-00389,2023-03-14,Cyberdyne Systems,Apparel,Running Shoes,West,2,119.79,215.61,0.10,96.65
+ORD-00390,2023-11-03,Globex Systems,Electronics,Wireless Headphones,East,3,89.01,267.04,NA,96.82
+ORD-00391,2024-11-25,Massive Logistics,Electronics,Mechanical Keyboard,East,2,124.18,248.35,0.00,106.56
+ORD-00392,2023-11-19,Acme Partners,Apparel,Running Shoes,East,3,117.12,316.24,0.10,116.73
+ORD-00393,2023-05-05,Sterling Partners,Furniture,Filing Cabinet,East,3,226.88,680.65,0.00,219.85
+ORD-00394,2024-07-04,Tyrell Trading,Electronics,Wireless Headphones,East,3,91.34,274.02,0.00,71.66
+ORD-00395,2023-12-15,Hooli Systems,Electronics,Wireless Headphones,North,1,91.35,91.35,0.00,34.31
+ORD-00396,2023-03-25,Cyberdyne Systems,Furniture,Ergonomic Chair,East,1,435.20,391.68,0.10,124.39
+ORD-00397,2023-04-13,Dunder Logistics,Office Supplies,Whiteboard Markers,West,4,15.49,61.97,0.00,23.86
+ORD-00398,2023-05-16,Hooli Holdings,Electronics,4K Monitor,Central,1,333.49,333.49,0.00,84.63
+ORD-00399,2023-03-30,Acme Supplies,Office Supplies,Ballpoint Pens (50),East,3,12.30,35.06,0.05,
+ORD-00400,2023-08-23,Soylent Industries,Furniture,Filing Cabinet,East,4,220.66,750.26,0.15,229.35
+ORD-00401,2024-07-31,Northwind Supplies,Office Supplies,Ballpoint Pens (50),north,2,12.27,24.54,0.00,11.76
+ORD-00402,2023-10-18,Massive Group,Sports,Yoga Mat,North,1,35.62,33.84,0.05,17.18
+ORD-00403,2024-06-17,Initech Systems,Furniture,Bookshelf,Central,1,184.73,184.73,0.00,65.07
+ORD-00404,2023-08-29,Dunder Supplies,Furniture,Standing Desk,South,3,592.76,1600.45,0.10,380.84
+ORD-00405,2023-07-26,Hooli Partners,Furniture,Ergonomic Chair,West,3,443.76,1131.59,0.15,368.09
+ORD-00406,2023-12-28,Dunder Logistics,Furniture,Ergonomic Chair,CENTRAL,4,465.67,1862.68,0.00,570.24
+ORD-00407,2023-11-09,Initech Systems,Apparel,Running Shoes,North,2,114.78,183.64,0.20,79.43
+ORD-00408,2023-07-21,Sterling Logistics,Office Supplies,Printer Paper (500),North,2,9.03,18.06,0.00,3.53
+ORD-00409,2024-12-11,Acme Partners,Electronics,Mechanical Keyboard,Central,3,116.41,314.32,0.10,119.92
+ORD-00410,2024-02-07,Fabrikam Systems,Office Supplies,Printer Paper (500),North,1,8.90,8.90,0.00,1.77
+ORD-00411,2024-07-10,Massive Systems,Furniture,Standing Desk,East,1,598.91,568.97,0.05,151.58
+ORD-00412,2024-09-06,Stark Systems,Office Supplies,Whiteboard Markers,Central,3,15.35,46.06,0.00,17.86
+ORD-00413,2023-10-26,Massive Group,Electronics,Mechanical Keyboard,North,4,120.09,480.36,0.00,184.66
+ORD-00414,2023-02-26,Fabrikam Group,Apparel,Merino Wool Jumper,South,2,79.37,158.74,0.00,93.54
+ORD-00415,2023-08-06,Acme Industries,Furniture,Ergonomic Chair,East,5,433.12,2165.60,0.00,634.17
+ORD-00416,2024-08-18,Dunder Partners,Apparel,Running Shoes,Central,4,117.97,424.69,NA,194.22
+ORD-00417,2024-11-17,Stark Logistics,Office Supplies,Whiteboard Markers,West,5,15.83,79.15,0.00,34.27
+ORD-00418,2023-07-31,Contoso Partners,Sports,Cycling Helmet,Central,2,63.26,126.51,0.00,47.84
+ORD-00419,2023-07-30,Vandelay Holdings,Furniture,Standing Desk,West,5,616.80,2929.81,0.05,713.77
+ORD-00420,2024-02-28,Acme Supplies,Sports,Dumbbell Set,East,2,91.37,164.47,0.10,49.16
+ORD-00421,2024-08-27,Fabrikam Trading,Electronics,Mechanical Keyboard,Central,1,122.84,104.42,0.15,33.02
+ORD-00422,2024-07-22,Tyrell Industries,Sports,Yoga Mat,East,4,34.13,136.51,0.00,
+ORD-00423,2023-03-23,Umbrella Holdings,Sports,Fitness Tracker,Central,2,123.88,222.98,0.10,80.26
+ORD-00424,2024-02-10,Fabrikam Trading,Furniture,Bookshelf,North,2,179.77,323.59,0.10,132.65
+ORD-00425,2023-05-10,Hooli Supplies,Furniture,Ergonomic Chair,North,5,451.00,2254.99,0.00,651.47
+ORD-00426,2024-11-13,Soylent Industries,Sports,Cycling Helmet,East,3,67.43,182.07,0.10,
+ORD-00427,2024-06-08,Umbrella Holdings,Office Supplies,Printer Paper (500),North,2,9.28,18.55,0.00,2.79
+ORD-00428,2023-01-26,Northwind Supplies,Furniture,Bookshelf,South,3,176.38,476.24,0.10,158.47
+ORD-00429,2023-06-06,Fabrikam Industries,Office Supplies,Printer Paper (500),South,1,8.88,7.99,0.10,1.19
+ORD-00430,2023-02-08,Tyrell Logistics,Office Supplies,Printer Paper (500),West,1,9.34,7.47,0.20,1.17
+ORD-00431,2023-12-13,,Sports,Dumbbell Set,East,3,88.53,265.58,0.00,89.76
+ORD-00432,2023-04-10,Contoso Holdings,Electronics,Wireless Headphones,East,6,90.45,542.69,NA,192.06
+ORD-00433,2023-09-10,Tyrell Holdings,Furniture,Ergonomic Chair,Central,2,454.62,909.23,0.00,256.51
+ORD-00434,2024-06-24,Initech Supplies,Electronics,USB-C Docking Station,West,2,185.04,333.08,0.10,81.89
+ORD-00435,2023-03-29,Globex Logistics,Electronics,Mechanical Keyboard,West,2,120.84,241.68,0.00,81.42
+ORD-00436,2023-03-30,Prestige Systems,Apparel,Waterproof Jacket,West,2,146.48,263.66,0.10,131.05
+ORD-00437,2023-08-11,Massive Supplies,Apparel,Running Shoes,Central,4,122.09,488.38,0.00,197.95
+ORD-00438,2023-12-24,Fabrikam Trading,Apparel,Waterproof Jacket,Central,2,148.79,282.70,0.05,129.39
+ORD-00439,2024-01-12,Cyberdyne Industries,Sports,Yoga Mat,South,2,33.73,67.46,0.00,35.21
+ORD-00440,2024-10-13,Hooli Logistics,Office Supplies,Sticky Notes Bulk,North,2,21.75,39.15,0.10,18.76
+ORD-00441,2024-09-12,Hooli Partners,Apparel,Merino Wool Jumper,East,2,78.29,156.58,0.00,75.67
+ORD-00442,2024-12-05,Initech Systems,Apparel,Waterproof Jacket,Central,4,155.41,559.47,0.10,269.92
+ORD-00443,2023-08-02,Acme Partners,Electronics,USB-C Docking Station,Central,2,181.60,363.21,0.00,110.45
+ORD-00444,2024-08-03,Initech Trading,Electronics,USB-C Docking Station,South,6,191.38,1033.46,0.10,325.27
+ORD-00445,2023-04-03,Acme Supplies,Office Supplies,Whiteboard Markers,East,3,15.60,46.80,0.00,17.28
+ORD-00446,2023-08-08,Dunder Logistics,Office Supplies,Sticky Notes Bulk,Central,1,22.06,19.85,NA,8.53
+ORD-00447,2023-03-27,Tyrell Supplies,Office Supplies,Sticky Notes Bulk,South,1,21.84,17.47,0.20,8.39
+ORD-00448,2023-12-28,Stark Holdings,Office Supplies,Sticky Notes Bulk,East,1,20.55,20.55,0.00,9.00
+ORD-00449,2023-03-17,Globex Systems,Electronics,Mechanical Keyboard,West,1,123.41,111.07,0.10,49.17
+ORD-00450,2023-08-30,Massive Partners,Office Supplies,Whiteboard Markers,North,1,15.46,14.69,0.05,5.87
+ORD-00451,2024-09-18,Initech Trading,Office Supplies,Printer Paper (500),East,1,8.64,8.21,0.05,1.49
+ORD-00452,2024-10-01,Initech Group,Electronics,Mechanical Keyboard,South,2,118.23,236.45,0.00,88.12
+ORD-00453,2024-06-13,Initech Systems,Apparel,Waterproof Jacket,Central,2,149.97,299.95,0.00,146.17
+ORD-00454,2024-07-29,Massive Group,Office Supplies,Whiteboard Markers,East,3,16.36,44.18,0.10,16.44
+ORD-00455,2024-07-12,Umbrella Systems,Sports,Yoga Mat,West,2,34.51,65.57,0.05,34.71
+ORD-00456,2024-07-25,Tyrell Group,Sports,Fitness Tracker,West,4,133.40,480.23,0.10,167.61
+ORD-00457,2023-05-06,Dunder Holdings,Furniture,Filing Cabinet,North,6,221.18,1327.09,NA,395.73
+ORD-00458,2023-11-16,Soylent Holdings,Sports,Dumbbell Set,North,4,89.63,358.52,0.00,110.65
+ORD-00459,2024-06-26,Fabrikam Industries,Electronics,4K Monitor,East,1,336.95,336.95,0.00,68.37
+ORD-00460,2023-10-30,Umbrella Supplies,Office Supplies,Ballpoint Pens (50),East,5,11.79,58.93,0.00,26.40
+ORD-00461,2023-12-14,Hooli Group,Sports,Dumbbell Set,West,1,87.43,87.43,0.00,27.57
+ORD-00462,2023-03-23,Massive Supplies,Apparel,Merino Wool Jumper,Central,4,80.28,321.12,0.00,175.85
+ORD-00463,2024-08-11,Hooli Group,Furniture,Filing Cabinet,North,4,225.63,857.38,0.05,251.37
+ORD-00464,2024-01-18,Cyberdyne Partners,Electronics,USB-C Docking Station,North,4,186.56,746.24,0.00,200.24
+ORD-00465,2024-06-22,,Furniture,Bookshelf,North,6,176.43,846.86,0.20,314.86
+ORD-00466,2023-04-29,,Sports,Yoga Mat,West,2,35.42,67.30,0.05,41.89
+ORD-00467,2024-07-10,Hooli Group,Electronics,USB-C Docking Station,Central,1,189.70,189.70,0.00,64.16
+ORD-00468,2023-04-05,Tyrell Systems,Furniture,Filing Cabinet,North,1,230.84,230.84,0.00,66.69
+ORD-00469,2023-05-13,Initech Logistics,Electronics,USB-C Docking Station,North,5,195.70,978.48,0.00,243.75
+ORD-00470,2023-08-10,Massive Systems,Office Supplies,Ballpoint Pens (50),South,1,12.22,12.22,NA,5.15
+ORD-00471,2024-01-27,Initech Supplies,Office Supplies,Whiteboard Markers,North,1,16.03,15.23,0.05,6.01
+ORD-00472,2024-01-14,Initech Industries,Office Supplies,Ballpoint Pens (50),South,2,12.65,24.04,NA,9.65
+ORD-00473,2023-01-11,Wayne Systems,Sports,Dumbbell Set,West,5,90.71,453.57,0.00,156.62
+ORD-00474,2023-10-26,Cyberdyne Group,Furniture,Bookshelf,East,4,178.05,712.21,0.00,261.04
+ORD-00475,2024-03-16,Umbrella Holdings,Office Supplies,Ballpoint Pens (50),West,1,12.11,12.11,0.00,5.30
+ORD-00476,2023-11-19,Prestige Logistics,Furniture,Standing Desk,North,3,592.73,1778.18,0.00,360.14
+ORD-00477,2023-05-27,Northwind Systems,Sports,Yoga Mat,West,2,35.33,70.65,0.00,47.30
+ORD-00478,2023-08-08,Tyrell Trading,Furniture,Filing Cabinet,North,2,234.98,422.96,0.10,135.96
+ORD-00479,2024-02-28,Northwind Group,Office Supplies,Printer Paper (500),West,3,8.87,26.60,0.00,5.34
+ORD-00480,2023-02-19,Massive Trading,Apparel,Waterproof Jacket,South,3,144.79,434.36,0.00,216.27
+ORD-00481,2023-01-03,Contoso Industries,Office Supplies,Printer Paper (500),Central,4,8.70,31.34,0.10,4.64
+ORD-00482,2024-07-31,Prestige Industries,Furniture,Bookshelf,South,1,175.27,175.27,0.00,60.62
+ORD-00483,2024-12-01,Dunder Partners,Apparel,Waterproof Jacket,South,3,153.32,459.95,0.00,230.57
+ORD-00484,2023-11-22,Sterling Supplies,Apparel,Running Shoes,North,4,118.72,451.15,0.05,189.19
+ORD-00485,2024-06-28,Globex Trading,Sports,Cycling Helmet,West,3,63.93,191.79,0.00,69.78
+ORD-00486,2023-07-14,Wayne Supplies,Electronics,Wireless Headphones,East,3,88.82,226.50,0.15,68.30
+ORD-00487,2023-04-19,Vandelay Partners,Furniture,Filing Cabinet,Central,4,233.55,934.20,0.00,285.04
+ORD-00488,2023-02-21,Vandelay Logistics,Furniture,Ergonomic Chair,South,5,467.61,2338.06,0.00,735.40
+ORD-00489,2024-07-14,Stark Supplies,Sports,Dumbbell Set,East,1,88.47,88.47,0.00,25.35
+ORD-00490,2023-10-11,Soylent Holdings,Furniture,Filing Cabinet,West,3,222.51,600.78,NA,193.43
+ORD-00491,2024-09-23,Dunder Supplies,Sports,Yoga Mat,East,1,35.76,33.97,0.05,17.89
+ORD-00492,2023-10-05,Stark Group,Electronics,Laptop Stand,West,5,44.98,224.90,0.00,100.24
+ORD-00493,2024-04-07,Umbrella Group,Office Supplies,Ballpoint Pens (50),South,7,12.93,72.42,0.20,31.62
+ORD-00494,2023-10-14,Stark Trading,Furniture,Ergonomic Chair,South,5,457.59,2287.94,0.00,654.85
+ORD-00495,2024-11-06,Northwind Holdings,Office Supplies,Printer Paper (500),North,3,8.89,25.34,0.05,4.50
+ORD-00496,2024-12-02,Umbrella Group,Electronics,Wireless Headphones,Central,2,87.11,165.50,0.05,53.59
+ORD-00497,2023-11-12,Northwind Holdings,Furniture,Filing Cabinet,West,3,220.80,662.41,0.00,185.79
+ORD-00498,2024-06-06,Acme Holdings,Office Supplies,Sticky Notes Bulk,East,1,22.27,21.15,0.05,9.44
+ORD-00499,2023-07-26,Stark Group,Furniture,Filing Cabinet,West,2,232.79,395.74,0.15,123.21
+ORD-00500,2024-10-15,Acme Trading,Sports,Yoga Mat,Central,5,35.15,158.17,0.10,
+ORD-00501,2024-05-07,Fabrikam Supplies,Apparel,Merino Wool Jumper,West,3,76.59,229.76,0.00,119.77
+ORD-00502,2023-05-11,Hooli Supplies,Apparel,Waterproof Jacket,East,2,146.53,293.07,0.00,129.82
+ORD-00503,2023-04-29,Soylent Systems,Apparel,Merino Wool Jumper,North,4,81.21,308.60,0.05,
+ORD-00504,2023-08-08,Fabrikam Logistics,Electronics,4K Monitor,East,2,319.63,511.40,0.20,118.62
+ORD-00505,2023-01-07,,Office Supplies,Whiteboard Markers,Central,2,15.43,30.86,0.00,11.67
+ORD-00506,2024-11-15,Dunder Logistics,Electronics,4K Monitor,West,4,321.66,1157.97,0.10,228.83
+ORD-00507,2023-07-24,Acme Group,Sports,Dumbbell Set,South,2,88.80,177.61,0.00,49.99
+ORD-00508,2023-12-09,Tyrell Partners,Electronics,4K Monitor,South,3,320.30,960.90,0.00,210.03
+ORD-00509,2024-12-19,Umbrella Holdings,Apparel,Merino Wool Jumper,West,5,79.51,377.67,0.05,188.37
+ORD-00510,2023-04-22,Initech Trading,Apparel,Waterproof Jacket,South,3,150.82,452.47,0.00,204.36
+ORD-00511,2023-05-18,Stark Systems,Furniture,Bookshelf,West,5,176.21,792.95,0.10,253.86
+ORD-00512,2023-04-24,Prestige Trading,Electronics,4K Monitor,North,2,325.64,586.16,0.10,114.51
+ORD-00513,2024-03-02,Initech Partners,Sports,Fitness Tracker,South,3,132.07,396.20,0.00,118.44
+ORD-00514,2023-10-11,Wayne Trading,Office Supplies,Sticky Notes Bulk,South,5,21.33,106.65,0.00,53.08
+ORD-00515,2023-09-29,Dunder Group,Sports,Fitness Tracker,East,1,128.20,121.79,0.05,41.76
+ORD-00516,2024-11-06,Vandelay Supplies,Apparel,Running Shoes,North,3,121.22,363.67,0.00,134.26
+ORD-00517,2024-09-16,Acme Logistics,Furniture,Filing Cabinet,East,2,229.24,435.56,0.05,124.58
+ORD-00518,2023-12-01,Fabrikam Group,Electronics,4K Monitor,Central,3,342.68,1028.04,0.00,231.79
+ORD-00519,2023-01-31,Northwind Systems,Furniture,Filing Cabinet,West,1,225.03,191.28,0.15,61.85
+ORD-00520,2024-06-16,Soylent Systems,Electronics,4K Monitor,South,5,346.26,1644.72,0.05,393.19
+ORD-00521,2023-10-02,Dunder Partners,Apparel,Waterproof Jacket,West,1,145.65,145.65,0.00,63.70
+ORD-00522,2023-12-08,Tyrell Logistics,Electronics,Mechanical Keyboard,North,3,121.96,365.87,0.00,144.71
+ORD-00523,2023-03-04,Fabrikam Partners,Furniture,Filing Cabinet,East,2,224.37,403.86,0.10,129.26
+ORD-00524,2024-09-01,Globex Holdings,Furniture,Filing Cabinet,South,1,223.75,201.38,0.10,57.77
+ORD-00525,2023-07-03,Globex Trading,Electronics,Laptop Stand,East,2,43.82,87.63,0.00,46.50
+ORD-00526,2023-08-10,Prestige Systems,Electronics,USB-C Docking Station,South,4,190.06,722.24,0.05,214.05
+ORD-00527,2024-08-12,Globex Systems,Sports,Fitness Tracker,Central,3,127.83,364.31,0.05,134.45
+ORD-00528,2024-09-11,Vandelay Logistics,Office Supplies,Printer Paper (500),North,4,9.06,34.42,0.05,5.96
+ORD-00529,2023-07-17,Northwind Supplies,Furniture,Standing Desk,East,3,592.43,1599.55,0.10,361.69
+ORD-00530,2023-10-24,Cyberdyne Supplies,Apparel,Running Shoes,South,1,119.18,95.34,0.20,41.89
+ORD-00531,2023-05-03,Northwind Supplies,Office Supplies,Sticky Notes Bulk,North,1,22.57,22.57,0.00,9.88
+ORD-00532,2024-06-19,Cyberdyne Supplies,Electronics,Wireless Headphones,South,1,94.91,75.93,0.20,21.93
+ORD-00533,2024-02-27,Soylent Logistics,Office Supplies,Ballpoint Pens (50),South,3,12.24,36.73,0.00,14.80
+ORD-00534,2024-12-18,Fabrikam Holdings,Electronics,Wireless Headphones,south,1,87.63,87.63,0.00,33.65
+ORD-00535,2024-07-25,Vandelay Trading,Electronics,Wireless Headphones,East,1,85.76,81.47,0.05,24.11
+ORD-00536,2024-05-12,Vandelay Holdings,Office Supplies,Printer Paper (500),West,1,8.96,8.51,NA,1.64
+ORD-00537,2024-03-04,Initech Trading,Office Supplies,Whiteboard Markers,East,3,16.33,49.00,0.00,18.74
+ORD-00538,2024-05-08,Sterling Systems,Office Supplies,Printer Paper (500),South,3,9.07,25.85,0.05,4.33
+ORD-00539,2023-09-19,Northwind Partners,Furniture,Filing Cabinet,East,3,223.81,671.43,0.00,216.15
+ORD-00540,2023-09-23,Soylent Group,Furniture,Ergonomic Chair,North,3,440.24,1320.72,0.00,346.94
+ORD-00541,2023-10-09,Hooli Industries,Apparel,Running Shoes,Central,3,119.33,357.99,0.00,129.55
+ORD-00542,2024-08-11,Umbrella Systems,Sports,Cycling Helmet,Central,2,65.60,124.63,0.05,50.92
+ORD-00543,2024-05-11,Contoso Industries,Sports,Yoga Mat,South,1,35.62,35.62,0.00,20.65
+ORD-00544,2024-08-24,Wayne Partners,Apparel,Merino Wool Jumper,North,1,80.22,68.19,0.15,35.63
+ORD-00545,2024-05-26,Fabrikam Trading,Electronics,Wireless Headphones,West,1,84.89,84.89,0.00,23.80
+ORD-00546,2024-02-06,Globex Trading,Furniture,Filing Cabinet,South,4,227.89,911.58,0.00,294.26
+ORD-00547,2024-11-21,Dunder Supplies,Furniture,Standing Desk,South,2,611.92,1223.84,0.00,287.76
+ORD-00548,2024-05-11,Northwind Trading,Electronics,4K Monitor,South,1,319.07,303.12,0.05,74.91
+ORD-00549,2024-07-25,Vandelay Group,Apparel,Merino Wool Jumper,East,2,78.31,148.80,0.05,73.83
+ORD-00550,2024-03-02,Acme Industries,Office Supplies,Sticky Notes Bulk,East,3,22.18,66.54,0.00,32.74
+ORD-00551,2023-09-21,Massive Partners,Sports,Dumbbell Set,North,2,90.49,180.99,0.00,54.67
+ORD-00552,2023-02-01,Contoso Partners,Electronics,Wireless Headphones,North,2,88.66,159.58,0.10,55.44
+ORD-00553,2024-07-07,Massive Supplies,Furniture,Bookshelf,North,3,181.64,544.93,0.00,180.62
+ORD-00554,2024-09-04,Hooli Partners,Electronics,Wireless Headphones,West,2,89.52,170.09,0.05,57.56
+ORD-00555,2024-10-20,Prestige Holdings,Office Supplies,Ballpoint Pens (50),West,3,11.71,35.13,0.00,14.81
+ORD-00556,2023-12-12,Dunder Systems,Electronics,Mechanical Keyboard,South,3,116.99,333.43,0.05,119.59
+ORD-00557,2024-02-04,Wayne Holdings,Electronics,Laptop Stand,East,1,45.25,45.25,0.00,21.89
+ORD-00558,2023-09-12,Hooli Supplies,Sports,Cycling Helmet,West,3,63.14,179.96,0.05,73.01
+ORD-00559,2024-08-23,Acme Partners,Sports,Cycling Helmet,North,3,63.90,191.71,0.00,70.24
+ORD-00560,2024-02-22,Northwind Group,Furniture,Filing Cabinet,Central,3,234.23,702.68,0.00,
+ORD-00561,2024-03-29,Acme Logistics,Office Supplies,Printer Paper (500),South,3,8.92,25.41,0.05,4.52
+ORD-00562,2023-09-21,Fabrikam Partners,Office Supplies,Ballpoint Pens (50),Central,2,12.54,25.08,0.00,11.33
+ORD-00563,2023-08-03,Umbrella Holdings,Electronics,Wireless Headphones,West,2,91.74,183.47,0.00,63.81
+ORD-00564,2024-04-18,Stark Partners,Electronics,4K Monitor,South,3,330.41,842.54,0.15,148.39
+ORD-00565,2023-11-11,Fabrikam Industries,Electronics,USB-C Docking Station,South,1,186.73,177.39,0.05,41.11
+ORD-00566,2024-01-09,Globex Supplies,Furniture,Filing Cabinet,East,2,224.49,448.97,0.00,138.36
+ORD-00567,2023-12-30,Umbrella Trading,Office Supplies,Printer Paper (500),West,1,8.78,8.35,0.05,1.31
+ORD-00568,2024-01-11,Northwind Industries,Furniture,Filing Cabinet,North,1,230.22,184.18,0.20,57.29
+ORD-00569,2023-07-15,Stark Supplies,Apparel,Running Shoes,Central,1,122.74,122.74,0.00,54.10
+ORD-00570,2023-06-01,Northwind Supplies,Apparel,Waterproof Jacket,South,2,147.28,250.38,0.15,
+ORD-00571,2024-01-01,Wayne Group,Apparel,Running Shoes,North,1,118.12,100.41,0.15,42.19
+ORD-00572,2024-07-03,Initech Systems,Office Supplies,Ballpoint Pens (50),North,1,13.05,13.05,0.00,5.79
+ORD-00573,2023-04-27,Umbrella Logistics,Furniture,Bookshelf,North,3,180.90,542.69,0.00,185.52
+ORD-00574,2023-11-09,Initech Logistics,Electronics,Mechanical Keyboard,central,1,120.74,120.74,0.00,46.39
+ORD-00575,2024-11-23,Contoso Logistics,Electronics,Mechanical Keyboard,North,2,119.82,239.64,0.00,91.40
+ORD-00576,2024-04-16,Massive Trading,Furniture,Bookshelf,North,3,187.42,562.25,0.00,223.49
+ORD-00577,2024-05-24,Globex Group,Apparel,Running Shoes,West,1,118.93,95.15,0.20,34.26
+ORD-00578,2024-01-12,Hooli Systems,Office Supplies,Sticky Notes Bulk,East,3,22.47,60.66,0.10,29.10
+ORD-00579,2023-06-14,Fabrikam Logistics,Sports,Yoga Mat,Central,1,34.60,31.14,0.10,16.99
+ORD-00580,2024-03-24,Prestige Supplies,Furniture,Filing Cabinet,West,2,225.75,451.49,0.00,127.64
+ORD-00581,2024-06-02,Cyberdyne Supplies,Electronics,4K Monitor,East,1,345.47,345.47,0.00,80.73
+ORD-00582,2024-02-18,Tyrell Holdings,Furniture,Standing Desk,North,3,609.47,1736.98,0.05,440.43
+ORD-00583,2024-09-09,Globex Industries,Office Supplies,Whiteboard Markers,East,2,15.74,31.48,0.00,11.94
+ORD-00584,2023-07-17,Soylent Industries,Furniture,Ergonomic Chair,North,4,458.26,1741.39,0.05,538.91
+ORD-00585,2023-06-04,Dunder Trading,Electronics,Wireless Headphones,West,1,86.40,86.40,0.00,35.40
+ORD-00586,2023-03-19,Soylent Group,Sports,Yoga Mat,South,4,34.61,131.51,0.05,67.08
+ORD-00587,2023-07-10,Hooli Holdings,Sports,Yoga Mat,North,1,35.77,35.77,0.00,21.39
+ORD-00588,2024-04-08,Stark Holdings,Apparel,Waterproof Jacket,South,2,149.52,299.04,0.00,145.98
+ORD-00589,2023-03-01,Wayne Systems,Electronics,4K Monitor,East,4,338.15,1352.58,0.00,342.37
+ORD-00590,2024-08-15,Globex Logistics,Apparel,Merino Wool Jumper,South,3,78.62,235.85,0.00,131.85
+ORD-00591,2023-06-17,Umbrella Holdings,Furniture,Ergonomic Chair,South,4,444.74,1778.95,0.00,612.88
+ORD-00592,2024-08-08,Globex Supplies,Sports,Dumbbell Set,East,4,89.23,321.24,0.10,93.48
+ORD-00593,2024-01-12,Prestige Holdings,Electronics,USB-C Docking Station,South,1,190.33,190.33,0.00,51.54
+ORD-00594,2024-04-30,Northwind Logistics,Electronics,4K Monitor,South,1,334.65,301.18,0.10,59.27
+ORD-00595,2024-06-11,Massive Partners,Electronics,Mechanical Keyboard,South,2,122.68,208.56,0.15,84.01
+ORD-00596,2024-04-17,Wayne Partners,Sports,Cycling Helmet,North,2,63.88,102.21,0.20,40.94
+ORD-00597,2024-09-21,Prestige Partners,Electronics,Wireless Headphones,West,2,87.97,167.14,NA,53.26
+ORD-00598,2023-06-17,Globex Supplies,Apparel,Running Shoes,South,2,115.84,231.68,0.00,110.39
+ORD-00599,2024-07-01,Tyrell Industries,Furniture,Filing Cabinet,North,2,227.14,454.29,0.00,147.65
+ORD-00600,2024-04-15,Vandelay Systems,Office Supplies,Sticky Notes Bulk,North,4,21.24,72.22,0.15,31.03
+ORD-00601,2024-01-05,Acme Trading,Office Supplies,Sticky Notes Bulk,North,2,22.49,40.48,0.10,17.21
+ORD-00602,2024-02-07,Northwind Systems,Sports,Fitness Tracker,Central,3,127.88,383.63,0.00,118.74
+ORD-00603,2024-07-17,Fabrikam Logistics,Apparel,Merino Wool Jumper,Central,2,81.55,138.63,0.15,73.81
+ORD-00604,2023-04-03,Stark Logistics,Office Supplies,Ballpoint Pens (50),East,3,12.66,36.09,0.05,14.61
+ORD-00605,2023-08-05,Fabrikam Systems,Apparel,Waterproof Jacket,South,1,150.19,142.68,0.05,67.30
+ORD-00606,2023-02-13,Massive Trading,Electronics,Mechanical Keyboard,East,3,118.99,339.11,0.05,115.77
+ORD-00607,2024-01-01,Tyrell Group,Furniture,Ergonomic Chair,East,2,447.26,894.52,0.00,246.88
+ORD-00608,2024-08-25,Cyberdyne Systems,Sports,Yoga Mat,South,5,36.46,182.30,0.00,97.28
+ORD-00609,2023-09-22,Northwind Industries,Apparel,Waterproof Jacket,North,4,148.13,592.52,0.00,275.41
+ORD-00610,2024-12-19,,Sports,Cycling Helmet,South,2,63.41,126.83,0.00,40.87
+ORD-00611,2023-07-12,Sterling Industries,Sports,Dumbbell Set,East,3,86.57,259.72,0.00,74.85
+ORD-00612,2024-10-17,Northwind Systems,Electronics,USB-C Docking Station,South,2,194.02,368.64,0.05,96.20
+ORD-00613,2024-11-17,Fabrikam Logistics,Furniture,Ergonomic Chair,West,4,451.56,1715.91,0.05,402.89
+ORD-00614,2023-04-02,Hooli Holdings,Office Supplies,Whiteboard Markers,South,3,15.95,45.47,0.05,19.10
+ORD-00615,2023-03-28,Stark Trading,Office Supplies,Sticky Notes Bulk,Central,5,21.57,107.86,0.00,44.55
+ORD-00616,2024-12-14,Contoso Trading,Office Supplies,Printer Paper (500),West,3,8.97,24.22,0.10,3.96
+ORD-00617,2024-01-25,Cyberdyne Trading,Office Supplies,Ballpoint Pens (50),Central,1,12.52,12.52,0.00,5.66
+ORD-00618,2024-07-24,Dunder Group,Office Supplies,Sticky Notes Bulk,Central,2,21.58,41.00,0.05,18.25
+ORD-00619,2024-04-04,Stark Supplies,Electronics,Laptop Stand,North,5,44.64,212.02,0.05,78.22
+ORD-00620,2024-11-13,Vandelay Partners,Sports,Fitness Tracker,Central,1,126.74,120.40,0.05,46.42
+ORD-00621,2023-06-26,Sterling Holdings,Apparel,Merino Wool Jumper,South,1,80.88,80.88,0.00,43.12
+ORD-00622,2024-01-12,Wayne Industries,Furniture,Filing Cabinet,West,4,224.48,897.93,0.00,256.67
+ORD-00623,2024-05-08,Acme Holdings,Furniture,Bookshelf,West,3,184.63,526.19,0.05,198.08
+ORD-00624,2024-09-02,Umbrella Supplies,Apparel,Merino Wool Jumper,South,3,78.96,213.19,0.10,97.18
+ORD-00625,2023-09-18,Wayne Logistics,Apparel,Merino Wool Jumper,West,1,78.07,78.07,0.00,41.68
+ORD-00626,2024-03-16,Globex Industries,Electronics,4K Monitor,East,2,334.20,668.39,0.00,162.78
+ORD-00627,2023-06-12,Cyberdyne Logistics,Sports,Yoga Mat,South,3,34.00,86.71,0.15,51.44
+ORD-00628,2023-06-26,Contoso Systems,Office Supplies,Sticky Notes Bulk,South,2,22.49,42.74,0.05,18.23
+ORD-00629,2024-04-09,Cyberdyne Logistics,Sports,Dumbbell Set,Central,4,90.09,360.36,0.00,106.58
+ORD-00630,2023-10-27,Contoso Logistics,Electronics,USB-C Docking Station,South,1,182.66,155.26,0.15,
+ORD-00631,2023-05-23,Globex Group,Furniture,Bookshelf,North,2,176.91,353.82,0.00,133.75
+ORD-00632,2024-01-18,Umbrella Logistics,Furniture,Ergonomic Chair,West,3,465.36,1256.48,0.10,414.27
+ORD-00633,2024-12-07,Tyrell Group,Electronics,USB-C Docking Station,Central,1,189.35,189.35,0.00,53.48
+ORD-00634,2024-08-29,Fabrikam Group,Apparel,Waterproof Jacket,North,3,143.97,388.72,0.10,201.49
+ORD-00635,2024-06-25,Stark Group,Office Supplies,Sticky Notes Bulk,South,2,22.08,37.54,0.15,
+ORD-00636,2024-02-02,Hooli Supplies,Furniture,Standing Desk,West,4,595.21,2142.74,0.10,
+ORD-00637,2023-09-27,Umbrella Trading,Furniture,Bookshelf,South,1,183.95,156.36,0.15,60.62
+ORD-00638,2023-08-01,,Furniture,Bookshelf,Central,2,184.95,332.92,0.10,116.44
+ORD-00639,2023-12-15,Sterling Logistics,Sports,Dumbbell Set,West,5,92.17,460.84,0.00,133.29
+ORD-00640,2024-11-11,Wayne Holdings,Office Supplies,Ballpoint Pens (50),East,1,12.73,12.73,0.00,5.03
+ORD-00641,2023-06-26,Vandelay Systems,Apparel,Waterproof Jacket,West,1,148.82,148.82,0.00,79.76
+ORD-00642,2024-03-21,Massive Group,Sports,Yoga Mat,WEST,1,35.93,35.93,0.00,19.12
+ORD-00643,2023-09-28,Massive Trading,Electronics,4K Monitor,South,3,323.26,872.79,0.10,195.74
+ORD-00644,2023-05-01,Stark Logistics,Electronics,Mechanical Keyboard,East,2,121.84,219.32,0.10,72.73
+ORD-00645,2024-08-16,Wayne Systems,Office Supplies,Whiteboard Markers,North,4,15.99,63.97,0.00,29.72
+ORD-00646,2024-04-03,Acme Logistics,Sports,Dumbbell Set,south,1,89.47,84.99,0.05,23.32
+ORD-00647,2023-02-22,Cyberdyne Industries,Furniture,Ergonomic Chair,West,3,460.58,1381.75,0.00,452.27
+ORD-00648,2024-08-01,Dunder Holdings,Furniture,Bookshelf,West,3,181.54,462.91,0.15,159.11
+ORD-00649,2024-06-20,Soylent Partners,Sports,Dumbbell Set,West,5,89.08,445.42,0.00,132.63
+ORD-00650,2024-09-25,Contoso Group,Electronics,Mechanical Keyboard,West,5,122.08,518.84,0.15,217.46
+ORD-00651,2023-08-27,Massive Partners,Sports,Cycling Helmet,South,2,61.76,105.00,0.15,35.97
+ORD-00652,2024-05-02,Umbrella Systems,Apparel,Running Shoes,South,3,119.43,340.38,0.05,136.19
+ORD-00653,2023-06-23,Fabrikam Industries,Furniture,Bookshelf,South,3,172.26,516.79,0.00,185.96
+ORD-00654,2024-07-17,Stark Holdings,Sports,Yoga Mat,East,4,35.41,141.64,0.00,83.93
+ORD-00655,2023-05-29,Massive Systems,Office Supplies,Ballpoint Pens (50),East,4,12.64,50.56,0.00,18.94
+ORD-00656,2024-12-16,Initech Systems,Sports,Cycling Helmet,South,4,62.72,250.86,0.00,107.43
+ORD-00657,2024-06-21,Vandelay Holdings,Office Supplies,Whiteboard Markers,West,2,16.26,32.52,NA,13.56
+ORD-00658,2024-03-22,Umbrella Trading,Furniture,Filing Cabinet,West,1,227.70,204.93,0.10,69.66
+ORD-00659,2024-04-23,Umbrella Holdings,Sports,Cycling Helmet,West,5,63.67,302.44,0.05,108.42
+ORD-00660,2024-07-21,Sterling Industries,Office Supplies,Ballpoint Pens (50),West,4,12.45,49.81,0.00,23.84
+ORD-00661,2024-02-07,Acme Partners,Apparel,Waterproof Jacket,East,3,147.07,441.22,0.00,186.42
+ORD-00662,2023-09-25,Umbrella Group,Sports,Yoga Mat,South,2,34.45,68.91,0.00,33.96
+ORD-00663,2023-05-14,Globex Group,Sports,Fitness Tracker,North,4,129.43,517.73,0.00,174.64
+ORD-00664,2023-06-28,Cyberdyne Partners,Apparel,Running Shoes,North,2,118.39,201.27,0.15,74.68
+ORD-00665,2023-01-12,Northwind Systems,Apparel,Waterproof Jacket,East,1,149.60,142.12,0.05,65.94
+ORD-00666,2023-09-06,Prestige Industries,Electronics,Laptop Stand,Central,3,44.08,119.02,0.10,53.26
+ORD-00667,2023-10-31,Prestige Group,Furniture,Filing Cabinet,North,3,232.96,698.87,NA,238.25
+ORD-00668,2024-02-20,Northwind Holdings,Office Supplies,Whiteboard Markers,West,1,15.52,13.19,0.15,5.75
+ORD-00669,2023-09-13,Cyberdyne Group,Sports,Fitness Tracker,West,3,124.48,317.41,0.15,105.32
+ORD-00670,2023-07-13,Soylent Systems,Electronics,4K Monitor,West,5,318.64,1593.18,0.00,369.20
+ORD-00671,2023-07-13,Hooli Holdings,Apparel,Waterproof Jacket,Central,1,150.14,142.64,0.05,81.97
+ORD-00672,2024-05-01,Globex Partners,Apparel,Waterproof Jacket,East,3,144.93,413.04,0.05,239.54
+ORD-00673,2024-07-05,Contoso Trading,Sports,Dumbbell Set,South,3,90.94,272.83,0.00,85.58
+ORD-00674,2023-11-04,Initech Partners,Electronics,Laptop Stand,Central,4,43.64,139.66,0.20,62.35
+ORD-00675,2023-06-09,Soylent Holdings,Electronics,USB-C Docking Station,West,3,185.59,556.78,NA,146.19
+ORD-00676,2023-12-17,Prestige Group,Electronics,Wireless Headphones,West,3,90.09,256.75,0.05,77.80
+ORD-00677,2023-04-23,Soylent Industries,Electronics,Mechanical Keyboard,East,2,119.92,239.85,0.00,89.62
+ORD-00678,2023-07-04,Prestige Logistics,Office Supplies,Printer Paper (500),North,2,9.02,17.14,0.05,2.73
+ORD-00679,2023-10-26,Stark Logistics,Apparel,Merino Wool Jumper,North,2,78.35,148.87,0.05,70.60
+ORD-00680,2024-01-18,Vandelay Trading,Sports,Dumbbell Set,West,5,86.74,433.70,0.00,97.29
+ORD-00681,2024-04-14,Stark Trading,Sports,Dumbbell Set,North,2,89.61,179.23,0.00,53.85
+ORD-00682,2024-09-09,Northwind Trading,Sports,Cycling Helmet,NORTH,1,67.38,67.38,0.00,28.70
+ORD-00683,2024-08-24,Wayne Logistics,Apparel,Merino Wool Jumper,North,2,80.81,161.63,0.00,90.73
+ORD-00684,2023-09-16,Hooli Partners,Electronics,Wireless Headphones,East,3,90.02,256.54,0.05,89.89
+ORD-00685,2023-12-03,,Electronics,4K Monitor,Central,2,324.93,617.37,0.05,147.93
+ORD-00686,2024-08-01,Sterling Industries,Electronics,Wireless Headphones,South,4,90.02,360.09,0.00,107.73
+ORD-00687,2023-08-06,Soylent Systems,Office Supplies,Sticky Notes Bulk,South,2,23.11,46.21,NA,15.72
+ORD-00688,2023-05-20,Soylent Group,Apparel,Merino Wool Jumper,East,3,77.81,221.75,0.05,120.38
+ORD-00689,2023-06-02,Northwind Industries,Sports,Dumbbell Set,North,3,90.76,272.27,0.00,77.88
+ORD-00690,2024-10-09,Initech Partners,Electronics,USB-C Docking Station,North,2,192.53,346.56,0.10,98.84
+ORD-00691,2024-05-01,Wayne Holdings,Sports,Fitness Tracker,Central,1,128.30,115.47,0.10,38.50
+ORD-00692,2023-10-03,Sterling Industries,Sports,Fitness Tracker,West,4,127.96,511.84,0.00,159.95
+ORD-00693,2023-08-03,Umbrella Industries,Electronics,USB-C Docking Station,"South ",2,180.29,342.55,0.05,94.11
+ORD-00694,2023-10-10,Globex Systems,Apparel,Running Shoes,East,1,118.03,118.03,0.00,49.17
+ORD-00695,2024-10-16,Wayne Supplies,Electronics,4K Monitor,North,1,328.50,279.22,0.15,60.34
+ORD-00696,2023-09-01,Dunder Systems,Electronics,USB-C Docking Station,north,2,187.66,375.33,0.00,102.33
+ORD-00697,2024-03-06,Tyrell Logistics,Electronics,4K Monitor,North,2,326.25,619.87,0.05,143.99
+ORD-00698,2024-04-01,Tyrell Trading,Office Supplies,Sticky Notes Bulk,North,3,21.33,60.79,0.05,28.98
+ORD-00699,2024-04-29,Sterling Industries,Sports,Cycling Helmet,Central,1,60.77,60.77,0.00,23.05
+ORD-00700,2023-08-02,Umbrella Systems,Apparel,Merino Wool Jumper,South,5,80.25,401.25,0.00,218.14
+ORD-00701,2024-08-04,Umbrella Supplies,Electronics,4K Monitor,west,3,334.00,901.80,0.10,215.05
+ORD-00702,2023-08-15,Stark Logistics,Sports,Fitness Tracker,East,1,125.05,118.80,0.05,43.38
+ORD-00703,2023-06-16,Initech Industries,Apparel,Running Shoes,East,3,119.25,357.74,0.00,159.28
+ORD-00704,2024-07-23,Soylent Logistics,Electronics,USB-C Docking Station,East,5,193.44,918.83,0.05,194.67
+ORD-00705,2023-08-21,Umbrella Group,Office Supplies,Printer Paper (500),West,1,9.06,9.06,NA,1.82
+ORD-00706,2024-11-13,Massive Holdings,Furniture,Filing Cabinet,east,3,225.94,677.83,0.00,227.05
+ORD-00707,2023-05-30,Soylent Partners,Furniture,Standing Desk,east,3,599.66,1619.07,0.10,430.17
+ORD-00708,2024-06-10,Prestige Industries,Sports,Yoga Mat,north,1,35.28,35.28,0.00,18.38
+ORD-00709,2024-07-12,Fabrikam Partners,Sports,Dumbbell Set,East,1,91.18,91.18,0.00,24.69
+ORD-00710,2023-09-25,Massive Logistics,Office Supplies,Whiteboard Markers,West,3,15.92,42.98,0.10,19.03
+ORD-00711,2023-02-01,Umbrella Group,Electronics,Laptop Stand,Central,4,45.53,173.02,0.05,82.88
+ORD-00712,2024-09-07,Initech Systems,Electronics,Mechanical Keyboard,Central,1,119.43,119.43,0.00,47.50
+ORD-00713,2024-03-09,Globex Industries,Furniture,Ergonomic Chair,Central,2,455.79,911.59,0.00,242.65
+ORD-00714,2023-04-19,Prestige Supplies,Sports,Fitness Tracker,Central,2,126.61,240.55,0.05,79.05
+ORD-00715,2024-07-14,Wayne Logistics,Furniture,Filing Cabinet,Central,1,241.14,217.03,0.10,59.00
+ORD-00716,2024-09-16,Massive Partners,Sports,Yoga Mat,West,1,35.47,35.47,0.00,15.98
+ORD-00717,2024-06-01,Tyrell Logistics,Electronics,Mechanical Keyboard,West,3,118.60,338.01,0.05,108.14
+ORD-00718,2023-12-08,Umbrella Group,Electronics,4K Monitor,North,1,327.14,327.14,0.00,75.43
+ORD-00719,2024-09-17,Umbrella Logistics,Office Supplies,Whiteboard Markers,West,1,15.51,13.18,0.15,5.26
+ORD-00720,2023-07-04,Dunder Trading,Sports,Yoga Mat,Central,1,35.35,35.35,0.00,17.72
+ORD-00721,2023-06-07,Cyberdyne Trading,Sports,Yoga Mat,West,2,34.61,58.84,0.15,30.32
+ORD-00722,2024-11-24,,Office Supplies,Sticky Notes Bulk,South,2,22.29,44.58,0.00,16.76
+ORD-00723,2023-07-27,Acme Trading,Sports,Yoga Mat,West,2,36.18,68.74,0.05,31.91
+ORD-00724,2024-11-09,Wayne Logistics,Apparel,Merino Wool Jumper,South,1,77.38,73.51,NA,41.42
+ORD-00725,2024-06-09,Wayne Holdings,Furniture,Filing Cabinet,East,6,233.24,1399.44,0.00,405.40
+ORD-00726,2023-12-24,Soylent Systems,Sports,Fitness Tracker,West,1,132.64,112.74,0.15,42.20
+ORD-00727,2024-12-08,Initech Systems,Office Supplies,Printer Paper (500),North,2,9.02,18.03,0.00,3.73
+ORD-00728,2024-12-15,Stark Logistics,Office Supplies,Printer Paper (500),Central,1,8.85,7.96,0.10,1.46
+ORD-00729,2024-12-27,Hooli Trading,Apparel,Running Shoes,West,4,117.42,446.18,NA,170.42
+ORD-00730,2024-10-27,Soylent Trading,Electronics,Laptop Stand,North,3,43.55,124.12,0.05,59.47
+ORD-00731,2024-01-21,Initech Systems,Furniture,Ergonomic Chair,East,1,459.09,459.09,0.00,123.43
+ORD-00732,2024-04-09,Vandelay Logistics,Sports,Cycling Helmet,Central,3,64.72,184.44,NA,79.29
+ORD-00733,2024-01-20,Fabrikam Trading,Sports,Cycling Helmet,North,1,61.70,61.70,0.00,22.50
+ORD-00734,2023-04-05,Umbrella Systems,Electronics,USB-C Docking Station,West,3,193.31,579.94,0.00,145.17
+ORD-00735,2024-01-10,Fabrikam Industries,Electronics,Wireless Headphones,North,4,90.46,325.65,0.10,116.22
+ORD-00736,2024-03-05,Globex Trading,Electronics,4K Monitor,South,4,339.56,1290.32,0.05,260.32
+ORD-00737,2023-07-07,,Sports,Yoga Mat,South,1,36.14,30.72,0.15,16.79
+ORD-00738,2023-04-02,Initech Partners,Office Supplies,Sticky Notes Bulk,East,1,22.82,22.82,0.00,11.36
+ORD-00739,2023-11-04,Wayne Partners,Office Supplies,Ballpoint Pens (50),East,5,12.09,57.45,0.05,24.26
+ORD-00740,2024-02-20,Prestige Holdings,Furniture,Bookshelf,West,1,173.92,173.92,0.00,63.52
+ORD-00741,2024-01-26,Globex Group,Sports,Fitness Tracker,South,3,132.73,378.29,0.05,135.93
+ORD-00742,2023-08-02,Hooli Group,Furniture,Ergonomic Chair,North,3,448.20,1344.60,NA,435.29
+ORD-00743,2023-10-23,Massive Logistics,Electronics,Wireless Headphones,East,2,90.57,181.14,0.00,57.01
+ORD-00744,2024-09-27,Wayne Supplies,Office Supplies,Printer Paper (500),South,1,9.23,9.23,0.00,1.66
+ORD-00745,2023-04-20,Dunder Systems,Electronics,Wireless Headphones,South,3,90.27,270.82,0.00,93.46
+ORD-00746,2023-08-03,Initech Holdings,Electronics,USB-C Docking Station,North,1,187.33,187.33,0.00,53.27
+ORD-00747,2024-10-22,Initech Supplies,Furniture,Ergonomic Chair,West,2,464.96,929.93,NA,301.04
+ORD-00748,2023-08-10,Contoso Trading,Sports,Dumbbell Set,Central,5,94.08,423.38,0.10,127.12
+ORD-00749,2023-03-04,Dunder Systems,Electronics,Mechanical Keyboard,Central,3,119.61,287.06,0.20,106.14
+ORD-00750,2023-08-11,Acme Partners,Furniture,Bookshelf,East,4,183.73,624.67,0.15,198.82
+ORD-00751,2023-03-29,Northwind Systems,Electronics,Laptop Stand,Central,5,44.59,222.96,0.00,98.41
+ORD-00752,2024-11-13,Soylent Trading,Electronics,Mechanical Keyboard,South,1,120.06,120.06,0.00,48.99
+ORD-00753,2024-07-17,Umbrella Logistics,Apparel,Merino Wool Jumper,East,5,79.06,375.54,0.05,233.94
+ORD-00754,2024-07-06,Prestige Holdings,Office Supplies,Ballpoint Pens (50),West,10,12.62,126.16,0.00,55.83
+ORD-00755,2024-08-23,Acme Systems,Apparel,Running Shoes,North,3,114.53,274.87,0.20,104.47
+ORD-00756,2023-06-20,Sterling Industries,Office Supplies,Ballpoint Pens (50),Central,2,12.61,21.43,0.15,10.17
+ORD-00757,2024-11-30,Initech Systems,Electronics,4K Monitor,West,4,333.97,1335.87,0.00,319.57
+ORD-00758,2023-08-26,Wayne Logistics,Electronics,Mechanical Keyboard,East,1,119.66,113.68,NA,46.43
+ORD-00759,2024-03-09,Wayne Logistics,Electronics,Wireless Headphones,Central,2,89.90,170.80,0.05,55.67
+ORD-00760,2024-08-13,Globex Supplies,Office Supplies,Whiteboard Markers,Central,4,15.55,62.21,0.00,19.12
+ORD-00761,2023-04-22,Umbrella Trading,Furniture,Standing Desk,West,1,590.90,561.35,0.05,148.14
+ORD-00762,2023-01-25,Acme Trading,Electronics,USB-C Docking Station,Central,1,192.52,192.52,0.00,56.74
+ORD-00763,2024-03-07,Fabrikam Group,Electronics,USB-C Docking Station,South,4,193.48,773.94,0.00,240.29
+ORD-00764,2023-11-22,Umbrella Industries,Sports,Cycling Helmet,East,1,61.66,61.66,0.00,20.58
+ORD-00765,2024-09-02,Initech Trading,Office Supplies,Printer Paper (500),Central,1,8.77,8.77,0.00,1.68
+ORD-00766,2023-01-07,Soylent Industries,Electronics,Laptop Stand,West,4,45.10,180.40,0.00,85.10
+ORD-00767,2024-02-08,Dunder Industries,Office Supplies,Sticky Notes Bulk,East,5,22.60,113.01,0.00,51.53
+ORD-00768,2024-11-12,Initech Trading,Electronics,4K Monitor,North,3,330.50,991.49,0.00,189.33
+ORD-00769,2024-12-30,Cyberdyne Logistics,Apparel,Running Shoes,North,4,115.26,461.05,0.00,171.09
+ORD-00770,2023-01-09,Dunder Group,Furniture,Ergonomic Chair,West,5,443.85,2219.23,0.00,636.38
+ORD-00771,2023-07-21,Contoso Logistics,Office Supplies,Printer Paper (500),South,2,9.27,18.53,0.00,3.08
+ORD-00772,2024-12-26,Fabrikam Trading,Apparel,Waterproof Jacket,south,1,143.27,121.78,0.15,61.94
+ORD-00773,2024-06-28,Fabrikam Trading,Sports,Dumbbell Set,South,3,88.25,264.75,0.00,72.22
+ORD-00774,2024-11-30,Stark Trading,Apparel,Running Shoes,East,2,122.15,232.09,0.05,109.06
+ORD-00775,2023-02-24,Initech Systems,Electronics,Mechanical Keyboard,East,4,116.80,467.18,0.00,184.11
+ORD-00776,2023-04-18,Vandelay Logistics,Office Supplies,Ballpoint Pens (50),South,4,12.55,45.17,0.10,16.66
+ORD-00777,2023-08-14,Stark Industries,Electronics,USB-C Docking Station,Central,2,190.90,343.62,0.10,97.52
+ORD-00778,2024-05-02,Dunder Industries,Electronics,4K Monitor,South,2,315.17,504.28,0.20,98.36
+ORD-00779,2023-08-27,Vandelay Holdings,Office Supplies,Sticky Notes Bulk,West,1,21.65,21.65,0.00,9.61
+ORD-00780,2024-01-02,Vandelay Systems,Office Supplies,Whiteboard Markers,North,4,15.78,63.13,0.00,24.91
+ORD-00781,2024-02-25,Initech Systems,Furniture,Bookshelf,West,1,188.44,188.44,0.00,56.87
+ORD-00782,2024-01-30,Initech Group,Office Supplies,Whiteboard Markers,North,2,16.19,32.39,0.00,11.24
+ORD-00783,2023-01-02,Dunder Group,Sports,Fitness Tracker,West,4,126.27,454.56,0.10,158.91
+ORD-00784,2024-04-19,Contoso Industries,Furniture,Ergonomic Chair,South,1,459.96,367.97,0.20,102.91
+ORD-00785,2024-03-21,Vandelay Trading,Furniture,Filing Cabinet,North,3,239.04,717.13,0.00,210.16
+ORD-00786,2023-07-12,Massive Industries,Office Supplies,Ballpoint Pens (50),Central,1,12.41,11.17,0.10,4.35
+ORD-00787,2024-07-03,Initech Holdings,Furniture,Standing Desk,South,3,590.65,1506.16,0.15,
+ORD-00788,2024-08-12,Initech Industries,Furniture,Filing Cabinet,North,4,234.15,936.62,NA,
+ORD-00789,2024-08-30,Contoso Supplies,Sports,Dumbbell Set,North,4,88.44,336.05,0.05,106.23
+ORD-00790,2024-10-23,Vandelay Systems,Apparel,Waterproof Jacket,East,1,149.02,149.02,0.00,
+ORD-00791,2023-12-26,Wayne Industries,Sports,Cycling Helmet,North,2,64.67,116.40,0.10,
+ORD-00792,2024-09-06,Prestige Logistics,Apparel,Running Shoes,Central,4,119.92,479.67,0.00,196.21
+ORD-00793,2023-01-28,Vandelay Supplies,Electronics,Wireless Headphones,West,3,89.43,268.29,NA,85.84
+ORD-00794,2023-10-30,Soylent Trading,Apparel,Waterproof Jacket,South,2,149.78,239.65,0.20,113.55
+ORD-00795,2024-08-14,Wayne Industries,Furniture,Ergonomic Chair,Central,2,450.21,900.42,0.00,269.01
+ORD-00796,2024-07-14,Wayne Partners,Electronics,USB-C Docking Station,Central,3,186.05,474.43,0.15,
+ORD-00797,2024-06-14,Hooli Partners,Office Supplies,Sticky Notes Bulk,South,5,22.77,108.16,0.05,48.33
+ORD-00798,2023-09-18,Wayne Industries,Electronics,USB-C Docking Station,East,3,185.57,556.70,0.00,154.96
+ORD-00799,2024-06-02,Fabrikam Holdings,Apparel,Waterproof Jacket,North,1,149.90,149.90,0.00,66.04
+ORD-00800,2024-03-23,Soylent Partners,Electronics,USB-C Docking Station,West,2,184.01,331.22,0.10,73.56
+ORD-00801,2024-09-02,Sterling Trading,Apparel,Waterproof Jacket,South,3,152.96,390.06,0.15,
+ORD-00802,2023-01-26,Massive Holdings,Sports,Dumbbell Set,East,2,83.08,141.23,0.15,45.59
+ORD-00803,2024-03-23,Wayne Systems,Furniture,Bookshelf,East,3,182.58,547.73,0.00,207.31
+ORD-00804,2024-10-04,Vandelay Supplies,Furniture,Filing Cabinet,East,2,232.39,464.78,0.00,157.86
+ORD-00805,2024-04-17,Fabrikam Trading,Apparel,Waterproof Jacket,East,1,141.75,141.75,0.00,70.82
+ORD-00806,2023-11-03,Cyberdyne Trading,Office Supplies,Sticky Notes Bulk,East,4,22.63,90.53,0.00,44.93
+ORD-00807,2024-06-19,Wayne Industries,Apparel,Running Shoes,West,3,120.77,344.20,0.05,120.30
+ORD-00808,2024-08-14,Northwind Holdings,Furniture,Bookshelf,South,4,174.93,664.73,0.05,219.13
+ORD-00809,2024-02-25,Contoso Group,Office Supplies,Ballpoint Pens (50),East,5,12.30,61.50,0.00,20.02
+ORD-00810,2024-02-27,Northwind Trading,Apparel,Running Shoes,North,4,119.02,476.09,0.00,217.58
+ORD-00811,2024-03-14,Fabrikam Group,Furniture,Ergonomic Chair,East,3,453.61,1156.70,NA,361.33
+ORD-00812,2023-09-30,Northwind Systems,Furniture,Filing Cabinet,East,4,229.05,732.96,0.20,193.37
+ORD-00813,2023-10-08,Vandelay Trading,Electronics,4K Monitor,West,3,339.56,1018.69,0.00,184.63
+ORD-00814,2023-06-05,Umbrella Holdings,Sports,Dumbbell Set,East,4,87.12,348.47,0.00,115.76
+ORD-00815,2024-05-30,Umbrella Supplies,Furniture,Standing Desk,North,3,599.66,1798.97,0.00,465.26
+ORD-00816,2023-11-14,Vandelay Group,Apparel,Merino Wool Jumper,East,1,81.54,81.54,0.00,52.58
+ORD-00817,2024-03-07,Fabrikam Industries,Sports,Yoga Mat,Central,3,34.82,99.23,0.05,60.52
+ORD-00818,2023-07-01,Hooli Holdings,Furniture,Bookshelf,East,1,177.55,168.67,0.05,58.71
+ORD-00819,2024-10-21,Tyrell Group,Sports,Yoga Mat,South,2,35.01,70.03,0.00,39.56
+ORD-00820,2023-11-16,Contoso Holdings,Office Supplies,Printer Paper (500),North,3,8.72,20.92,NA,3.45
+ORD-00821,2024-01-20,Cyberdyne Holdings,Sports,Dumbbell Set,North,5,86.08,408.87,0.05,120.98
+ORD-00822,2024-04-01,Initech Group,Electronics,Mechanical Keyboard,East,1,114.13,114.13,0.00,44.26
+ORD-00823,2023-09-19,Wayne Supplies,Office Supplies,Whiteboard Markers,North,4,15.60,59.29,NA,24.32
+ORD-00824,2023-06-26,Initech Partners,Sports,Fitness Tracker,West,3,131.76,395.29,NA,123.22
+ORD-00825,2024-02-27,Hooli Industries,Electronics,Wireless Headphones,Central,5,88.21,374.88,0.15,118.93
+ORD-00826,2023-09-06,Prestige Group,Sports,Cycling Helmet,EAST,1,64.73,64.73,0.00,27.62
+ORD-00827,2023-07-26,Dunder Industries,Sports,Cycling Helmet,NORTH,2,63.71,101.93,0.20,35.31
+ORD-00828,2023-05-24,Cyberdyne Industries,Office Supplies,Sticky Notes Bulk,East,4,21.19,80.52,0.05,37.34
+ORD-00829,2023-12-05,Wayne Holdings,Office Supplies,Sticky Notes Bulk,Central,3,20.96,56.59,0.10,24.01
+ORD-00830,2024-11-05,Hooli Industries,Electronics,Mechanical Keyboard,South,5,124.81,624.03,0.00,198.62
+ORD-00831,2024-09-24,Soylent Partners,Electronics,4K Monitor,West,2,335.91,638.23,0.05,140.01
+ORD-00832,2024-02-08,Cyberdyne Partners,Electronics,Laptop Stand,Central,1,45.14,45.14,0.00,18.23
+ORD-00833,2024-08-21,Globex Supplies,Office Supplies,Whiteboard Markers,West,3,15.29,41.29,0.10,17.54
+ORD-00834,2024-03-06,Wayne Trading,Electronics,USB-C Docking Station,East,2,190.88,381.76,0.00,93.80
+ORD-00835,2023-01-27,Globex Logistics,Furniture,Filing Cabinet,South,1,226.46,226.46,0.00,69.54
+ORD-00836,2023-08-12,Prestige Holdings,Office Supplies,Ballpoint Pens (50),North,3,12.59,37.77,0.00,15.89
+ORD-00837,2023-09-04,Fabrikam Supplies,Sports,Fitness Tracker,Central,1,137.24,137.24,0.00,45.25
+ORD-00838,2024-07-29,Globex Group,Sports,Dumbbell Set,East,2,86.04,163.48,0.05,46.41
+ORD-00839,2024-09-21,Wayne Group,Office Supplies,Whiteboard Markers,South,4,15.47,61.90,0.00,23.73
+ORD-00840,2024-11-28,Globex Partners,Sports,Fitness Tracker,South,1,128.47,128.47,0.00,42.10
+ORD-00841,2024-03-14,Contoso Supplies,Apparel,Waterproof Jacket,Central,1,144.37,137.15,0.05,66.92
+ORD-00842,2024-11-28,Dunder Group,Furniture,Filing Cabinet,Central,1,232.74,186.19,0.20,58.90
+ORD-00843,2024-09-29,Contoso Industries,Sports,Cycling Helmet,East,2,65.84,131.68,NA,56.34
+ORD-00844,2024-10-03,Initech Systems,Office Supplies,Ballpoint Pens (50),North,2,12.67,25.33,0.00,9.60
+ORD-00845,2023-09-11,Contoso Supplies,Apparel,Running Shoes,Central,2,120.55,241.09,0.00,95.32
+ORD-00846,2023-12-05,Vandelay Group,Office Supplies,Printer Paper (500),West,3,8.56,24.39,0.05,3.97
+ORD-00847,2024-04-05,Globex Industries,Furniture,Filing Cabinet,West,1,231.64,220.06,0.05,71.21
+ORD-00848,2023-03-09,Contoso Systems,Office Supplies,Printer Paper (500),South,5,8.77,43.83,0.00,7.98
+ORD-00849,2023-09-26,Contoso Logistics,Furniture,Standing Desk,South,2,614.45,1106.02,0.10,286.32
+ORD-00850,2024-07-16,Dunder Systems,Electronics,USB-C Docking Station,Central,2,185.84,334.51,0.10,89.79
+ORD-00851,2023-08-05,Wayne Partners,Electronics,4K Monitor,Central,6,327.12,1570.17,0.20,381.15
+ORD-00852,2023-12-24,Prestige Holdings,Electronics,Mechanical Keyboard,South,2,121.57,243.15,0.00,101.49
+ORD-00853,2023-04-09,Wayne Partners,Apparel,Waterproof Jacket,South,1,145.73,131.16,0.10,63.37
+ORD-00854,2023-02-23,Initech Supplies,Office Supplies,Ballpoint Pens (50),North,3,12.84,38.51,0.00,15.89
+ORD-00855,2024-06-10,Massive Supplies,Electronics,Wireless Headphones,North,1,87.90,87.90,0.00,29.40
+ORD-00856,2024-09-25,Vandelay Industries,Electronics,USB-C Docking Station,Central,2,188.30,320.10,0.15,84.41
+ORD-00857,2024-01-11,Globex Trading,Furniture,Bookshelf,North,1,175.79,167.00,0.05,63.84
+ORD-00858,2024-10-29,Initech Group,Furniture,Ergonomic Chair,North,4,454.12,1725.66,0.05,490.41
+ORD-00859,2023-12-02,Northwind Systems,Office Supplies,Sticky Notes Bulk,West,4,22.47,89.86,0.00,38.62
+ORD-00860,2024-09-02,Umbrella Industries,Furniture,Standing Desk,South,4,626.77,2507.09,0.00,686.79
+ORD-00861,2023-12-29,Fabrikam Group,Office Supplies,Whiteboard Markers,North,1,15.93,13.54,0.15,5.35
+ORD-00862,2024-01-27,Massive Holdings,Sports,Yoga Mat,North,4,34.49,137.97,0.00,
+ORD-00863,2024-10-11,Umbrella Group,Office Supplies,Sticky Notes Bulk,South,1,22.57,22.57,0.00,11.19
+ORD-00864,2023-01-12,Vandelay Group,Sports,Yoga Mat,West,2,34.93,69.85,0.00,29.18
+ORD-00865,2024-03-03,Initech Supplies,Electronics,4K Monitor,West,5,329.41,1647.04,0.00,357.52
+ORD-00866,2024-06-12,Initech Trading,Furniture,Ergonomic Chair,North,1,441.77,419.68,NA,112.89
+ORD-00867,2023-01-29,Soylent Trading,Office Supplies,Printer Paper (500),Central,4,8.91,33.86,0.05,6.64
+ORD-00868,2023-02-10,Hooli Group,Sports,Yoga Mat,South,1,35.32,35.32,0.00,17.26
+ORD-00869,2023-04-08,Umbrella Group,Electronics,Mechanical Keyboard,North,2,118.96,237.93,0.00,92.96
+ORD-00870,2024-05-21,Contoso Supplies,Apparel,Merino Wool Jumper,Central,3,79.26,237.77,0.00,129.99
+ORD-00871,2024-03-25,Fabrikam Supplies,Furniture,Bookshelf,South,1,176.77,176.77,0.00,52.68
+ORD-00872,2023-10-17,Sterling Group,Furniture,Filing Cabinet,North,3,226.97,612.83,0.10,218.61
+ORD-00873,2023-08-05,Initech Holdings,Office Supplies,Sticky Notes Bulk,East,4,22.34,89.37,0.00,35.60
+ORD-00874,2024-12-15,Wayne Systems,Electronics,4K Monitor,Central,1,320.83,256.67,NA,49.16
+ORD-00875,2024-11-26,Prestige Industries,Sports,Yoga Mat,North,1,35.38,35.38,0.00,19.99
+ORD-00876,2024-10-29,Stark Trading,Office Supplies,Sticky Notes Bulk,North,5,22.38,100.70,NA,41.15
+ORD-00877,2023-03-23,Fabrikam Systems,Electronics,USB-C Docking Station,South,4,179.86,719.44,0.00,200.82
+ORD-00878,2024-07-22,Northwind Holdings,Sports,Fitness Tracker,South,2,125.69,238.81,0.05,80.46
+ORD-00879,2024-03-28,,Apparel,Merino Wool Jumper,East,3,78.72,200.75,0.15,124.20
+ORD-00880,2023-01-27,Fabrikam Systems,Sports,Fitness Tracker,Central,3,132.92,398.76,0.00,136.16
+ORD-00881,2023-05-15,Prestige Systems,Sports,Yoga Mat,West,2,34.44,61.99,0.10,36.20
+ORD-00882,2023-10-04,Tyrell Logistics,Office Supplies,Whiteboard Markers,East,2,15.44,30.88,0.00,13.07
+ORD-00883,2024-05-07,Stark Logistics,Apparel,Running Shoes,South,5,114.27,514.20,0.10,182.43
+ORD-00884,2024-01-02,Massive Supplies,Electronics,4K Monitor,South,2,322.11,644.22,0.00,139.74
+ORD-00885,2023-07-03,Soylent Industries,Sports,Cycling Helmet,West,2,64.48,109.61,0.15,37.42
+ORD-00886,2024-03-07,Dunder Logistics,Office Supplies,Sticky Notes Bulk,South,2,22.62,38.45,0.15,17.35
+ORD-00887,2023-08-10,Dunder Group,Sports,Fitness Tracker,West,1,124.81,124.81,0.00,41.12
+ORD-00888,2024-10-21,Stark Industries,Furniture,Standing Desk,South,2,594.88,1189.76,0.00,296.08
+ORD-00889,2024-09-25,,Office Supplies,Ballpoint Pens (50),East,4,12.16,43.79,0.10,19.98
+ORD-00890,2024-03-23,Massive Systems,Apparel,Waterproof Jacket,South,2,146.01,292.03,0.00,136.66
+ORD-00891,2024-01-19,Massive Logistics,Electronics,USB-C Docking Station,Central,4,184.70,664.93,0.10,202.79
+ORD-00892,2024-12-25,Cyberdyne Supplies,Sports,Yoga Mat,West,4,34.56,131.34,0.05,66.89
+ORD-00893,2024-06-12,Vandelay Industries,Electronics,USB-C Docking Station,South,1,188.32,188.32,0.00,52.29
+ORD-00894,2023-11-17,Northwind Group,Apparel,Merino Wool Jumper,Central,3,78.76,224.45,0.05,109.68
+ORD-00895,2023-03-12,Soylent Holdings,Sports,Fitness Tracker,South,2,123.84,235.30,0.05,69.26
+ORD-00896,2024-10-30,Sterling Supplies,Furniture,Bookshelf,South,3,179.36,538.07,0.00,201.42
+ORD-00897,2024-10-11,Fabrikam Group,Office Supplies,Sticky Notes Bulk,East,2,22.52,36.03,0.20,16.75
+ORD-00898,2024-05-26,Initech Supplies,Sports,Cycling Helmet,South,2,64.20,115.56,0.10,46.52
+ORD-00899,2024-08-04,Acme Systems,Sports,Dumbbell Set,East,4,93.15,353.96,0.05,117.13
+ORD-00900,2023-11-04,Umbrella Supplies,Electronics,4K Monitor,East,2,323.78,550.42,0.15,142.65
+ORD-00901,2023-09-28,Hooli Logistics,Furniture,Filing Cabinet,North,3,221.69,665.08,0.00,236.45
+ORD-00902,2023-01-22,Sterling Group,Apparel,Merino Wool Jumper,Central,1,75.50,75.50,0.00,43.04
+ORD-00903,2024-11-02,Prestige Holdings,Furniture,Standing Desk,East,6,619.71,3718.26,0.00,935.59
+ORD-00904,2023-02-18,Stark Supplies,Office Supplies,Sticky Notes Bulk,Central,4,21.49,73.05,0.15,
+ORD-00905,2023-02-06,Cyberdyne Holdings,Office Supplies,Printer Paper (500),East,1,9.25,8.32,0.10,1.51
+ORD-00906,2023-03-12,Fabrikam Industries,Sports,Dumbbell Set,East,3,88.76,213.02,0.20,56.96
+ORD-00907,2023-11-06,Initech Logistics,Sports,Cycling Helmet,south,2,63.51,127.02,0.00,37.44
+ORD-00908,2023-04-02,Prestige Systems,Electronics,4K Monitor,Central,2,324.84,649.68,0.00,124.04
+ORD-00909,2024-03-19,Dunder Systems,Apparel,Waterproof Jacket,Central,3,145.60,371.27,0.15,182.43
+ORD-00910,2023-07-24,Cyberdyne Systems,Office Supplies,Sticky Notes Bulk,South,2,22.99,45.98,0.00,20.29
+ORD-00911,2023-10-14,Cyberdyne Partners,Apparel,Merino Wool Jumper,Central,2,76.91,153.83,0.00,77.93
+ORD-00912,2023-12-25,Tyrell Partners,Apparel,Running Shoes,South,1,116.97,116.97,0.00,44.66
+ORD-00913,2023-10-13,Northwind Holdings,Furniture,Ergonomic Chair,Central,4,437.48,1749.91,0.00,571.00
+ORD-00914,2024-08-20,Globex Holdings,Sports,Fitness Tracker,SOUTH,3,132.30,396.90,0.00,114.75
+ORD-00915,2024-10-07,Acme Group,Furniture,Filing Cabinet,East,3,237.06,711.18,0.00,233.52
+ORD-00916,2024-11-01,Umbrella Supplies,Furniture,Filing Cabinet,South,4,229.47,917.88,0.00,277.70
+ORD-00917,2024-08-09,Acme Logistics,Apparel,Merino Wool Jumper,North,2,80.35,152.67,0.05,70.53
+ORD-00918,2023-01-04,Stark Trading,Apparel,Waterproof Jacket,Central,3,153.29,390.89,0.15,190.94
+ORD-00919,2024-09-24,Vandelay Group,Office Supplies,Sticky Notes Bulk,North,2,22.77,45.54,0.00,
+ORD-00920,2023-08-28,Massive Logistics,Electronics,Mechanical Keyboard,South,4,117.89,447.98,0.05,190.61
+ORD-00921,2024-07-23,Stark Logistics,Office Supplies,Printer Paper (500),North,2,8.62,16.38,0.05,3.04
+ORD-00922,2023-04-15,Prestige Logistics,Electronics,Laptop Stand,Central,1,45.29,40.76,0.10,21.44
+ORD-00923,2024-05-16,Stark Systems,Electronics,USB-C Docking Station,West,3,190.00,569.99,0.00,146.67
+ORD-00924,2023-05-09,Contoso Holdings,Office Supplies,Printer Paper (500),South,4,9.07,36.26,0.00,6.25
+ORD-00925,2023-06-15,Acme Industries,Apparel,Merino Wool Jumper,Central,4,78.11,312.45,0.00,166.80
+ORD-00926,2024-10-16,Soylent Trading,Electronics,Wireless Headphones,Central,2,88.20,176.40,0.00,56.79
+ORD-00927,2024-03-07,Acme Holdings,Furniture,Standing Desk,East,1,620.58,527.49,0.15,138.33
+ORD-00928,2023-08-28,Wayne Holdings,Electronics,Laptop Stand,Central,1,45.42,38.61,0.15,16.45
+ORD-00929,2024-08-05,Globex Trading,Furniture,Bookshelf,Central,1,178.03,151.32,NA,54.42
+ORD-00930,2024-02-07,Contoso Trading,Electronics,Laptop Stand,East,1,44.41,35.53,0.20,15.01
+ORD-00931,2023-12-16,Northwind Group,Furniture,Standing Desk,SOUTH,1,602.66,512.26,0.15,152.76
+ORD-00932,2024-04-02,Tyrell Supplies,Furniture,Standing Desk,Central,5,590.39,2804.37,0.05,656.08
+ORD-00933,2023-11-06,Globex Partners,Sports,Dumbbell Set,South,3,86.52,259.57,0.00,71.24
+ORD-00934,2023-11-03,Vandelay Partners,Electronics,Laptop Stand,Central,7,45.66,287.65,0.10,116.08
+ORD-00935,2024-07-04,Massive Systems,Office Supplies,Sticky Notes Bulk,East,2,22.88,43.47,0.05,22.22
+ORD-00936,2024-06-19,Vandelay Systems,Sports,Fitness Tracker,Central,2,128.22,256.44,0.00,79.42
+ORD-00937,2024-08-21,Acme Logistics,Apparel,Running Shoes,South,3,120.38,361.14,0.00,151.22
+ORD-00938,2023-12-16,Stark Industries,Apparel,Running Shoes,West,2,116.84,210.31,0.10,98.53
+ORD-00939,2023-02-05,Cyberdyne Partners,Furniture,Standing Desk,West,4,577.93,1849.39,0.20,486.42
+ORD-00940,2024-05-29,Contoso Systems,Sports,Cycling Helmet,South,3,62.92,188.76,0.00,67.56
+ORD-00941,2023-12-05,Soylent Holdings,Office Supplies,Whiteboard Markers,North,3,15.69,47.07,0.00,22.53
+ORD-00942,2024-01-04,Massive Supplies,Apparel,Waterproof Jacket,South,1,150.66,143.12,0.05,71.49
+ORD-00943,2023-07-16,Northwind Partners,Furniture,Standing Desk,East,5,583.78,2918.89,0.00,717.62
+ORD-00944,2023-07-26,Cyberdyne Supplies,Electronics,Wireless Headphones,West,1,91.48,86.91,0.05,26.67
+ORD-00945,2023-01-26,Soylent Trading,Furniture,Filing Cabinet,West,4,227.77,911.07,0.00,261.86
+ORD-00946,2024-12-10,Sterling Partners,Sports,Fitness Tracker,West,1,129.84,123.35,0.05,39.18
+ORD-00947,2023-04-20,Umbrella Supplies,Sports,Cycling Helmet,Central,4,63.26,253.05,0.00,92.54
+ORD-00948,2024-03-14,Prestige Systems,Furniture,Filing Cabinet,West,2,232.59,465.18,0.00,157.51
+ORD-00949,2023-12-25,Soylent Systems,Sports,Yoga Mat,Central,4,35.28,141.13,0.00,69.45
+ORD-00950,2023-11-07,Soylent Industries,Electronics,Wireless Headphones,North,2,91.95,156.32,0.15,56.25
+ORD-00951,2023-01-13,Hooli Industries,Electronics,Mechanical Keyboard,Central,3,118.78,320.71,0.10,118.88
+ORD-00952,2024-09-02,Tyrell Industries,Furniture,Bookshelf,West,4,177.75,711.02,0.00,251.15
+ORD-00953,2024-02-29,Soylent Trading,Electronics,Wireless Headphones,Central,3,93.59,280.78,0.00,89.78
+ORD-00954,2024-08-24,Massive Logistics,Office Supplies,Whiteboard Markers,West,3,15.97,40.72,0.15,17.24
+ORD-00955,2023-03-31,Wayne Trading,Sports,Dumbbell Set,East,1,89.57,89.57,0.00,26.63
+ORD-00956,2023-01-12,,Electronics,USB-C Docking Station,South,2,191.52,383.04,0.00,114.88
+ORD-00957,2024-06-13,Sterling Systems,Apparel,Running Shoes,Central,5,122.43,612.17,0.00,272.67
+ORD-00958,2023-09-24,Vandelay Systems,Furniture,Ergonomic Chair,Central,3,453.62,1360.86,0.00,388.39
+ORD-00959,2024-09-16,Sterling Group,Office Supplies,Sticky Notes Bulk,North,2,22.24,44.47,0.00,20.04
+ORD-00960,2023-12-05,Stark Systems,Furniture,Ergonomic Chair,South,4,430.84,1551.03,0.10,477.13
+ORD-00961,2023-06-08,Vandelay Group,Office Supplies,Sticky Notes Bulk,East,1,22.41,22.41,0.00,
+ORD-00962,2024-06-03,Massive Logistics,Sports,Fitness Tracker,Central,5,125.94,629.70,0.00,192.23
+ORD-00963,2024-10-22,Northwind Group,Office Supplies,Ballpoint Pens (50),South,2,12.59,23.92,0.05,9.61
+ORD-00964,2023-01-18,Fabrikam Group,Furniture,Filing Cabinet,"South ",2,237.82,475.64,0.00,146.66
+ORD-00965,2023-04-03,Prestige Industries,Office Supplies,Printer Paper (500),East,3,8.84,25.18,0.05,5.01
+ORD-00966,2024-05-26,Fabrikam Industries,Apparel,Waterproof Jacket,North,1,143.73,143.73,0.00,71.20
+ORD-00967,2023-10-01,Globex Supplies,Furniture,Ergonomic Chair,South,1,443.18,443.18,0.00,138.95
+ORD-00968,2023-06-07,Soylent Systems,Office Supplies,Sticky Notes Bulk,East,2,22.65,45.31,0.00,18.42
+ORD-00969,2024-07-02,Dunder Trading,Electronics,USB-C Docking Station,Central,1,197.81,197.81,0.00,57.22
+ORD-00970,2023-07-20,Sterling Trading,Office Supplies,Whiteboard Markers,North,2,15.38,30.76,0.00,12.56
+ORD-00971,2023-02-26,Initech Group,Apparel,Merino Wool Jumper,East,3,77.69,221.41,0.05,99.56
+ORD-00972,2023-06-22,Massive Logistics,Electronics,4K Monitor,East,1,327.74,262.20,0.20,61.06
+ORD-00973,2024-06-23,Contoso Industries,Electronics,Laptop Stand,South,2,46.06,92.12,0.00,45.66
+ORD-00974,2024-11-10,Massive Supplies,Furniture,Ergonomic Chair,West,5,442.22,2211.08,0.00,753.30
+ORD-00975,2024-07-01,Stark Group,Office Supplies,Ballpoint Pens (50),West,4,13.05,52.20,0.00,19.13
+ORD-00976,2023-05-21,Stark Group,Sports,Cycling Helmet,Central,5,62.51,312.55,0.00,120.78
+ORD-00977,2024-09-07,Fabrikam Supplies,Electronics,USB-C Docking Station,West,3,182.48,520.08,0.05,155.53
+ORD-00978,2024-12-22,Dunder Trading,Sports,Fitness Tracker,East,4,129.00,515.98,0.00,187.09
+ORD-00979,2023-01-15,Hooli Logistics,Sports,Yoga Mat,North,2,34.58,69.16,0.00,38.51
+ORD-00980,2024-08-17,Dunder Supplies,Sports,Dumbbell Set,West,2,92.33,184.65,0.00,48.54
+ORD-00981,2023-08-05,Acme Holdings,Sports,Fitness Tracker,East,1,127.47,121.09,0.05,41.22
+ORD-00982,2023-01-17,Prestige Industries,Sports,Cycling Helmet,East,1,65.76,65.76,0.00,27.40
+ORD-00983,2024-03-18,Northwind Supplies,Electronics,Wireless Headphones,Central,4,89.71,340.89,0.05,111.46
+ORD-00984,2024-12-22,Dunder Industries,Office Supplies,Whiteboard Markers,Central,3,16.13,48.40,0.00,20.48
+ORD-00985,2023-03-28,Sterling Industries,Electronics,Wireless Headphones,East,4,91.29,365.15,NA,126.79
+ORD-00986,2024-10-21,Acme Industries,Apparel,Running Shoes,North,2,125.11,212.68,0.15,92.75
+ORD-00987,2023-11-07,Wayne Holdings,Apparel,Running Shoes,East,2,122.10,244.20,0.00,108.57
+ORD-00988,2023-07-29,Hooli Trading,Apparel,Running Shoes,East,5,117.91,530.59,0.10,211.41
+ORD-00989,2023-03-31,Soylent Supplies,Apparel,Waterproof Jacket,South,1,150.92,143.37,0.05,72.28
+ORD-00990,2023-02-23,Vandelay Systems,Office Supplies,Sticky Notes Bulk,West,4,22.17,88.68,0.00,37.87
+ORD-00991,2024-11-14,Wayne Trading,Sports,Yoga Mat,North,5,34.70,164.83,0.05,76.84
+ORD-00992,2023-08-10,Fabrikam Partners,Furniture,Standing Desk,West,3,577.79,1733.37,0.00,480.50
+ORD-00993,2024-10-16,Hooli Industries,Sports,Dumbbell Set,South,1,87.78,87.78,0.00,27.67
+ORD-00994,2023-04-15,Dunder Supplies,Sports,Yoga Mat,North,5,35.55,177.73,0.00,116.42
+ORD-00995,2024-02-07,Fabrikam Holdings,Sports,Yoga Mat,East,1,34.44,34.44,0.00,22.02
+ORD-00996,2023-09-27,Cyberdyne Trading,Sports,Fitness Tracker,East,3,125.56,357.85,0.05,115.25
+ORD-00997,2024-12-15,Northwind Supplies,Office Supplies,Ballpoint Pens (50),East,3,12.05,28.92,0.20,11.41
+ORD-00998,2023-02-23,Contoso Holdings,Furniture,Bookshelf,Central,1,178.81,178.81,0.00,71.93
+ORD-00999,2024-10-09,Stark Holdings,Furniture,Standing Desk,East,2,589.98,943.97,0.20,239.09
+ORD-01000,2024-03-31,Soylent Group,Furniture,Bookshelf,South,2,177.22,336.72,0.05,120.07
+ORD-01001,2023-12-13,Massive Holdings,Furniture,Standing Desk,East,1,602.86,512.43,0.15,145.64
+ORD-01002,2023-10-31,Stark Systems,Sports,Cycling Helmet,West,2,64.67,122.88,0.05,47.16
+ORD-01003,2023-03-10,Sterling Logistics,Sports,Yoga Mat,South,3,34.51,103.54,0.00,65.63
+ORD-01004,2023-04-28,Vandelay Systems,Electronics,USB-C Docking Station,North,4,192.56,770.23,0.00,174.74
+ORD-01005,2023-01-03,Tyrell Systems,Furniture,Bookshelf,South,3,173.66,520.99,0.00,169.16
+ORD-01006,2024-06-20,Wayne Logistics,Electronics,4K Monitor,Central,4,336.44,1345.76,0.00,313.02
+ORD-01007,2024-03-26,Wayne Trading,Apparel,Running Shoes,East,3,115.48,294.48,0.15,124.92
+ORD-01008,2024-02-29,Vandelay Logistics,Office Supplies,Printer Paper (500),North,1,8.92,8.92,0.00,1.32
+ORD-01009,2023-09-17,Sterling Supplies,Electronics,USB-C Docking Station,East,3,196.81,590.42,0.00,147.08
+ORD-01010,2024-08-28,Dunder Group,Furniture,Filing Cabinet,South,2,221.00,442.00,0.00,107.56
+ORD-01011,2024-10-08,Tyrell Systems,Sports,Dumbbell Set,East,1,89.34,89.34,NA,27.84
+ORD-01012,2023-09-22,Umbrella Supplies,Furniture,Standing Desk,South,2,591.48,1182.96,0.00,295.71
+ORD-01013,2023-06-25,Northwind Holdings,Office Supplies,Ballpoint Pens (50),West,1,12.55,11.29,0.10,4.75
+ORD-01014,2023-09-11,Globex Group,Sports,Fitness Tracker,West,4,128.97,464.31,0.10,146.33
+ORD-01015,2024-12-01,Northwind Group,Electronics,USB-C Docking Station,North,4,188.11,752.43,0.00,215.60
+ORD-01016,2024-09-02,Tyrell Group,Furniture,Bookshelf,Central,3,176.31,502.47,0.05,162.49
+ORD-01017,2024-06-12,Soylent Systems,Electronics,Wireless Headphones,South,1,91.14,86.58,0.05,30.99
+ORD-01018,2023-09-02,Hooli Holdings,Office Supplies,Ballpoint Pens (50),Central,1,12.49,12.49,0.00,5.18
+ORD-01019,2023-12-14,Fabrikam Holdings,Sports,Cycling Helmet,North,1,63.20,60.04,0.05,19.94
+ORD-01020,2023-04-25,Cyberdyne Partners,Electronics,4K Monitor,West,1,335.58,335.58,0.00,80.52
+ORD-01021,2023-08-28,Globex Group,Apparel,Running Shoes,West,5,123.09,615.45,0.00,263.63
+ORD-01022,2023-12-19,Vandelay Trading,Apparel,Merino Wool Jumper,Central,3,80.57,241.71,0.00,114.50
+ORD-01023,2024-04-20,Prestige Supplies,Furniture,Standing Desk,South,3,596.68,1700.53,0.05,463.12
+ORD-01024,2024-06-13,Prestige Logistics,Sports,Fitness Tracker,NORTH,2,128.61,231.49,0.10,73.04
+ORD-01025,2024-12-01,Sterling Supplies,Furniture,Filing Cabinet,East,3,227.02,681.06,0.00,228.84
+ORD-01026,2024-07-15,Sterling Holdings,Sports,Fitness Tracker,East,2,131.92,263.84,0.00,88.10
+ORD-01027,2023-07-07,Dunder Partners,Apparel,Running Shoes,South,2,119.13,238.25,0.00,95.87
+ORD-01028,2024-01-22,Contoso Holdings,Electronics,4K Monitor,South,2,330.88,628.67,0.05,
+ORD-01029,2023-10-28,Fabrikam Supplies,Sports,Dumbbell Set,East,2,90.95,181.90,0.00,50.28
+ORD-01030,2024-04-27,Umbrella Partners,Sports,Cycling Helmet,South,1,65.25,61.99,0.05,24.32
+ORD-01031,2023-12-29,Prestige Industries,Office Supplies,Ballpoint Pens (50),East,3,12.01,34.24,0.05,12.27
+ORD-01032,2024-07-31,Cyberdyne Systems,Office Supplies,Sticky Notes Bulk,East,2,22.51,45.01,0.00,21.99
+ORD-01033,2023-02-06,Soylent Systems,Sports,Yoga Mat,South,5,33.69,151.61,0.10,84.40
+ORD-01034,2024-09-15,Contoso Logistics,Furniture,Standing Desk,South,3,589.98,1681.44,0.05,535.48
+ORD-01035,2023-08-13,Tyrell Partners,Apparel,Waterproof Jacket,South,2,148.45,296.91,0.00,144.12
+ORD-01036,2023-12-20,Stark Logistics,Furniture,Ergonomic Chair,Central,5,454.77,2273.85,0.00,682.24
+ORD-01037,2024-11-03,Stark Supplies,Apparel,Merino Wool Jumper,East,2,80.77,161.55,0.00,88.00
+ORD-01038,2023-04-15,Dunder Systems,Sports,Dumbbell Set,South,4,89.55,322.37,0.10,96.66
+ORD-01039,2023-07-05,Northwind Systems,Apparel,Merino Wool Jumper,East,5,78.17,390.84,0.00,192.94
+ORD-01040,2023-02-01,Massive Holdings,Electronics,Wireless Headphones,East,2,90.01,180.02,0.00,57.21
+ORD-01041,2023-09-05,Dunder Trading,Furniture,Ergonomic Chair,West,4,436.64,1571.91,0.10,479.53
+ORD-01042,2023-12-15,,Apparel,Running Shoes,West,1,119.82,113.83,0.05,50.62
+ORD-01043,2024-07-09,Wayne Trading,Office Supplies,Ballpoint Pens (50),North,2,12.53,23.80,0.05,9.94
+ORD-01044,2023-04-17,Stark Supplies,Electronics,Mechanical Keyboard,Central,1,118.32,118.32,0.00,45.34
+ORD-01045,2024-09-21,Soylent Group,Office Supplies,Printer Paper (500),South,2,9.12,18.25,0.00,3.21
+ORD-01046,2023-05-10,Umbrella Logistics,Furniture,Ergonomic Chair,North,1,457.27,434.41,0.05,138.98
+ORD-01047,2024-09-15,Fabrikam Holdings,Office Supplies,Ballpoint Pens (50),South,3,13.02,39.07,0.00,15.29
+ORD-01048,2024-01-30,Contoso Partners,Sports,Fitness Tracker,West,3,127.17,381.52,0.00,133.14
+ORD-01049,2024-06-27,Initech Trading,Furniture,Bookshelf,North,5,182.68,913.41,0.00,342.07
+ORD-01050,2023-11-24,Hooli Trading,Electronics,Mechanical Keyboard,North,1,119.78,119.78,0.00,54.68
+ORD-01051,2024-09-08,Acme Partners,Apparel,Waterproof Jacket,North,1,150.40,135.36,0.10,62.89
+ORD-01052,2024-09-21,Cyberdyne Logistics,Office Supplies,Ballpoint Pens (50),East,6,12.75,76.52,0.00,31.28
+ORD-01053,2023-10-05,Umbrella Partners,Electronics,Wireless Headphones,South,1,87.21,78.49,0.10,27.38
+ORD-01054,2023-12-11,Dunder Logistics,Sports,Fitness Tracker,East,4,131.47,420.70,0.20,142.32
+ORD-01055,2023-02-25,Contoso Supplies,Furniture,Filing Cabinet,East,4,228.97,870.09,0.05,256.24
+ORD-01056,2023-10-29,Umbrella Group,Electronics,USB-C Docking Station,East,1,187.58,187.58,0.00,52.60
+ORD-01057,2023-11-23,Fabrikam Logistics,Sports,Yoga Mat,Central,2,34.28,65.13,0.05,38.27
+ORD-01058,2023-05-14,Globex Group,Electronics,Wireless Headphones,Central,1,91.53,73.23,0.20,23.41
+ORD-01059,2024-05-11,,Apparel,Waterproof Jacket,West,3,150.48,406.30,0.10,173.30
+ORD-01060,2024-11-06,Wayne Holdings,Electronics,4K Monitor,Central,3,325.60,927.97,0.05,199.41
+ORD-01061,2023-06-16,Acme Industries,Furniture,Standing Desk,East,1,613.24,613.24,NA,174.44
+ORD-01062,2023-07-26,Northwind Partners,Furniture,Ergonomic Chair,East,2,435.42,870.84,0.00,262.84
+ORD-01063,2023-06-01,Sterling Trading,Office Supplies,Printer Paper (500),Central,3,8.93,25.46,0.05,5.18
+ORD-01064,2024-09-08,Sterling Trading,Office Supplies,Sticky Notes Bulk,West,2,22.01,44.02,0.00,23.17
+ORD-01065,2024-07-17,Contoso Logistics,Sports,Dumbbell Set,North,3,88.83,266.50,0.00,86.80
+ORD-01066,2023-08-03,Vandelay Trading,Apparel,Waterproof Jacket,West,1,148.10,118.48,0.20,58.77
+ORD-01067,2023-06-04,Globex Logistics,Electronics,USB-C Docking Station,South,2,176.01,352.01,0.00,106.46
+ORD-01068,2023-07-04,Sterling Systems,Sports,Dumbbell Set,Central,2,88.39,159.10,0.10,43.53
+ORD-01069,2024-07-16,Acme Holdings,Apparel,Running Shoes,South,3,121.36,345.89,0.05,153.16
+ORD-01070,2023-10-16,,Apparel,Running Shoes,South,3,118.13,354.40,0.00,145.96
+ORD-01071,2024-09-30,Hooli Holdings,Furniture,Filing Cabinet,North,1,223.57,223.57,0.00,56.90
+ORD-01072,2023-08-29,Stark Holdings,Sports,Dumbbell Set,West,2,87.18,156.92,0.10,52.30
+ORD-01073,2024-10-14,Umbrella Partners,Apparel,Waterproof Jacket,Central,5,146.73,733.63,0.00,384.29
+ORD-01074,2024-02-25,Acme Industries,Office Supplies,Sticky Notes Bulk,South,1,20.88,20.88,0.00,9.05
+ORD-01075,2023-12-25,Fabrikam Group,Apparel,Running Shoes,East,4,114.58,458.32,0.00,178.06
+ORD-01076,2023-07-26,Wayne Trading,Apparel,Merino Wool Jumper,North,1,77.28,73.41,0.05,41.78
+ORD-01077,2024-11-19,Hooli Holdings,Office Supplies,Whiteboard Markers,East,1,15.89,15.09,0.05,5.51
+ORD-01078,2024-03-26,Northwind Trading,Furniture,Bookshelf,Central,3,176.98,530.94,0.00,198.48
+ORD-01079,2024-06-09,Acme Partners,Apparel,Waterproof Jacket,South,2,150.63,301.27,0.00,
+ORD-01080,2023-04-18,Northwind Logistics,Furniture,Ergonomic Chair,North,1,431.83,410.24,0.05,112.39
+ORD-01081,2023-08-28,Acme Holdings,Electronics,4K Monitor,West,1,331.91,282.13,0.15,65.45
+ORD-01082,2024-12-10,Stark Trading,Apparel,Waterproof Jacket,East,1,149.04,149.04,0.00,76.19
+ORD-01083,2023-06-11,Soylent Holdings,Electronics,USB-C Docking Station,North,4,183.78,661.60,0.10,183.75
+ORD-01084,2023-05-11,Initech Holdings,Furniture,Standing Desk,North,2,594.25,1188.50,0.00,
+ORD-01085,2024-09-06,,Electronics,USB-C Docking Station,North,3,186.79,476.31,0.15,
+ORD-01086,2024-03-12,Sterling Industries,Electronics,Wireless Headphones,East,1,87.60,78.84,NA,24.88
+ORD-01087,2024-08-14,Soylent Partners,Sports,Dumbbell Set,East,3,86.96,260.88,0.00,75.19
+ORD-01088,2023-05-09,Hooli Systems,Electronics,Wireless Headphones,Central,2,92.33,184.67,0.00,66.38
+ORD-01089,2023-10-03,Northwind Systems,Apparel,Running Shoes,North,2,119.15,190.64,0.20,81.53
+ORD-01090,2024-10-28,Northwind Systems,Furniture,Filing Cabinet,North,1,222.57,222.57,0.00,68.95
+ORD-01091,2023-08-08,Umbrella Logistics,Furniture,Filing Cabinet,East,4,223.22,892.89,0.00,270.46
+ORD-01092,2024-11-13,Dunder Group,Furniture,Filing Cabinet,East,1,226.93,226.93,0.00,71.32
+ORD-01093,2024-08-09,Northwind Partners,Office Supplies,Printer Paper (500),West,5,8.70,43.50,NA,7.61
+ORD-01094,2024-02-07,Massive Holdings,Sports,Yoga Mat,East,2,34.09,64.78,0.05,31.88
+ORD-01095,2024-11-13,Cyberdyne Supplies,Sports,Cycling Helmet,South,4,64.28,257.11,0.00,103.22
+ORD-01096,2024-01-01,Acme Partners,Office Supplies,Whiteboard Markers,North,2,15.81,30.05,0.05,12.73
+ORD-01097,2023-08-17,Massive Partners,Office Supplies,Whiteboard Markers,East,4,15.90,63.59,0.00,27.83
+ORD-01098,2023-12-24,Initech Logistics,Office Supplies,Ballpoint Pens (50),West,2,13.08,22.24,0.15,8.99
+ORD-01099,2023-10-04,Wayne Systems,Electronics,4K Monitor,East,1,315.75,315.75,0.00,69.81
+ORD-01100,2024-07-22,Dunder Industries,Electronics,Mechanical Keyboard,South,3,117.99,353.98,NA,170.31
+ORD-01101,2024-03-15,Northwind Group,Office Supplies,Printer Paper (500),Central,1,8.62,8.62,0.00,1.53
+ORD-01102,2024-11-19,,Electronics,USB-C Docking Station,East,4,184.18,736.71,0.00,208.92
+ORD-01103,2024-07-06,Sterling Holdings,Sports,Cycling Helmet,East,2,62.92,125.84,0.00,45.09
+ORD-01104,2024-10-02,Soylent Group,Electronics,Wireless Headphones,West,2,92.42,184.84,0.00,58.39
+ORD-01105,2023-11-24,Globex Industries,Apparel,Running Shoes,North,1,119.34,119.34,0.00,58.28
+ORD-01106,2023-02-22,Northwind Partners,Office Supplies,Ballpoint Pens (50),East,1,12.19,11.58,0.05,5.29
+ORD-01107,2024-09-09,Prestige Supplies,Electronics,USB-C Docking Station,West,4,189.84,607.50,0.20,180.15
+ORD-01108,2024-03-08,Northwind Logistics,Apparel,Waterproof Jacket,North,2,146.81,293.62,0.00,149.74
+ORD-01109,2024-03-28,Acme Holdings,Office Supplies,Printer Paper (500),North,3,9.12,25.98,0.05,4.65
+ORD-01110,2023-10-20,Wayne Group,Electronics,Wireless Headphones,South,1,90.20,90.20,0.00,27.69
+ORD-01111,2024-05-06,Contoso Group,Sports,Yoga Mat,South,1,34.05,32.34,0.05,15.44
+ORD-01112,2024-09-10,Dunder Holdings,Sports,Yoga Mat,Central,2,34.58,69.15,0.00,40.08
+ORD-01113,2024-12-30,Stark Partners,Sports,Fitness Tracker,West,1,132.00,125.40,0.05,39.30
+ORD-01114,2024-01-07,Soylent Logistics,Sports,Fitness Tracker,North,2,131.30,262.60,0.00,97.00
+ORD-01115,2023-09-14,Hooli Logistics,Electronics,Laptop Stand,East,4,43.91,166.84,0.05,71.68
+ORD-01116,2024-06-25,Sterling Trading,Electronics,Wireless Headphones,North,4,89.14,338.74,0.05,108.92
+ORD-01117,2024-06-01,Northwind Logistics,Office Supplies,Sticky Notes Bulk,Central,1,22.43,21.31,0.05,9.60
+ORD-01118,2023-06-14,Contoso Trading,Electronics,Wireless Headphones,West,1,85.19,76.67,0.10,23.52
+ORD-01119,2023-03-05,Initech Logistics,Electronics,USB-C Docking Station,North,1,197.59,197.59,0.00,52.56
+ORD-01120,2023-04-19,Dunder Holdings,Electronics,4K Monitor,North,1,327.86,327.86,0.00,69.74
+ORD-01121,2024-03-23,Vandelay Systems,Electronics,Laptop Stand,East,2,44.42,84.39,0.05,39.26
+ORD-01122,2024-11-03,Prestige Supplies,Electronics,USB-C Docking Station,West,4,192.04,768.16,0.00,247.52
+ORD-01123,2024-06-05,Fabrikam Partners,Apparel,Merino Wool Jumper,Central,2,79.10,158.21,0.00,87.70
+ORD-01124,2023-01-18,Prestige Partners,Electronics,Mechanical Keyboard,East,3,122.09,366.28,0.00,126.32
+ORD-01125,2023-10-16,Globex Partners,Electronics,Laptop Stand,West,6,45.44,245.40,0.10,109.24
+ORD-01126,2024-01-26,Sterling Partners,Electronics,Wireless Headphones,Central,2,86.46,172.93,0.00,53.84
+ORD-01127,2024-08-04,Soylent Partners,Sports,Yoga Mat,North,2,33.88,64.38,0.05,35.94
+ORD-01128,2024-12-15,Vandelay Partners,Furniture,Bookshelf,East,4,176.97,637.11,0.10,229.71
+ORD-01129,2023-11-06,Cyberdyne Group,Furniture,Filing Cabinet,North,1,225.82,225.82,0.00,78.98
+ORD-01130,2023-11-01,Dunder Group,Office Supplies,Ballpoint Pens (50),Central,3,12.07,36.21,0.00,14.05
+ORD-01131,2024-01-22,Sterling Logistics,Sports,Yoga Mat,North,4,33.99,122.36,0.10,
+ORD-01132,2023-06-19,Globex Logistics,Office Supplies,Printer Paper (500),Central,1,8.99,8.54,0.05,1.55
+ORD-01133,2024-06-30,Wayne Logistics,Electronics,4K Monitor,North,3,320.83,866.23,0.10,192.51
+ORD-01134,2024-08-01,Dunder Supplies,Sports,Fitness Tracker,South,2,128.06,204.89,0.20,66.13
+ORD-01135,2024-03-16,Massive Group,Electronics,Mechanical Keyboard,South,3,119.90,323.74,0.10,109.22
+ORD-01136,2024-04-03,Hooli Logistics,Office Supplies,Printer Paper (500),South,2,8.84,15.91,0.10,2.80
+ORD-01137,2023-12-08,Initech Industries,Electronics,4K Monitor,South,2,328.91,657.81,0.00,140.78
+ORD-01138,2024-01-29,Northwind Industries,Furniture,Bookshelf,"North ",2,184.80,332.65,0.10,109.28
+ORD-01139,2023-05-15,Fabrikam Systems,Sports,Dumbbell Set,North,2,88.39,167.94,0.05,49.08
+ORD-01140,2024-11-09,Prestige Trading,Office Supplies,Ballpoint Pens (50),East,3,12.94,38.83,0.00,
+ORD-01141,2024-10-11,Initech Systems,Electronics,4K Monitor,West,3,339.65,1018.94,0.00,202.89
+ORD-01142,2023-09-11,Cyberdyne Partners,Apparel,Running Shoes,North,1,115.58,115.58,0.00,50.90
+ORD-01143,2023-12-05,Stark Systems,Office Supplies,Whiteboard Markers,South,5,16.40,77.88,0.05,34.91
+ORD-01144,2024-08-08,Prestige Group,Office Supplies,Ballpoint Pens (50),South,3,12.60,37.79,0.00,15.55
+ORD-01145,2023-06-05,Contoso Holdings,Furniture,Standing Desk,west,4,614.04,2333.35,0.05,622.08
+ORD-01146,2023-05-06,Sterling Supplies,Furniture,Filing Cabinet,West,1,224.67,213.43,0.05,66.33
+ORD-01147,2023-12-21,Massive Supplies,Sports,Dumbbell Set,East,5,88.14,374.58,0.15,116.21
+ORD-01148,2024-09-13,Dunder Industries,Sports,Cycling Helmet,East,1,65.60,59.04,0.10,20.63
+ORD-01149,2024-09-27,Prestige Logistics,Apparel,Merino Wool Jumper,East,1,74.31,70.59,0.05,37.55
+ORD-01150,2023-12-01,Acme Trading,Electronics,Wireless Headphones,Central,2,90.21,171.39,0.05,55.59
+ORD-01151,2023-07-18,Dunder Logistics,Office Supplies,Sticky Notes Bulk,Central,4,21.58,77.69,0.10,27.64
+ORD-01152,2024-09-23,Umbrella Systems,Office Supplies,Sticky Notes Bulk,South,1,22.00,22.00,0.00,10.50
+ORD-01153,2023-03-13,Fabrikam Partners,Apparel,Running Shoes,North,1,119.69,113.71,0.05,47.95
+ORD-01154,2023-06-01,Northwind Logistics,Apparel,Running Shoes,West,5,120.71,573.38,0.05,242.57
+ORD-01155,2023-01-12,Cyberdyne Holdings,Apparel,Waterproof Jacket,North,1,152.18,152.18,0.00,80.39
+ORD-01156,2023-11-10,Globex Group,Apparel,Running Shoes,South,3,112.55,337.66,NA,118.90
+ORD-01157,2024-03-19,Wayne Holdings,Apparel,Waterproof Jacket,East,3,151.76,386.99,0.15,148.41
+ORD-01158,2024-04-09,Stark Holdings,Electronics,USB-C Docking Station,East,3,190.13,570.40,0.00,155.47
+ORD-01159,2023-09-13,Umbrella Holdings,Electronics,Laptop Stand,South,2,45.50,91.00,0.00,42.90
+ORD-01160,2023-04-26,Sterling Holdings,Electronics,Wireless Headphones,Central,2,93.35,186.71,0.00,64.64
+ORD-01161,2024-06-09,Dunder Systems,Furniture,Ergonomic Chair,South,4,441.92,1502.51,0.15,500.04
+ORD-01162,2023-07-03,Vandelay Trading,Sports,Fitness Tracker,CENTRAL,3,129.05,367.81,0.05,116.67
+ORD-01163,2024-05-06,Massive Group,Sports,Yoga Mat,South,2,34.76,69.51,0.00,37.21
+ORD-01164,2023-09-24,Umbrella Systems,Electronics,USB-C Docking Station,South,3,182.91,521.28,0.05,148.15
+ORD-01165,2024-09-02,Hooli Supplies,Furniture,Standing Desk,South,4,599.06,2396.24,0.00,598.63
+ORD-01166,2024-02-21,Wayne Logistics,Office Supplies,Whiteboard Markers,South,3,15.71,47.13,0.00,20.99
+ORD-01167,2024-01-19,Globex Industries,Electronics,USB-C Docking Station,Central,1,181.35,163.22,0.10,44.82
+ORD-01168,2023-11-09,Massive Partners,Electronics,4K Monitor,south,2,335.68,570.66,0.15,139.26
+ORD-01169,2024-01-10,Umbrella Partners,Office Supplies,Whiteboard Markers,East,1,15.46,15.46,0.00,5.89
+ORD-01170,2024-04-28,Hooli Trading,Sports,Yoga Mat,South,1,35.51,35.51,0.00,
+ORD-01171,2024-02-19,Vandelay Supplies,Sports,Dumbbell Set,South,3,86.72,247.15,0.05,
+ORD-01172,2024-08-03,Initech Group,Office Supplies,Printer Paper (500),Central,5,9.04,45.19,0.00,10.28
+ORD-01173,2024-05-14,Soylent Logistics,Apparel,Waterproof Jacket,East,3,150.45,361.08,0.20,189.76
+ORD-01174,2024-09-14,Northwind Trading,Sports,Yoga Mat,South,1,34.35,34.35,0.00,17.26
+ORD-01175,2024-02-05,Stark Partners,Sports,Fitness Tracker,East,3,125.58,376.73,0.00,104.02
+ORD-01176,2023-08-25,Fabrikam Trading,Sports,Cycling Helmet,South,3,65.02,175.55,0.10,69.04
+ORD-01177,2024-09-12,Fabrikam Partners,Electronics,Wireless Headphones,West,1,89.10,80.19,0.10,23.96
+ORD-01178,2023-11-16,Fabrikam Partners,Electronics,Laptop Stand,South,4,43.99,175.96,0.00,82.71
+ORD-01179,2024-10-13,Tyrell Partners,Sports,Dumbbell Set,West,1,90.78,90.78,0.00,24.99
+ORD-01180,2023-11-13,Stark Trading,Office Supplies,Whiteboard Markers,North,2,15.54,27.97,0.10,10.74
+ORD-01181,2024-02-29,Soylent Supplies,Electronics,Mechanical Keyboard,Central,1,120.32,102.27,0.15,45.76
+ORD-01182,2024-06-23,Initech Systems,Electronics,Laptop Stand,West,3,42.82,122.05,0.05,57.15
+ORD-01183,2024-08-05,Tyrell Industries,Electronics,USB-C Docking Station,South,1,186.71,158.70,0.15,38.00
+ORD-01184,2023-11-05,Cyberdyne Systems,Apparel,Waterproof Jacket,East,1,147.41,140.04,0.05,59.02
+ORD-01185,2023-06-28,Globex Supplies,Apparel,Merino Wool Jumper,West,2,80.76,145.37,0.10,87.08
+ORD-01186,2024-07-10,Northwind Systems,Electronics,USB-C Docking Station,West,2,191.31,382.61,0.00,101.23
+ORD-01187,2024-03-02,Massive Logistics,Furniture,Bookshelf,Central,4,175.18,595.60,0.15,229.91
+ORD-01188,2023-08-03,Vandelay Logistics,Sports,Fitness Tracker,West,1,131.97,125.37,0.05,38.41
+ORD-01189,2024-10-12,Tyrell Trading,Furniture,Filing Cabinet,West,2,234.01,444.63,0.05,126.10
+ORD-01190,2024-11-17,Acme Systems,Sports,Fitness Tracker,South,1,133.50,133.50,0.00,40.41
+ORD-01191,2024-05-01,Prestige Logistics,Office Supplies,Printer Paper (500),South,1,8.66,8.23,0.05,1.29
+ORD-01192,2023-07-09,Stark Trading,Electronics,USB-C Docking Station,EAST,3,183.20,549.60,0.00,161.99
+ORD-01193,2024-07-26,Fabrikam Group,Furniture,Filing Cabinet,North,4,225.91,813.28,0.10,261.38
+ORD-01194,2023-03-22,Dunder Industries,Furniture,Bookshelf,North,3,173.54,520.61,0.00,200.12
+ORD-01195,2024-06-14,Cyberdyne Partners,Electronics,4K Monitor,West,2,332.32,664.64,0.00,141.70
+ORD-01196,2024-10-05,Cyberdyne Group,Office Supplies,Sticky Notes Bulk,West,4,21.74,86.95,0.00,39.39
+ORD-01197,2023-10-30,Wayne Supplies,Furniture,Filing Cabinet,South,1,230.52,230.52,0.00,78.70
+ORD-01198,2023-10-18,Soylent Logistics,Apparel,Running Shoes,West,1,116.06,110.26,0.05,45.11
+ORD-01199,2024-10-06,Tyrell Partners,Electronics,4K Monitor,East,4,324.41,1297.66,0.00,271.39
+ORD-01200,2024-04-15,Contoso Systems,Electronics,Wireless Headphones,South,1,89.98,89.98,0.00,26.40
+ORD-01201,2023-07-05,Soylent Systems,Furniture,Filing Cabinet,Central,3,222.73,668.19,0.00,217.12
+ORD-01202,2024-11-13,Vandelay Trading,Electronics,4K Monitor,South,4,331.47,1259.59,0.05,277.95
+ORD-01203,2024-10-18,Tyrell Systems,Sports,Cycling Helmet,South,1,66.86,66.86,0.00,23.05
+ORD-01204,2024-01-09,Acme Trading,Electronics,USB-C Docking Station,Central,3,186.40,559.21,0.00,163.06
+ORD-01205,2023-05-31,Hooli Holdings,Electronics,Mechanical Keyboard,Central,6,119.43,716.59,0.00,328.23
+ORD-01206,2024-07-24,Sterling Logistics,Electronics,4K Monitor,East,3,319.47,958.42,0.00,231.31
+ORD-01207,2023-02-12,Stark Systems,Apparel,Waterproof Jacket,North,4,155.86,592.25,0.05,317.20
+ORD-01208,2023-11-09,Wayne Industries,Furniture,Filing Cabinet,West,1,223.90,223.90,0.00,77.92
+ORD-01209,2024-03-05,Northwind Supplies,Sports,Fitness Tracker,North,2,132.27,224.87,0.15,87.79
+ORD-01210,2024-06-19,Massive Industries,Furniture,Standing Desk,East,1,599.69,539.72,0.10,171.98
+ORD-01211,2023-12-27,Contoso Systems,Office Supplies,Printer Paper (500),South,4,8.89,35.56,0.00,5.77
+ORD-01212,2024-02-02,Wayne Holdings,Electronics,Wireless Headphones,South,1,86.34,86.34,0.00,24.82
+ORD-01213,2024-02-11,Northwind Supplies,Electronics,Laptop Stand,West,4,44.52,160.28,NA,78.56
+ORD-01214,2023-03-03,Massive Group,Sports,Dumbbell Set,West,1,90.23,85.72,0.05,27.79
+ORD-01215,2024-06-30,Massive Systems,Apparel,Merino Wool Jumper,Central,5,81.40,366.31,0.10,201.20
+ORD-01216,2023-02-25,Fabrikam Partners,Office Supplies,Printer Paper (500),East,3,9.02,27.07,0.00,4.47
+ORD-01217,2023-01-26,Hooli Partners,Electronics,Laptop Stand,South,1,42.85,40.70,0.05,17.45
+ORD-01218,2024-02-23,Prestige Partners,Sports,Dumbbell Set,Central,6,90.24,541.42,0.00,152.54
+ORD-01219,2024-11-05,Vandelay Industries,Furniture,Bookshelf,West,2,179.70,323.46,0.10,113.29
+ORD-01220,2023-06-04,Vandelay Group,Furniture,Bookshelf,East,3,173.37,494.11,0.05,162.38
+ORD-01221,2024-05-22,Soylent Trading,Furniture,Standing Desk,North,5,605.79,2726.07,0.10,559.62
+ORD-01222,2023-11-14,Stark Partners,Apparel,Waterproof Jacket,West,4,142.83,542.76,0.05,275.19
+ORD-01223,2024-01-25,Vandelay Holdings,Sports,Fitness Tracker,south,5,122.69,613.43,0.00,192.40
+ORD-01224,2024-02-20,Northwind Systems,Apparel,Running Shoes,North,2,120.72,241.43,0.00,
+ORD-01225,2023-01-17,Globex Industries,Sports,Dumbbell Set,EAST,4,91.33,365.31,0.00,97.64
+ORD-01226,2023-02-17,Globex Supplies,Sports,Yoga Mat,East,4,35.90,143.60,0.00,80.01
+ORD-01227,2024-02-14,Tyrell Group,Furniture,Standing Desk,West,3,589.22,1767.65,0.00,501.08
+ORD-01228,2023-03-25,Vandelay Logistics,Sports,Yoga Mat,East,3,35.49,106.46,0.00,64.18
+ORD-01229,2024-05-11,Acme Logistics,Electronics,Mechanical Keyboard,East,4,119.04,428.56,0.10,159.17
+ORD-01230,2023-03-20,Contoso Partners,Electronics,USB-C Docking Station,South,4,186.10,744.41,0.00,193.48
+ORD-01231,2023-11-07,Globex Supplies,Electronics,4K Monitor,Central,4,347.86,1391.45,0.00,313.04
+ORD-01232,2024-11-05,Stark Trading,Office Supplies,Ballpoint Pens (50),East,1,12.29,11.07,0.10,4.07
+ORD-01233,2024-06-23,Northwind Supplies,Office Supplies,Printer Paper (500),North,3,9.32,27.96,0.00,4.25
+ORD-01234,2023-11-08,Cyberdyne Holdings,Furniture,Bookshelf,East,2,180.76,307.29,0.15,108.29
+ORD-01235,2024-03-21,Wayne Systems,Apparel,Merino Wool Jumper,West,2,78.93,149.97,0.05,71.52
+ORD-01236,2023-09-21,Cyberdyne Holdings,Electronics,Wireless Headphones,West,5,92.83,464.16,0.00,142.18
+ORD-01237,2024-10-25,,Furniture,Filing Cabinet,North,1,239.61,239.61,0.00,72.13
+ORD-01238,2024-05-29,Cyberdyne Logistics,Furniture,Bookshelf,West,3,174.80,524.40,0.00,172.80
+ORD-01239,2023-03-01,Initech Systems,Apparel,Running Shoes,South,1,117.85,94.28,0.20,44.73
+ORD-01240,2024-05-21,Acme Industries,Sports,Fitness Tracker,West,1,129.47,129.47,0.00,44.30
+ORD-01241,2023-01-24,Fabrikam Logistics,Office Supplies,Sticky Notes Bulk,South,3,21.95,65.85,0.00,31.53
+ORD-01242,2024-04-05,Vandelay Systems,Office Supplies,Whiteboard Markers,South,2,15.50,26.35,0.15,9.43
+ORD-01243,2024-12-22,Prestige Supplies,Furniture,Filing Cabinet,West,3,226.53,679.58,0.00,196.24
+ORD-01244,2024-09-05,Massive Holdings,Furniture,Standing Desk,"East ",2,610.88,1221.76,0.00,268.00
+ORD-01245,2024-12-26,Sterling Holdings,Furniture,Standing Desk,East,1,605.66,605.66,0.00,157.35
+ORD-01246,2024-12-27,Massive Partners,Electronics,4K Monitor,East,4,320.04,1280.15,0.00,
+ORD-01247,2024-02-19,Hooli Trading,Sports,Fitness Tracker,Central,1,126.72,126.72,0.00,44.65
+ORD-01248,2024-01-05,Tyrell Partners,Furniture,Filing Cabinet,North,2,226.49,430.33,0.05,123.33
+ORD-01249,2023-08-23,Initech Industries,Office Supplies,Ballpoint Pens (50),East,1,12.52,11.90,0.05,4.92
+ORD-01250,2023-07-17,Northwind Trading,Apparel,Waterproof Jacket,East,3,148.28,422.60,0.05,201.51
+ORD-01251,2024-11-19,Tyrell Systems,Furniture,Standing Desk,North,2,607.52,1093.54,0.10,322.21
+ORD-01252,2024-06-09,Hooli Supplies,Sports,Yoga Mat,Central,2,34.01,57.82,0.15,31.33
+ORD-01253,2024-06-16,Prestige Supplies,Sports,Fitness Tracker,East,3,130.36,332.43,0.15,110.49
+ORD-01254,2023-04-01,Tyrell Group,Furniture,Filing Cabinet,West,4,232.06,835.42,0.10,277.16
+ORD-01255,2024-03-31,Dunder Trading,Sports,Cycling Helmet,East,4,62.02,248.10,0.00,85.15
+ORD-01256,2024-08-13,Contoso Logistics,Office Supplies,Printer Paper (500),Central,1,8.90,8.01,0.10,1.36
+ORD-01257,2024-01-26,Acme Holdings,Furniture,Bookshelf,Central,3,181.97,491.33,0.10,188.16
+ORD-01258,2024-01-04,Contoso Logistics,Apparel,Running Shoes,East,4,122.01,463.65,0.05,203.09
+ORD-01259,2024-12-26,Wayne Industries,Office Supplies,Whiteboard Markers,North,3,16.09,48.28,0.00,18.16
+ORD-01260,2023-07-20,Dunder Trading,Office Supplies,Sticky Notes Bulk,South,4,21.77,82.74,0.05,39.12
+ORD-01261,2024-07-26,Tyrell Partners,Electronics,Wireless Headphones,North,5,87.57,394.06,0.10,144.96
+ORD-01262,2023-04-19,Stark Industries,Furniture,Ergonomic Chair,West,6,446.03,2408.54,0.10,741.91
+ORD-01263,2023-02-18,Stark Systems,Apparel,Waterproof Jacket,South,2,148.55,297.10,0.00,156.14
+ORD-01264,2023-01-01,,Electronics,Wireless Headphones,North,2,88.07,176.15,0.00,48.74
+ORD-01265,2024-09-15,Sterling Logistics,Apparel,Waterproof Jacket,South,3,150.28,450.83,0.00,247.07
+ORD-01266,2024-01-19,Soylent Systems,Furniture,Bookshelf,West,1,177.41,168.54,0.05,61.36
+ORD-01267,2023-04-10,Acme Trading,Office Supplies,Sticky Notes Bulk,North,1,21.97,21.97,0.00,9.99
+ORD-01268,2024-08-26,Fabrikam Group,Office Supplies,Ballpoint Pens (50),North,2,12.63,25.26,0.00,11.63
+ORD-01269,2024-09-06,Cyberdyne Trading,Office Supplies,Sticky Notes Bulk,Central,3,21.78,58.81,0.10,26.49
+ORD-01270,2023-10-01,Prestige Group,Sports,Dumbbell Set,Central,3,85.42,243.44,0.05,63.05
+ORD-01271,2023-06-08,Wayne Logistics,Office Supplies,Whiteboard Markers,North,4,15.76,56.75,0.10,19.88
+ORD-01272,2024-10-21,Soylent Group,Electronics,4K Monitor,West,3,325.01,975.04,0.00,199.88
+ORD-01273,2024-12-14,Initech Industries,Electronics,4K Monitor,West,4,331.13,1324.53,0.00,298.23
+ORD-01274,2024-02-03,Acme Holdings,Electronics,4K Monitor,East,1,320.06,320.06,0.00,67.21
+ORD-01275,2023-09-13,Fabrikam Logistics,Sports,Cycling Helmet,West,4,62.75,251.01,NA,93.09
+ORD-01276,2023-11-13,Wayne Partners,Furniture,Filing Cabinet,South,4,228.97,915.89,0.00,238.64
+ORD-01277,2024-05-31,Umbrella Systems,Office Supplies,Printer Paper (500),Central,4,8.55,34.20,NA,6.97
+ORD-01278,2024-11-02,Soylent Partners,Electronics,Wireless Headphones,East,1,91.29,82.16,0.10,21.58
+ORD-01279,2023-06-14,Northwind Logistics,Office Supplies,Sticky Notes Bulk,North,2,23.00,46.00,0.00,18.11
+ORD-01280,2024-11-19,Prestige Group,Office Supplies,Whiteboard Markers,East,2,16.05,27.29,0.15,11.35
+ORD-01281,2024-04-11,Acme Partners,Apparel,Waterproof Jacket,Central,3,146.09,416.36,0.05,194.87
+ORD-01282,2023-08-04,Northwind Trading,Electronics,Mechanical Keyboard,Central,5,118.67,534.04,0.10,210.88
+ORD-01283,2024-11-30,Massive Partners,Electronics,Mechanical Keyboard,South,3,121.11,363.34,0.00,145.04
+ORD-01284,2024-06-16,Massive Logistics,Office Supplies,Whiteboard Markers,West,2,15.49,26.33,0.15,10.42
+ORD-01285,2023-11-05,Contoso Logistics,Electronics,Wireless Headphones,West,4,89.61,358.43,0.00,119.39
+ORD-01286,2023-07-14,Stark Industries,Sports,Cycling Helmet,North,5,64.41,322.05,0.00,133.99
+ORD-01287,2023-07-11,Stark Supplies,Office Supplies,Whiteboard Markers,Central,2,15.90,28.63,0.10,10.76
+ORD-01288,2023-01-15,Wayne Systems,Apparel,Merino Wool Jumper,Central,2,80.04,152.07,0.05,73.69
+ORD-01289,2024-08-28,Dunder Holdings,Furniture,Standing Desk,East,3,604.71,1814.14,0.00,452.67
+ORD-01290,2024-09-20,Initech Industries,Office Supplies,Whiteboard Markers,South,2,16.49,32.98,0.00,13.01
+ORD-01291,2023-01-03,Northwind Industries,Apparel,Running Shoes,South,1,122.36,122.36,0.00,52.19
+ORD-01292,2023-12-29,Fabrikam Group,Apparel,Merino Wool Jumper,East,1,79.02,71.12,0.10,35.24
+ORD-01293,2024-05-13,Acme Partners,Apparel,Merino Wool Jumper,East,4,79.32,317.28,0.00,190.21
+ORD-01294,2023-07-19,Prestige Industries,Sports,Dumbbell Set,South,5,86.20,431.00,0.00,107.71
+ORD-01295,2024-03-24,Dunder Group,Office Supplies,Ballpoint Pens (50),South,2,12.28,23.33,0.05,11.04
+ORD-01296,2023-08-21,Acme Partners,Apparel,Running Shoes,East,5,119.30,566.68,0.05,
+ORD-01297,2023-07-11,Wayne Industries,Sports,Yoga Mat,East,2,35.32,70.64,0.00,41.81
+ORD-01298,2023-12-22,Vandelay Partners,Furniture,Standing Desk,Central,4,598.35,2154.06,0.10,587.51
+ORD-01299,2024-10-19,Soylent Holdings,Office Supplies,Printer Paper (500),South,3,8.43,25.30,0.00,5.17
+ORD-01300,2024-04-17,Prestige Industries,Electronics,4K Monitor,CENTRAL,1,339.33,322.36,NA,69.56
+ORD-01301,2024-12-30,Vandelay Supplies,Sports,Cycling Helmet,North,5,65.29,326.46,0.00,131.18
+ORD-01302,2023-12-31,Acme Industries,Office Supplies,Whiteboard Markers,Central,2,16.41,32.83,0.00,13.72
+ORD-01303,2024-11-25,Acme Systems,Furniture,Bookshelf,"Central ",1,176.09,176.09,0.00,
+ORD-01304,2023-12-18,Cyberdyne Logistics,Sports,Yoga Mat,West,3,33.61,100.84,0.00,49.92
+ORD-01305,2023-02-14,Tyrell Trading,Sports,Fitness Tracker,North,4,128.27,513.07,0.00,144.61
+ORD-01306,2023-03-28,Umbrella Systems,Sports,Yoga Mat,South,1,33.79,33.79,0.00,16.15
+ORD-01307,2024-07-01,Cyberdyne Trading,Apparel,Waterproof Jacket,Central,4,148.52,594.06,0.00,288.30
+ORD-01308,2023-04-09,Umbrella Group,Electronics,Wireless Headphones,South,3,91.62,261.12,0.05,90.98
+ORD-01309,2024-03-23,Northwind Industries,Furniture,Ergonomic Chair,East,3,442.80,1328.39,0.00,
+ORD-01310,2024-09-02,Wayne Group,Furniture,Ergonomic Chair,North,1,442.75,420.61,0.05,118.03
+ORD-01311,2023-10-09,Contoso Holdings,Electronics,Mechanical Keyboard,South,1,123.36,123.36,0.00,49.99
+ORD-01312,2024-01-29,Prestige Holdings,Sports,Fitness Tracker,North,3,127.92,383.75,0.00,143.52
+ORD-01313,2024-05-26,Globex Supplies,Furniture,Standing Desk,South,2,597.60,1195.20,NA,320.60
+ORD-01314,2023-10-01,Initech Industries,Furniture,Filing Cabinet,Central,1,232.61,209.35,0.10,59.30
+ORD-01315,2023-10-27,Initech Partners,Office Supplies,Ballpoint Pens (50),East,2,12.20,24.40,0.00,9.60
+ORD-01316,2024-10-15,Vandelay Industries,Furniture,Filing Cabinet,North,3,221.31,597.54,0.10,193.33
+ORD-01317,2024-01-06,Stark Trading,Furniture,Ergonomic Chair,South,3,452.72,1222.36,0.10,366.06
+ORD-01318,2023-10-16,Prestige Logistics,Furniture,Bookshelf,West,2,181.83,327.29,0.10,92.39
+ORD-01319,2023-12-28,Massive Group,Office Supplies,Printer Paper (500),West,4,8.62,34.46,0.00,5.40
+ORD-01320,2023-06-16,Massive Systems,Electronics,4K Monitor,East,3,339.40,1018.19,0.00,211.43
+ORD-01321,2024-06-13,Soylent Group,Sports,Dumbbell Set,West,4,89.25,357.01,0.00,95.69
+ORD-01322,2024-09-13,Cyberdyne Industries,Furniture,Standing Desk,East,4,600.27,2040.93,0.15,570.68
+ORD-01323,2024-11-07,Sterling Industries,Electronics,Laptop Stand,East,2,44.81,80.66,0.10,36.23
+ORD-01324,2023-10-25,Contoso Holdings,Sports,Yoga Mat,East,2,35.79,71.58,0.00,45.15
+ORD-01325,2023-10-14,Initech Supplies,Office Supplies,Ballpoint Pens (50),South,2,12.60,21.43,0.15,8.75
+ORD-01326,2024-05-18,Fabrikam Partners,Electronics,Wireless Headphones,East,1,90.27,90.27,0.00,30.46
+ORD-01327,2023-02-16,Cyberdyne Trading,Electronics,Mechanical Keyboard,South,2,119.10,202.47,0.15,77.48
+ORD-01328,2023-09-08,Wayne Systems,Sports,Fitness Tracker,West,3,130.87,392.61,0.00,112.44
+ORD-01329,2023-03-26,Massive Logistics,Sports,Yoga Mat,North,1,34.48,31.03,0.10,16.81
+ORD-01330,2023-07-27,Globex Group,Apparel,Merino Wool Jumper,West,1,78.77,78.77,0.00,37.34
+ORD-01331,2023-07-02,Hooli Partners,Office Supplies,Sticky Notes Bulk,West,1,21.57,19.41,0.10,8.57
+ORD-01332,2023-11-11,Dunder Partners,Furniture,Ergonomic Chair,North,2,470.67,941.33,0.00,296.67
+ORD-01333,2023-10-14,Cyberdyne Logistics,Sports,Dumbbell Set,Central,4,87.04,313.36,0.10,97.21
+ORD-01334,2024-10-06,Massive Holdings,Sports,Cycling Helmet,Central,1,66.34,66.34,0.00,23.76
+ORD-01335,2024-10-22,Globex Holdings,Sports,Fitness Tracker,North,3,132.20,396.60,0.00,
+ORD-01336,2023-05-31,Stark Group,Electronics,4K Monitor,East,1,333.25,316.59,0.05,64.82
+ORD-01337,2024-09-20,Prestige Group,Apparel,Waterproof Jacket,Central,3,146.55,417.68,0.05,198.09
+ORD-01338,2024-12-17,Soylent Supplies,Furniture,Bookshelf,Central,2,179.35,304.89,0.15,108.81
+ORD-01339,2024-03-22,Northwind Partners,Electronics,Mechanical Keyboard,Central,3,117.16,351.47,0.00,126.11
+ORD-01340,2023-11-24,Umbrella Partners,Office Supplies,Printer Paper (500),West,2,8.99,17.07,0.05,2.97
+ORD-01341,2023-01-19,Wayne Supplies,Office Supplies,Whiteboard Markers,West,1,16.47,16.47,0.00,5.23
+ORD-01342,2023-04-13,Cyberdyne Partners,Apparel,Merino Wool Jumper,Central,2,77.30,154.60,0.00,
+ORD-01343,2023-07-26,Initech Holdings,Office Supplies,Printer Paper (500),West,4,9.11,34.63,0.05,6.02
+ORD-01344,2024-06-22,Acme Trading,Furniture,Standing Desk,North,2,597.17,1194.33,0.00,308.09
+ORD-01345,2023-12-21,Tyrell Logistics,Electronics,4K Monitor,West,2,321.53,643.05,0.00,138.07
+ORD-01346,2024-04-20,Acme Holdings,Apparel,Running Shoes,Central,2,121.46,230.78,0.05,101.12
+ORD-01347,2023-02-09,Soylent Group,Electronics,Wireless Headphones,West,2,92.01,165.62,0.10,60.20
+ORD-01348,2024-02-11,Umbrella Partners,Apparel,Waterproof Jacket,Central,4,139.83,531.34,NA,279.65
+ORD-01349,2024-11-24,Umbrella Industries,Office Supplies,Sticky Notes Bulk,Central,1,21.05,21.05,0.00,9.36
+ORD-01350,2024-11-02,Hooli Supplies,Sports,Fitness Tracker,South,4,123.94,396.61,0.20,140.33
+ORD-01351,2024-06-16,Northwind Trading,Sports,Cycling Helmet,Central,4,64.38,257.54,0.00,99.35
+ORD-01352,2023-08-26,Stark Partners,Apparel,Waterproof Jacket,South,2,148.54,252.52,0.15,126.11
+ORD-01353,2024-03-16,Tyrell Trading,Sports,Cycling Helmet,Central,2,65.24,130.48,0.00,43.29
+ORD-01354,2023-09-04,Tyrell Systems,Electronics,Laptop Stand,West,1,44.69,44.69,0.00,19.51
+ORD-01355,2024-06-30,Vandelay Industries,Sports,Yoga Mat,Central,1,34.30,34.30,0.00,20.65
+ORD-01356,2023-05-31,Massive Supplies,Electronics,Mechanical Keyboard,North,3,121.29,363.87,0.00,143.60
+ORD-01357,2024-08-24,Stark Systems,Electronics,Laptop Stand,West,2,44.22,88.44,0.00,42.02
+ORD-01358,2023-02-17,Contoso Supplies,Office Supplies,Whiteboard Markers,North,2,16.03,27.24,0.15,11.60
+ORD-01359,2024-05-29,Prestige Supplies,Apparel,Merino Wool Jumper,East,3,81.34,219.62,0.10,117.59
+ORD-01360,2024-09-28,Hooli Logistics,Furniture,Bookshelf,South,2,170.52,306.94,0.10,119.49
+ORD-01361,2024-05-23,Vandelay Industries,Sports,Dumbbell Set,South,3,89.38,227.92,0.15,62.85
+ORD-01362,2024-05-01,Vandelay Systems,Apparel,Merino Wool Jumper,North,3,78.39,188.13,0.20,99.99
+ORD-01363,2023-12-21,Dunder Group,Furniture,Bookshelf,North,2,182.52,346.80,0.05,135.69
+ORD-01364,2023-04-20,Initech Trading,Office Supplies,Sticky Notes Bulk,East,3,22.14,63.10,0.05,27.11
+ORD-01365,2023-07-05,Vandelay Supplies,Sports,Fitness Tracker,West,2,128.44,218.35,0.15,78.15
+ORD-01366,2023-12-10,Soylent Systems,Office Supplies,Ballpoint Pens (50),south,3,12.34,31.47,0.15,13.38
+ORD-01367,2023-01-22,Hooli Group,Electronics,Wireless Headphones,West,1,92.13,87.52,0.05,30.38
+ORD-01368,2024-08-25,Dunder Trading,Electronics,Wireless Headphones,NORTH,1,91.15,91.15,0.00,36.17
+ORD-01369,2024-05-10,Fabrikam Systems,Sports,Cycling Helmet,North,4,66.01,250.84,0.05,82.27
+ORD-01370,2023-04-07,Tyrell Systems,Sports,Fitness Tracker,North,2,129.56,259.12,0.00,76.66
+ORD-01371,2023-12-22,Massive Supplies,Electronics,Wireless Headphones,East,2,90.13,180.25,0.00,61.98
+ORD-01372,2023-05-30,Umbrella Holdings,Electronics,4K Monitor,North,4,319.51,1214.15,0.05,290.07
+ORD-01373,2023-06-02,Tyrell Systems,Office Supplies,Sticky Notes Bulk,Central,6,21.10,126.57,0.00,57.53
+ORD-01374,2024-02-01,Cyberdyne Trading,Office Supplies,Printer Paper (500),North,3,8.98,25.60,0.05,4.86
+ORD-01375,2024-03-04,Soylent Partners,Electronics,Mechanical Keyboard,West,5,116.11,580.57,0.00,
+ORD-01376,2023-11-14,Cyberdyne Trading,Apparel,Waterproof Jacket,South,1,148.51,148.51,0.00,77.62
+ORD-01377,2024-02-29,Soylent Holdings,Electronics,Laptop Stand,Central,1,44.92,44.92,0.00,19.60
+ORD-01378,2023-04-15,Tyrell Industries,Electronics,Laptop Stand,North,3,44.79,134.38,0.00,66.09
+ORD-01379,2023-02-04,Initech Systems,Electronics,Mechanical Keyboard,East,5,123.18,615.92,0.00,255.63
+ORD-01380,2024-03-21,Massive Systems,Electronics,Mechanical Keyboard,West,1,117.18,117.18,NA,37.97
+ORD-01381,2024-04-11,Cyberdyne Industries,Apparel,Waterproof Jacket,south,4,147.99,562.38,0.05,269.11
+ORD-01382,2024-02-25,Initech Holdings,Furniture,Bookshelf,Central,4,187.20,673.90,0.10,230.44
+ORD-01383,2024-05-30,Soylent Trading,Electronics,USB-C Docking Station,East,5,186.95,934.77,0.00,246.37
+ORD-01384,2024-05-19,Hooli Systems,Sports,Fitness Tracker,Central,3,122.70,368.10,0.00,128.87
+ORD-01385,2024-01-12,Sterling Logistics,Office Supplies,Whiteboard Markers,Central,3,15.67,47.00,NA,19.93
+ORD-01386,2024-09-15,Prestige Holdings,Apparel,Running Shoes,Central,1,120.04,114.04,0.05,46.39
+ORD-01387,2023-08-16,Vandelay Trading,Apparel,Merino Wool Jumper,West,1,82.24,82.24,0.00,41.67
+ORD-01388,2024-07-05,Sterling Group,Office Supplies,Printer Paper (500),North,4,8.64,32.84,0.05,6.97
+ORD-01389,2024-10-09,Northwind Trading,Sports,Dumbbell Set,South,1,88.99,88.99,0.00,25.37
+ORD-01390,2024-05-19,Initech Holdings,Furniture,Standing Desk,South,1,604.70,604.70,0.00,165.08
+ORD-01391,2023-12-30,Hooli Group,Apparel,Waterproof Jacket,East,2,148.14,296.28,0.00,
+ORD-01392,2023-07-15,Acme Group,Office Supplies,Sticky Notes Bulk,North,1,21.97,21.97,0.00,9.13
+ORD-01393,2023-12-20,Fabrikam Industries,Sports,Dumbbell Set,Central,1,92.25,83.03,0.10,21.68
+ORD-01394,2024-08-02,Hooli Trading,Office Supplies,Sticky Notes Bulk,North,1,21.82,20.73,0.05,
+ORD-01395,2024-02-09,Northwind Group,Office Supplies,Ballpoint Pens (50),west,2,12.26,19.62,0.20,9.15
+ORD-01396,2024-12-01,Vandelay Systems,Office Supplies,Printer Paper (500),central,1,9.08,7.72,0.15,1.38
+ORD-01397,2024-10-05,Fabrikam Group,Electronics,USB-C Docking Station,South,3,185.21,555.62,0.00,181.87
+ORD-01398,2024-10-30,Contoso Industries,Office Supplies,Whiteboard Markers,South,3,15.65,46.95,0.00,19.36
+ORD-01399,2024-02-06,Hooli Supplies,Furniture,Ergonomic Chair,West,2,442.25,884.50,0.00,223.77
+ORD-01400,2024-01-18,Tyrell Supplies,Sports,Cycling Helmet,North,1,65.53,65.53,0.00,27.77
+ORD-01401,2024-03-05,Umbrella Partners,Furniture,Bookshelf,East,1,178.46,178.46,0.00,60.16
+ORD-01402,2024-03-13,Cyberdyne Trading,Office Supplies,Ballpoint Pens (50),East,2,12.57,21.36,0.15,10.29
+ORD-01403,2023-07-15,Initech Group,Apparel,Merino Wool Jumper,East,5,77.39,367.60,0.05,194.87
+ORD-01404,2023-07-25,Acme Supplies,Furniture,Ergonomic Chair,West,4,454.29,1817.18,0.00,549.91
+ORD-01405,2024-05-21,Vandelay Systems,Office Supplies,Ballpoint Pens (50),Central,1,12.78,12.14,0.05,4.60
+ORD-01406,2023-05-24,Massive Supplies,Office Supplies,Ballpoint Pens (50),Central,3,12.51,35.64,0.05,14.89
+ORD-01407,2023-04-29,Tyrell Partners,Electronics,Mechanical Keyboard,East,3,121.61,364.83,0.00,147.93
+ORD-01408,2024-01-16,Massive Group,Sports,Dumbbell Set,Central,4,86.97,347.89,0.00,104.95
+ORD-01409,2023-04-04,Umbrella Holdings,Electronics,4K Monitor,Central,2,319.19,606.46,0.05,145.09
+ORD-01410,2024-02-08,Soylent Partners,Apparel,Merino Wool Jumper,South,1,80.17,80.17,0.00,43.43
+ORD-01411,2024-02-05,Northwind Systems,Office Supplies,Ballpoint Pens (50),West,3,12.35,37.04,0.00,14.97
+ORD-01412,2023-01-27,Acme Supplies,Office Supplies,Ballpoint Pens (50),East,3,12.53,37.58,NA,12.84
+ORD-01413,2023-01-22,Stark Supplies,Office Supplies,Whiteboard Markers,"West ",1,16.08,16.08,0.00,6.64
+ORD-01414,2023-07-15,Northwind Systems,Electronics,Mechanical Keyboard,West,2,116.84,210.32,0.10,80.20
+ORD-01415,2024-12-18,Prestige Partners,Electronics,Wireless Headphones,East,1,89.26,89.26,0.00,26.46
+ORD-01416,2024-05-11,Northwind Supplies,Apparel,Merino Wool Jumper,North,3,80.02,240.07,0.00,142.15
+ORD-01417,2024-11-20,,Apparel,Merino Wool Jumper,West,5,79.79,359.06,0.10,151.39
+ORD-01418,2024-01-24,Soylent Logistics,Sports,Cycling Helmet,South,1,65.38,65.38,0.00,24.52
+ORD-01419,2024-05-25,Wayne Logistics,Furniture,Bookshelf,Central,2,178.20,338.58,0.05,118.68
+ORD-01420,2024-03-07,Sterling Systems,Sports,Fitness Tracker,Central,3,123.13,369.40,0.00,124.69
+ORD-01421,2023-07-15,Umbrella Logistics,Electronics,Laptop Stand,Central,4,48.24,173.65,0.10,78.12
+ORD-01422,2023-12-17,Prestige Holdings,Electronics,4K Monitor,west,3,331.58,994.74,0.00,200.56
+ORD-01423,2024-10-02,Cyberdyne Supplies,Apparel,Running Shoes,East,1,121.21,115.15,0.05,45.51
+ORD-01424,2024-06-27,Cyberdyne Group,Furniture,Bookshelf,North,2,175.68,351.35,0.00,111.12
+ORD-01425,2024-02-04,Sterling Partners,Sports,Dumbbell Set,West,3,89.28,254.44,0.05,80.91
+ORD-01426,2023-01-29,Vandelay Supplies,Electronics,Wireless Headphones,West,3,84.79,254.36,0.00,94.52
+ORD-01427,2023-03-27,Acme Trading,Electronics,USB-C Docking Station,East,6,181.50,980.11,0.10,228.77
+ORD-01428,2023-02-19,Prestige Trading,Electronics,Mechanical Keyboard,East,3,117.57,299.81,0.15,125.67
+ORD-01429,2023-06-12,Stark Systems,Sports,Fitness Tracker,North,4,129.57,466.46,0.10,138.10
+ORD-01430,2024-03-28,Prestige Industries,Electronics,4K Monitor,South,2,330.26,627.49,0.05,142.14
+ORD-01431,2024-05-20,Tyrell Supplies,Sports,Yoga Mat,South,4,36.26,137.78,0.05,78.18
+ORD-01432,2023-03-13,Fabrikam Supplies,Apparel,Waterproof Jacket,"North ",3,146.03,438.10,0.00,196.92
+ORD-01433,2023-02-16,Tyrell Logistics,Apparel,Running Shoes,East,3,116.06,313.35,0.10,114.83
+ORD-01434,2023-12-02,Vandelay Group,Furniture,Standing Desk,South,3,577.72,1733.17,0.00,401.18
+ORD-01435,2024-03-28,Hooli Industries,Furniture,Filing Cabinet,North,2,226.77,453.53,0.00,128.56
+ORD-01436,2024-03-28,Northwind Supplies,Apparel,Merino Wool Jumper,North,3,80.15,240.44,0.00,140.88
+ORD-01437,2023-10-24,Fabrikam Systems,Office Supplies,Whiteboard Markers,South,3,15.96,47.87,0.00,17.08
+ORD-01438,2024-05-17,Massive Group,Office Supplies,Printer Paper (500),West,3,9.03,27.09,0.00,4.65
+ORD-01439,2023-01-21,Umbrella Supplies,Sports,Yoga Mat,West,2,33.89,64.39,0.05,31.21
+ORD-01440,2024-05-17,Sterling Partners,Electronics,4K Monitor,West,1,331.87,298.68,0.10,71.75
+ORD-01441,2024-02-03,Vandelay Industries,Electronics,4K Monitor,East,3,333.10,899.37,0.10,192.38
+ORD-01442,2024-05-31,Stark Supplies,Electronics,Mechanical Keyboard,North,1,117.47,99.85,NA,37.93
+ORD-01443,2024-09-08,Northwind Trading,Sports,Yoga Mat,East,4,34.72,138.88,0.00,86.58
+ORD-01444,2023-06-30,Prestige Partners,Sports,Cycling Helmet,South,4,67.51,256.55,0.05,
+ORD-01445,2024-09-12,Dunder Holdings,Office Supplies,Sticky Notes Bulk,East,6,22.11,119.37,0.10,53.73
+ORD-01446,2024-04-22,Fabrikam Holdings,Electronics,4K Monitor,North,3,338.09,1014.27,0.00,252.81
+ORD-01447,2024-07-07,Dunder Supplies,Office Supplies,Sticky Notes Bulk,North,2,21.24,38.24,0.10,13.70
+ORD-01448,2023-02-26,Vandelay Holdings,Furniture,Filing Cabinet,West,6,229.14,1374.83,0.00,428.67
+ORD-01449,2023-09-14,Hooli Partners,Sports,Cycling Helmet,Central,3,64.89,194.68,0.00,59.37
+ORD-01450,2023-10-23,Fabrikam Industries,Office Supplies,Printer Paper (500),East,4,9.10,36.40,0.00,6.33
+ORD-01451,2024-11-19,Soylent Holdings,Apparel,Merino Wool Jumper,Central,1,77.44,77.44,0.00,37.17
+ORD-01452,2023-07-02,Dunder Trading,Office Supplies,Printer Paper (500),West,4,9.17,36.69,0.00,6.40
+ORD-01453,2023-11-02,Massive Systems,Electronics,4K Monitor,Central,5,319.27,1277.06,0.20,317.05
+ORD-01454,2024-09-15,Acme Industries,Furniture,Ergonomic Chair,South,2,463.05,926.10,0.00,262.46
+ORD-01455,2023-05-27,Acme Supplies,Electronics,USB-C Docking Station,South,4,184.10,736.40,0.00,205.39
+ORD-01456,2024-02-05,Dunder Industries,Office Supplies,Whiteboard Markers,South,1,16.38,15.56,0.05,6.38
+ORD-01457,2023-04-15,Cyberdyne Group,Furniture,Ergonomic Chair,North,3,450.67,1352.00,0.00,419.45
+ORD-01458,2024-05-15,Soylent Partners,Office Supplies,Printer Paper (500),North,1,8.81,8.37,0.05,1.62
+ORD-01459,2024-11-05,Tyrell Trading,Office Supplies,Ballpoint Pens (50),South,4,12.88,51.54,0.00,19.67
+ORD-01460,2023-10-06,Globex Industries,Sports,Cycling Helmet,East,3,67.33,201.98,0.00,78.50
+ORD-01461,2024-11-14,Tyrell Industries,Electronics,Laptop Stand,South,1,44.22,39.79,0.10,19.07
+ORD-01462,2024-02-06,Sterling Supplies,Furniture,Ergonomic Chair,North,2,448.09,896.19,0.00,275.01
+ORD-01463,2023-07-27,Massive Group,Electronics,4K Monitor,West,3,343.95,1031.86,0.00,228.68
+ORD-01464,2023-10-08,Prestige Partners,Electronics,Mechanical Keyboard,Central,1,119.66,119.66,0.00,45.03
+ORD-01465,2023-04-07,Soylent Logistics,Sports,Yoga Mat,Central,1,34.03,30.63,0.10,14.22
+ORD-01466,2023-06-22,Acme Supplies,Sports,Cycling Helmet,East,3,64.95,194.85,0.00,74.42
+ORD-01467,2023-12-18,Fabrikam Supplies,Sports,Yoga Mat,West,2,35.35,60.10,0.15,28.96
+ORD-01468,2024-09-07,Wayne Holdings,Sports,Cycling Helmet,West,4,65.12,234.42,0.10,95.10
+ORD-01469,2023-12-16,Stark Logistics,Office Supplies,Sticky Notes Bulk,North,1,21.87,21.87,0.00,8.40
+ORD-01470,2024-03-24,Massive Group,Sports,Yoga Mat,North,4,35.26,141.04,0.00,
+ORD-01471,2023-06-26,Prestige Trading,Furniture,Bookshelf,Central,2,177.23,336.74,0.05,114.24
+ORD-01472,2023-11-10,Umbrella Systems,Electronics,USB-C Docking Station,West,4,193.90,659.27,0.15,188.89
+ORD-01473,2024-09-01,Vandelay Industries,Furniture,Bookshelf,Central,1,178.43,169.51,0.05,54.85
+ORD-01474,2024-04-03,Massive Logistics,Office Supplies,Whiteboard Markers,South,3,15.50,46.51,NA,18.31
+ORD-01475,2023-04-06,,Office Supplies,Ballpoint Pens (50),Central,2,12.73,20.36,0.20,8.30
+ORD-01476,2023-09-02,Globex Group,Electronics,Mechanical Keyboard,North,3,118.68,356.05,0.00,147.21
+ORD-01477,2024-05-10,Acme Group,Electronics,Wireless Headphones,East,4,90.29,361.17,0.00,137.12
+ORD-01478,2023-02-28,Contoso Partners,Apparel,Merino Wool Jumper,North,5,78.83,394.13,0.00,251.84
+ORD-01479,2023-05-14,Stark Supplies,Apparel,Merino Wool Jumper,North,1,79.76,75.77,0.05,32.20
+ORD-01480,2024-06-04,Acme Group,Electronics,Wireless Headphones,Central,5,86.12,430.61,0.00,133.50
+ORD-01481,2023-03-10,Soylent Industries,Furniture,Bookshelf,East,3,180.58,541.73,0.00,156.76
+ORD-01482,2023-12-29,Fabrikam Industries,Furniture,Ergonomic Chair,"North ",5,455.56,1936.12,0.15,497.26
+ORD-01483,2024-05-28,Vandelay Group,Sports,Dumbbell Set,North,1,89.38,75.98,0.15,20.09
+ORD-01484,2024-02-25,Contoso Group,Electronics,4K Monitor,East,3,323.85,971.55,0.00,227.67
+ORD-01485,2023-10-01,Acme Industries,Apparel,Running Shoes,North,3,121.37,291.30,0.20,128.19
+ORD-01486,2023-01-15,Acme Holdings,Electronics,4K Monitor,Central,3,328.22,787.74,0.20,168.90
+ORD-01487,2024-05-03,Fabrikam Group,Electronics,USB-C Docking Station,South,2,189.61,379.23,0.00,101.52
+ORD-01488,2023-01-14,Globex Holdings,Apparel,Merino Wool Jumper,South,3,78.61,235.84,0.00,140.90
+ORD-01489,2024-09-18,Wayne Industries,Electronics,Mechanical Keyboard,North,4,120.55,433.97,0.10,182.71
+ORD-01490,2023-12-28,Globex Partners,Electronics,Wireless Headphones,North,2,91.65,183.30,0.00,57.89
+ORD-01491,2024-06-16,Globex Group,Office Supplies,Whiteboard Markers,East,3,15.19,43.31,0.05,17.21
+ORD-01492,2023-05-12,Wayne Partners,Sports,Fitness Tracker,North,3,127.09,381.27,0.00,110.99
+ORD-01493,2023-10-31,Cyberdyne Logistics,Electronics,Laptop Stand,South,3,46.23,124.83,0.10,61.07
+ORD-01494,2024-04-06,Sterling Trading,Sports,Fitness Tracker,East,1,128.24,128.24,0.00,44.65
+ORD-01495,2024-01-24,Acme Holdings,Apparel,Running Shoes,West,1,117.36,105.63,0.10,46.01
+ORD-01496,2024-01-20,Tyrell Group,Furniture,Bookshelf,South,4,177.33,709.33,0.00,257.75
+ORD-01497,2023-11-12,Wayne Logistics,Electronics,4K Monitor,West,4,334.10,1336.41,0.00,327.83
+ORD-01498,2023-12-12,Cyberdyne Industries,Sports,Fitness Tracker,North,3,132.37,397.11,0.00,129.09
+ORD-01499,2024-08-07,Northwind Group,Furniture,Ergonomic Chair,West,1,462.23,416.01,0.10,122.96
+ORD-01500,2023-01-31,Massive Holdings,Furniture,Ergonomic Chair,East,4,448.07,1523.43,0.15,450.52
+ORD-01277,2024-05-31,Umbrella Systems,Office Supplies,Printer Paper (500),Central,4,8.55,34.20,NA,6.97
+ORD-00157,2023-07-29,Prestige Holdings,Electronics,USB-C Docking Station,West,4,192.02,768.08,0.00,218.94
+ORD-00027,2023-05-18,Dunder Partners,Electronics,Laptop Stand,West,3,42.99,128.96,0.00,51.51
+ORD-00687,2023-08-06,Soylent Systems,Office Supplies,Sticky Notes Bulk,South,2,23.11,46.21,NA,15.72
+ORD-00654,2024-07-17,Stark Holdings,Sports,Yoga Mat,East,4,35.41,141.64,0.00,83.93
+ORD-00283,2024-02-07,Vandelay Holdings,Sports,Yoga Mat,West,3,35.61,106.82,0.00,61.16
+ORD-00373,2024-01-25,Stark Group,Electronics,Wireless Headphones,East,1,88.43,70.74,0.20,23.67
+ORD-00898,2024-05-26,Initech Supplies,Sports,Cycling Helmet,South,2,64.20,115.56,0.10,46.52
+ORD-00075,2023-03-18,Tyrell Partners,Furniture,Ergonomic Chair,West,4,452.43,1628.74,0.10,514.35
+ORD-00879,2024-03-28,,Apparel,Merino Wool Jumper,East,3,78.72,200.75,0.15,124.20
+ORD-01272,2024-10-21,Soylent Group,Electronics,4K Monitor,West,3,325.01,975.04,0.00,199.88
+ORD-00558,2023-09-12,Hooli Supplies,Sports,Cycling Helmet,West,3,63.14,179.96,0.05,73.01

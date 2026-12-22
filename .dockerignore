@@ -1,0 +1,20 @@
+# Keep the API build context small and free of secrets.
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/storage/
+**/logs/
+**/TestResults/
+**/*.user
+.git/
+.github/
+.vs/
+.idea/
+.vscode/
+frontend/
+tests/
+samples/
+.env
+.env.*
+!.env.example

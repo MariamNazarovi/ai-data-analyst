@@ -1,0 +1,152 @@
+/*
+ * Design tokens.
+ *
+ * Every colour in the application is a role, defined once here and swapped per theme. Components
+ * never use raw hex. The chart palette is the dataviz reference palette verbatim — its categorical
+ * order is the colour-vision-deficiency safety mechanism, so it is not reordered or extended.
+ *
+ * Theme resolution: an explicit data-theme on <html> wins; otherwise the OS preference applies.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f3f2ef;
+  --surface-hover: #f0efec;
+
+  /* Ink */
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #898781;
+  --text-inverse: #ffffff;
+
+  /* Lines */
+  --border: rgba(11, 11, 11, 0.1);
+  --border-strong: rgba(11, 11, 11, 0.18);
+  --gridline: #e1e0d9;
+  --axis: #c3c2b7;
+
+  /* Accent (categorical slot 1) */
+  --accent: #2a78d6;
+  --accent-hover: #256abf;
+  --accent-soft: #cde2fb;
+  --accent-text: #1c5cab;
+
+  /* Categorical series — fixed order, never cycled */
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --series-4: #eda100;
+  --series-5: #e87ba4;
+  --series-6: #008300;
+
+  /* Diverging (correlation): blue ↔ grey ↔ red */
+  --div-negative: #2a78d6;
+  --div-mid: #f0efec;
+  --div-positive: #e34948;
+
+  /* Status — reserved, always paired with an icon and a label */
+  --status-good: #0ca30c;
+  --status-good-text: #006300;
+  --status-warning: #fab219;
+  --status-serious: #ec835a;
+  --status-critical: #d03b3b;
+  --status-good-soft: rgba(12, 163, 12, 0.1);
+  --status-warning-soft: rgba(250, 178, 25, 0.16);
+  --status-critical-soft: rgba(208, 59, 59, 0.1);
+
+  /* Shape and rhythm */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --shadow: 0 1px 2px rgba(11, 11, 11, 0.04), 0 1px 3px rgba(11, 11, 11, 0.06);
+  --shadow-lg: 0 12px 32px rgba(11, 11, 11, 0.12);
+  --sidebar-width: 240px;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --surface-raised: #1f1f1e;
+    --surface-sunken: #141413;
+    --surface-hover: #262625;
+
+    --text-primary: #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted: #898781;
+
+    --border: rgba(255, 255, 255, 0.1);
+    --border-strong: rgba(255, 255, 255, 0.18);
+    --gridline: #2c2c2a;
+    --axis: #383835;
+
+    --accent: #3987e5;
+    --accent-hover: #5598e7;
+    --accent-soft: rgba(57, 135, 229, 0.16);
+    --accent-text: #86b6ef;
+
+    --series-1: #3987e5;
+    --series-2: #d95926;
+    --series-3: #199e70;
+    --series-4: #c98500;
+    --series-5: #d55181;
+    --series-6: #008300;
+
+    --div-negative: #3987e5;
+    --div-mid: #383835;
+    --div-positive: #e66767;
+
+    --status-good-text: #0ca30c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --surface-raised: #1f1f1e;
+  --surface-sunken: #141413;
+  --surface-hover: #262625;
+
+  --text-primary: #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted: #898781;
+
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --gridline: #2c2c2a;
+  --axis: #383835;
+
+  --accent: #3987e5;
+  --accent-hover: #5598e7;
+  --accent-soft: rgba(57, 135, 229, 0.16);
+  --accent-text: #86b6ef;
+
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --series-3: #199e70;
+  --series-4: #c98500;
+  --series-5: #d55181;
+  --series-6: #008300;
+
+  --div-negative: #3987e5;
+  --div-mid: #383835;
+  --div-positive: #e66767;
+
+  --status-good-text: #0ca30c;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
+}

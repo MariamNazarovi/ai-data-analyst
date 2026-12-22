@@ -1,0 +1,76 @@
+# Requests for the Rider / Visual Studio / VS Code REST client.
+# Upload a dataset first, then set @datasetId to the id it returns.
+
+@host = http://localhost:5000
+@datasetId = 00000000-0000-0000-0000-000000000000
+
+### Health
+GET {{host}}/health
+
+### Dashboard counters
+GET {{host}}/api/dashboard
+
+### Upload the sample dataset
+POST {{host}}/api/datasets/upload
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="sample-sales.csv"
+Content-Type: text/csv
+
+< ../../samples/sample-sales.csv
+--boundary--
+
+### Poll processing status
+GET {{host}}/api/datasets/{{datasetId}}/status
+
+### List datasets
+GET {{host}}/api/datasets?page=1&pageSize=20
+
+### Preview, sorted by revenue
+GET {{host}}/api/datasets/{{datasetId}}/preview?page=1&pageSize=25&sortColumn=Revenue&sortDescending=true
+
+### Profile
+GET {{host}}/api/datasets/{{datasetId}}/profile
+
+### Correlations
+GET {{host}}/api/datasets/{{datasetId}}/correlations
+
+### Outliers
+GET {{host}}/api/datasets/{{datasetId}}/outliers
+
+### Charts
+GET {{host}}/api/datasets/{{datasetId}}/charts
+
+### Run an analysis
+POST {{host}}/api/datasets/{{datasetId}}/analyze
+Content-Type: application/json
+
+{ "forceRefresh": false }
+
+### Ask a question
+POST {{host}}/api/datasets/{{datasetId}}/chat
+Content-Type: application/json
+
+{ "question": "Which category has the highest total revenue?" }
+
+### Run SQL (refused: not a SELECT)
+POST {{host}}/api/datasets/{{datasetId}}/sql/execute
+Content-Type: application/json
+
+{ "sql": "DELETE FROM dataset" }
+
+### Run SQL
+POST {{host}}/api/datasets/{{datasetId}}/sql/execute
+Content-Type: application/json
+
+{ "sql": "SELECT region, ROUND(SUM(revenue), 2) AS total FROM dataset GROUP BY region ORDER BY total DESC" }
+
+### Generate the PDF report
+POST {{host}}/api/datasets/{{datasetId}}/generate-report
+Content-Type: application/json
+
+{ "includeAiInsights": true, "includeCharts": true }
+
+### Download it
+GET {{host}}/api/datasets/{{datasetId}}/report
