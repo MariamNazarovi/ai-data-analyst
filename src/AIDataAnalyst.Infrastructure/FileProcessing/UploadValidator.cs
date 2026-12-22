@@ -159,7 +159,8 @@ public sealed class UploadValidator : IUploadValidator
     public string SanitiseFileName(string fileName)
     {
         // GetFileName strips directory components, which removes ../ and absolute paths outright.
-        var name = Path.GetFileName(fileName.Trim());
+        // On Linux it does not treat a backslash as a separator, so Windows-style paths are normalised first.
+        var name = Path.GetFileName(fileName.Trim().Replace('\\', '/'));
 
         if (string.IsNullOrWhiteSpace(name))
         {
