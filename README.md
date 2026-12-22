@@ -4,14 +4,13 @@ Upload a CSV or Excel file and get a complete analysis of it: inferred schema, d
 
 The design rule the whole project is built around: **the language model never produces a number.** Every figure is computed from the data by the application. The model interprets questions and writes prose about results it was handed — and every answer ships with the SQL that ran and the rows it returned, so any number can be checked.
 
-![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/MariamNazarovi/ai-data-analyst/actions/workflows/ci.yml/badge.svg)
 
 ---
 
 ## Contents
 
 - [Features](#features)
-- [Screenshots](#screenshots)
 - [Architecture](#architecture)
 - [AI architecture](#ai-architecture)
 - [Technology stack](#technology-stack)
@@ -69,6 +68,7 @@ The design rule the whole project is built around: **the language model never pr
 
 ---
 
+<!-- Restore after adding the images listed in docs/screenshots/README.md
 ## Screenshots
 
 > Replace these placeholders with real captures after the first run.
@@ -80,6 +80,7 @@ The design rule the whole project is built around: **the language model never pr
 | Analysis | Chat with evidence |
 |---|---|
 | ![Analysis](docs/screenshots/analysis.png) | ![Chat](docs/screenshots/chat.png) |
+-->
 
 ---
 
@@ -294,8 +295,8 @@ Prompts live in `Application/Ai/Prompts`, one class per prompt, each implementin
 Requires Docker Desktop.
 
 ```bash
-git clone https://github.com/OWNER/REPO.git
-cd REPO
+git clone https://github.com/MariamNazarovi/ai-data-analyst.git
+cd ai-data-analyst
 cp .env.example .env        # optional — set OPENAI_API_KEY to enable the model
 docker compose up --build
 ```
